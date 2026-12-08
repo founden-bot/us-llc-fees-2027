@@ -1,0 +1,1490 @@
+{
+  "name": "2027 US LLC & C-Corp Official Filing Fee and Annual Renewal Dataset",
+  "source": "LLCformation.cc",
+  "canonical_url": "https://llcformation.cc/open-dataset",
+  "license": "CC BY 4.0",
+  "verified_through": "2026-12-04",
+  "cheapest_verified_registered_agent_usd_per_year": 99,
+  "count": 51,
+  "states": [
+    {
+      "code": "AL",
+      "slug": "alabama",
+      "name": "Alabama",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 200,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 200,
+        "three_year_state_usd": 200,
+        "five_year_state_usd": 200,
+        "diy_year_one_with_agent_usd": 299,
+        "report_frequency": "none",
+        "minimum_tax_usd": 0,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.alabama.gov/business-entities/llcs",
+        "official_formation_quote": "Secretary of State: $200.00",
+        "official_report_url": "https://www.sos.alabama.gov/newsroom/secretary-state-wes-allen-applauds-final-passage-legislation-cutting-red-tape-alabama"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 200,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 200,
+        "five_year_state_usd": 200
+      },
+      "canonical_url": "https://llcformation.cc/states/alabama"
+    },
+    {
+      "code": "AK",
+      "slug": "alaska",
+      "name": "Alaska",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 250,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 300,
+        "three_year_state_usd": 400,
+        "five_year_state_usd": 500,
+        "diy_year_one_with_agent_usd": 399,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CorporationFormsFees",
+        "official_formation_quote": "$250.00",
+        "official_report_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/BiennialReportsFAQs"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 250,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 300,
+        "five_year_state_usd": 500
+      },
+      "canonical_url": "https://llcformation.cc/states/alaska"
+    },
+    {
+      "code": "AZ",
+      "slug": "arizona",
+      "name": "Arizona",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 50,
+        "three_year_state_usd": 50,
+        "five_year_state_usd": 50,
+        "diy_year_one_with_agent_usd": 149,
+        "report_frequency": "none",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-llcs.pdf",
+        "official_formation_quote": "Articles of Organization $50.00 $85.00",
+        "official_report_url": "https://azcc.gov/faqs/BusinessServicesFAQs"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 60,
+        "yearly_state_fee_usd": 45,
+        "year_one_state_usd": 105,
+        "five_year_state_usd": 285
+      },
+      "canonical_url": "https://llcformation.cc/states/arizona"
+    },
+    {
+      "code": "AR",
+      "slug": "arkansas",
+      "name": "Arkansas",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 45,
+        "yearly_state_fee_usd": 150,
+        "year_one_state_usd": 195,
+        "three_year_state_usd": 495,
+        "five_year_state_usd": 795,
+        "diy_year_one_with_agent_usd": 294,
+        "report_frequency": "annual",
+        "minimum_tax_usd": 150,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+        "official_formation_quote": "Certificate of Organization for a Dom. Limited Liability Co.",
+        "official_report_url": "https://www.sos.arkansas.gov/uploads/bcs/LLC1_FT_2026.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 45,
+        "yearly_state_fee_usd": 150,
+        "year_one_state_usd": 195,
+        "five_year_state_usd": 795
+      },
+      "canonical_url": "https://llcformation.cc/states/arkansas"
+    },
+    {
+      "code": "CA",
+      "slug": "california",
+      "name": "California",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 90,
+        "yearly_state_fee_usd": 810,
+        "year_one_state_usd": 900,
+        "three_year_state_usd": 2520,
+        "five_year_state_usd": 4140,
+        "diy_year_one_with_agent_usd": 999,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": 800,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california",
+        "official_formation_quote": "$70.00",
+        "official_report_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 825,
+        "year_one_state_usd": 925,
+        "five_year_state_usd": 4225
+      },
+      "canonical_url": "https://llcformation.cc/states/california"
+    },
+    {
+      "code": "CO",
+      "slug": "colorado",
+      "name": "Colorado",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 75,
+        "three_year_state_usd": 125,
+        "five_year_state_usd": 175,
+        "diy_year_one_with_agent_usd": 174,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+        "official_formation_quote": "$50.00",
+        "official_report_url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2024/PR20240617Fees.html"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 75,
+        "five_year_state_usd": 175
+      },
+      "canonical_url": "https://llcformation.cc/states/colorado"
+    },
+    {
+      "code": "CT",
+      "slug": "connecticut",
+      "name": "Connecticut",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 120,
+        "yearly_state_fee_usd": 80,
+        "year_one_state_usd": 200,
+        "three_year_state_usd": 360,
+        "five_year_state_usd": 520,
+        "diy_year_one_with_agent_usd": 299,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees",
+        "official_formation_quote": "Certificate of Organization - required, including appointment of statutory agent.",
+        "official_report_url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 250,
+        "yearly_state_fee_usd": 400,
+        "year_one_state_usd": 650,
+        "five_year_state_usd": 2250
+      },
+      "canonical_url": "https://llcformation.cc/states/connecticut"
+    },
+    {
+      "code": "DE",
+      "slug": "delaware",
+      "name": "Delaware",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 110,
+        "yearly_state_fee_usd": 400,
+        "year_one_state_usd": 510,
+        "three_year_state_usd": 1310,
+        "five_year_state_usd": 2110,
+        "diy_year_one_with_agent_usd": 609,
+        "report_frequency": "none",
+        "minimum_tax_usd": 400,
+        "publication_required": false,
+        "official_formation_url": "https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf",
+        "official_formation_quote": "The fee to file the Certificate is $110.",
+        "official_report_url": "https://corp.delaware.gov/faqs/"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 109,
+        "yearly_state_fee_usd": 225,
+        "year_one_state_usd": 334,
+        "five_year_state_usd": 1234
+      },
+      "canonical_url": "https://llcformation.cc/states/delaware"
+    },
+    {
+      "code": "DC",
+      "slug": "district-of-columbia",
+      "name": "District of Columbia",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 99,
+        "yearly_state_fee_usd": 150,
+        "year_one_state_usd": 249,
+        "three_year_state_usd": 549,
+        "five_year_state_usd": 849,
+        "diy_year_one_with_agent_usd": 348,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": 250,
+        "publication_required": false,
+        "official_formation_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+        "official_formation_quote": "Certificate of organization",
+        "official_report_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 99,
+        "yearly_state_fee_usd": 150,
+        "year_one_state_usd": 249,
+        "five_year_state_usd": 849
+      },
+      "canonical_url": "https://llcformation.cc/states/district-of-columbia"
+    },
+    {
+      "code": "FL",
+      "slug": "florida",
+      "name": "Florida",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 138.75,
+        "year_one_state_usd": 263.75,
+        "three_year_state_usd": 541.25,
+        "five_year_state_usd": 818.75,
+        "diy_year_one_with_agent_usd": 362.75,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+        "official_formation_quote": "Total Fee For New Florida/Foreign LLC $ 125.00",
+        "official_report_url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 35,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/florida"
+    },
+    {
+      "code": "GA",
+      "slug": "georgia",
+      "name": "Georgia",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 150,
+        "three_year_state_usd": 250,
+        "five_year_state_usd": 350,
+        "diy_year_one_with_agent_usd": 249,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
+        "official_formation_quote": "($100 filing fee + $10 service charge)",
+        "official_report_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 150,
+        "five_year_state_usd": 350
+      },
+      "canonical_url": "https://llcformation.cc/states/georgia"
+    },
+    {
+      "code": "HI",
+      "slug": "hawaii",
+      "name": "Hawaii",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 12.5,
+        "year_one_state_usd": 62.5,
+        "three_year_state_usd": 87.5,
+        "five_year_state_usd": 112.5,
+        "diy_year_one_with_agent_usd": 161.5,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://cca.hawaii.gov/breg/registration/dllc/fees/",
+        "official_formation_quote": "Articles of Organization\n | $50.00",
+        "official_report_url": "https://cca.hawaii.gov/wp-content/uploads/2025/12/LLC-INFO_3-2023.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 15,
+        "year_one_state_usd": 65,
+        "five_year_state_usd": 125
+      },
+      "canonical_url": "https://llcformation.cc/states/hawaii"
+    },
+    {
+      "code": "ID",
+      "slug": "idaho",
+      "name": "Idaho",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 100,
+        "three_year_state_usd": 100,
+        "five_year_state_usd": 100,
+        "diy_year_one_with_agent_usd": 199,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.idaho.gov/business-forms/",
+        "official_formation_quote": "$100 (base filing fee)",
+        "official_report_url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch21/sect30-21-214/"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 100,
+        "five_year_state_usd": 100
+      },
+      "canonical_url": "https://llcformation.cc/states/idaho"
+    },
+    {
+      "code": "IL",
+      "slug": "illinois",
+      "name": "Illinois",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 150,
+        "yearly_state_fee_usd": 75,
+        "year_one_state_usd": 225,
+        "three_year_state_usd": 375,
+        "five_year_state_usd": 525,
+        "diy_year_one_with_agent_usd": 324,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.ilsos.gov/publications/business-services/llc.html",
+        "official_formation_quote": "| LLC 5.5 | Articles of Organization To form a Limited Worker Cooperative Association, use form LWCA 25. | $150 |",
+        "official_report_url": "https://www.ilsos.gov/publications/business-services/llc.html"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 150,
+        "yearly_state_fee_usd": 75,
+        "year_one_state_usd": 225,
+        "five_year_state_usd": 525
+      },
+      "canonical_url": "https://llcformation.cc/states/illinois"
+    },
+    {
+      "code": "IN",
+      "slug": "indiana",
+      "name": "Indiana",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 95,
+        "yearly_state_fee_usd": 15.5,
+        "year_one_state_usd": 110.5,
+        "three_year_state_usd": 141.5,
+        "five_year_state_usd": 172.5,
+        "diy_year_one_with_agent_usd": 209.5,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf",
+        "official_formation_quote": "The secretary of state shall collect the following fees for filing the articles of organization of a domestic limited liability company: (1) Seventy-five dollars ($75) for an electronic filing.",
+        "official_report_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 95,
+        "yearly_state_fee_usd": 15.5,
+        "year_one_state_usd": 110.5,
+        "five_year_state_usd": 172.5
+      },
+      "canonical_url": "https://llcformation.cc/states/indiana"
+    },
+    {
+      "code": "IA",
+      "slug": "iowa",
+      "name": "Iowa",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 15,
+        "year_one_state_usd": 65,
+        "three_year_state_usd": 95,
+        "five_year_state_usd": 125,
+        "diy_year_one_with_agent_usd": 164,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+        "official_formation_quote": "Certificate of Organization - $50",
+        "official_report_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 30,
+        "year_one_state_usd": 80,
+        "five_year_state_usd": 200
+      },
+      "canonical_url": "https://llcformation.cc/states/iowa"
+    },
+    {
+      "code": "KS",
+      "slug": "kansas",
+      "name": "Kansas",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 85,
+        "yearly_state_fee_usd": 45,
+        "year_one_state_usd": 130,
+        "three_year_state_usd": 220,
+        "five_year_state_usd": 310,
+        "diy_year_one_with_agent_usd": 229,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.ks.gov/forms/business_services/dl.pdf",
+        "official_formation_quote": "Online Articles of Organization: ..................... $85",
+        "official_report_url": "https://sos.ks.gov/forms/business_services/ILC.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 85,
+        "yearly_state_fee_usd": 45,
+        "year_one_state_usd": 130,
+        "five_year_state_usd": 310
+      },
+      "canonical_url": "https://llcformation.cc/states/kansas"
+    },
+    {
+      "code": "KY",
+      "slug": "kentucky",
+      "name": "Kentucky",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 40,
+        "yearly_state_fee_usd": 15,
+        "year_one_state_usd": 55,
+        "three_year_state_usd": 85,
+        "five_year_state_usd": 115,
+        "diy_year_one_with_agent_usd": 154,
+        "report_frequency": "annual",
+        "minimum_tax_usd": 175,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.ky.gov/bus/business-filings/Pages/Fees.aspx",
+        "official_formation_quote": "Articles of Organization: $40.00",
+        "official_report_url": "https://www.sos.ky.gov/bus/business-filings/Pages/Annual-Reports.aspx"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 15,
+        "year_one_state_usd": 65,
+        "five_year_state_usd": 125
+      },
+      "canonical_url": "https://llcformation.cc/states/kentucky"
+    },
+    {
+      "code": "LA",
+      "slug": "louisiana",
+      "name": "Louisiana",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 35,
+        "year_one_state_usd": 160,
+        "three_year_state_usd": 230,
+        "five_year_state_usd": 300,
+        "diy_year_one_with_agent_usd": 259,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf",
+        "official_formation_quote": "Articles of Organization-Louisiana Limited Liability Company  $125",
+        "official_report_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 95,
+        "yearly_state_fee_usd": 35,
+        "year_one_state_usd": 130,
+        "five_year_state_usd": 270
+      },
+      "canonical_url": "https://llcformation.cc/states/louisiana"
+    },
+    {
+      "code": "ME",
+      "slug": "maine",
+      "name": "Maine",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 175,
+        "yearly_state_fee_usd": 85,
+        "year_one_state_usd": 260,
+        "three_year_state_usd": 430,
+        "five_year_state_usd": 600,
+        "diy_year_one_with_agent_usd": 359,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf",
+        "official_formation_quote": "Filing Fee $175.00",
+        "official_report_url": "https://www.maine.gov/sos/corporations-commissions/incorporating-resources/corporations-commissions/filing-requirement-reminders"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 145,
+        "yearly_state_fee_usd": 85,
+        "year_one_state_usd": 230,
+        "five_year_state_usd": 570
+      },
+      "canonical_url": "https://llcformation.cc/states/maine"
+    },
+    {
+      "code": "MD",
+      "slug": "maryland",
+      "name": "Maryland",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 300,
+        "year_one_state_usd": 400,
+        "three_year_state_usd": 1000,
+        "five_year_state_usd": 1600,
+        "diy_year_one_with_agent_usd": 499,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule",
+        "official_formation_quote": "Limited Liability Company Articles of Organization\n | $100.00",
+        "official_report_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 120,
+        "yearly_state_fee_usd": 300,
+        "year_one_state_usd": 420,
+        "five_year_state_usd": 1620
+      },
+      "canonical_url": "https://llcformation.cc/states/maryland"
+    },
+    {
+      "code": "MA",
+      "slug": "massachusetts",
+      "name": "Massachusetts",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 500,
+        "yearly_state_fee_usd": 500,
+        "year_one_state_usd": 1000,
+        "three_year_state_usd": 2000,
+        "five_year_state_usd": 3000,
+        "diy_year_one_with_agent_usd": 1099,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+        "official_formation_quote": "Certificate of Organization (Professional) $500.00 $500.00 plus $20.00 expedite fee MAINTAIN Annual Report $500.00",
+        "official_report_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 275,
+        "yearly_state_fee_usd": 125,
+        "year_one_state_usd": 400,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/massachusetts"
+    },
+    {
+      "code": "MI",
+      "slug": "michigan",
+      "name": "Michigan",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 75,
+        "three_year_state_usd": 125,
+        "five_year_state_usd": 175,
+        "diy_year_one_with_agent_usd": 174,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
+        "official_formation_quote": null,
+        "official_report_url": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": null,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/michigan"
+    },
+    {
+      "code": "MN",
+      "slug": "minnesota",
+      "name": "Minnesota",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 155,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 155,
+        "three_year_state_usd": 155,
+        "five_year_state_usd": 155,
+        "diy_year_one_with_agent_usd": 254,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.mn.gov/media/1824/llcarticlesoforganization.pdf",
+        "official_formation_quote": "Filing Fee: $155 for expedited service in-person and online filings, $135 if by mail",
+        "official_report_url": "https://www.revisor.mn.gov/statutes/cite/322C.0208"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 155,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 155,
+        "five_year_state_usd": 155
+      },
+      "canonical_url": "https://llcformation.cc/states/minnesota"
+    },
+    {
+      "code": "MS",
+      "slug": "mississippi",
+      "name": "Mississippi",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 50,
+        "three_year_state_usd": 50,
+        "five_year_state_usd": 50,
+        "diy_year_one_with_agent_usd": 149,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
+        "official_formation_quote": "F0100   MS LLC Certificate of Formation  $50",
+        "official_report_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 100,
+        "five_year_state_usd": 300
+      },
+      "canonical_url": "https://llcformation.cc/states/mississippi"
+    },
+    {
+      "code": "MO",
+      "slug": "missouri",
+      "name": "Missouri",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 50,
+        "three_year_state_usd": 50,
+        "five_year_state_usd": 50,
+        "diy_year_one_with_agent_usd": 149,
+        "report_frequency": "none",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.mo.gov/business/faqs",
+        "official_formation_quote": "The savings for filing articles of organization for a limited liability company online is $55.00 ($50.00 online versus $105.00 by paper).",
+        "official_report_url": "https://www.sos.mo.gov/business/faqs"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 58,
+        "yearly_state_fee_usd": 20,
+        "year_one_state_usd": 78,
+        "five_year_state_usd": 158
+      },
+      "canonical_url": "https://llcformation.cc/states/missouri"
+    },
+    {
+      "code": "MT",
+      "slug": "montana",
+      "name": "Montana",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 35,
+        "yearly_state_fee_usd": 35,
+        "year_one_state_usd": 70,
+        "three_year_state_usd": 140,
+        "five_year_state_usd": 210,
+        "diy_year_one_with_agent_usd": 169,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+        "official_formation_quote": "Articles of Organization  ................................................................................ $35.00",
+        "official_report_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 35,
+        "yearly_state_fee_usd": 35,
+        "year_one_state_usd": 70,
+        "five_year_state_usd": 210
+      },
+      "canonical_url": "https://llcformation.cc/states/montana"
+    },
+    {
+      "code": "NE",
+      "slug": "nebraska",
+      "name": "Nebraska",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 15,
+        "year_one_state_usd": 115,
+        "three_year_state_usd": 145,
+        "five_year_state_usd": 175,
+        "diy_year_one_with_agent_usd": 214,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateOfOrganization.pdf",
+        "official_formation_quote": "FILING FEE: $110.00 (In-Office) / $100.00 (Online)",
+        "official_report_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Reinstatement/DLLCReinstatement.pdf"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/nebraska"
+    },
+    {
+      "code": "NV",
+      "slug": "nevada",
+      "name": "Nevada",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 225,
+        "yearly_state_fee_usd": 350,
+        "year_one_state_usd": 575,
+        "three_year_state_usd": 1275,
+        "five_year_state_usd": 1975,
+        "diy_year_one_with_agent_usd": 674,
+        "report_frequency": "annual",
+        "minimum_tax_usd": 200,
+        "publication_required": false,
+        "official_formation_url": "https://bizhub.nv.gov/filing-processing-fees",
+        "official_formation_quote": "Articles of Organization $75.00",
+        "official_report_url": "https://bizhub.nv.gov/filing-processing-fees"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 75,
+        "yearly_state_fee_usd": 650,
+        "year_one_state_usd": 725,
+        "five_year_state_usd": 3325
+      },
+      "canonical_url": "https://llcformation.cc/states/nevada"
+    },
+    {
+      "code": "NH",
+      "slug": "new-hampshire",
+      "name": "New Hampshire",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 100,
+        "year_one_state_usd": 200,
+        "three_year_state_usd": 400,
+        "five_year_state_usd": 600,
+        "diy_year_one_with_agent_usd": 299,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+        "official_formation_quote": "Certificate of Formation $100",
+        "official_report_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": null,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/new-hampshire"
+    },
+    {
+      "code": "NJ",
+      "slug": "new-jersey",
+      "name": "New Jersey",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 75,
+        "year_one_state_usd": 175,
+        "three_year_state_usd": 325,
+        "five_year_state_usd": 475,
+        "diy_year_one_with_agent_usd": 274,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.nj.gov/treasury/revenue/fees.shtml",
+        "official_formation_quote": "Certificate of formation $100.00",
+        "official_report_url": "https://www.nj.gov/treasury/revenue/fees.shtml"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 75,
+        "year_one_state_usd": 175,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/new-jersey"
+    },
+    {
+      "code": "NM",
+      "slug": "new-mexico",
+      "name": "New Mexico",
+      "read_on": "2026-12-04",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 50,
+        "three_year_state_usd": 50,
+        "five_year_state_usd": 50,
+        "diy_year_one_with_agent_usd": 149,
+        "report_frequency": "none",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63",
+        "official_formation_quote": "A.  for filing the original articles of organization and issuing a certificate of organization, fifty dollars ($50.00);",
+        "official_report_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": null,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/new-mexico"
+    },
+    {
+      "code": "NY",
+      "slug": "new-york",
+      "name": "New York",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": false,
+        "filing_fee_usd": 250,
+        "yearly_state_fee_usd": 4.5,
+        "year_one_state_usd": 254.5,
+        "three_year_state_usd": null,
+        "five_year_state_usd": null,
+        "diy_year_one_with_agent_usd": 353.5,
+        "report_frequency": "biennial",
+        "minimum_tax_usd": null,
+        "publication_required": true,
+        "official_formation_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0",
+        "official_formation_quote": "Filing fee $200",
+        "official_report_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": null,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/new-york"
+    },
+    {
+      "code": "NC",
+      "slug": "north-carolina",
+      "name": "North Carolina",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 200,
+        "year_one_state_usd": 325,
+        "three_year_state_usd": 725,
+        "five_year_state_usd": 1125,
+        "diy_year_one_with_agent_usd": 424,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sosnc.gov/fees",
+        "official_formation_quote": "Articles of Organization $125.00",
+        "official_report_url": "https://b2b.sosnc.gov/frequently_asked_questions/by_title/_BRD_FAQ_Annual_Reports"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 150,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/north-carolina"
+    },
+    {
+      "code": "ND",
+      "slug": "north-dakota",
+      "name": "North Dakota",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 135,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 185,
+        "three_year_state_usd": 285,
+        "five_year_state_usd": 385,
+        "diy_year_one_with_agent_usd": 284,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc",
+        "official_formation_quote": "Registration (domestic and foreign) - $135",
+        "official_report_url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 125,
+        "five_year_state_usd": 225
+      },
+      "canonical_url": "https://llcformation.cc/states/north-dakota"
+    },
+    {
+      "code": "OH",
+      "slug": "ohio",
+      "name": "Ohio",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 99,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 99,
+        "three_year_state_usd": 99,
+        "five_year_state_usd": 99,
+        "diy_year_one_with_agent_usd": 198,
+        "report_frequency": "none",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.ohiosos.gov/business/business-filing-forms",
+        "official_formation_quote": null,
+        "official_report_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2025-state-agency-fees-sos.pdf"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 99,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 99,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/ohio"
+    },
+    {
+      "code": "OK",
+      "slug": "oklahoma",
+      "name": "Oklahoma",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 125,
+        "three_year_state_usd": 175,
+        "five_year_state_usd": 225,
+        "diy_year_one_with_agent_usd": 224,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+        "official_formation_quote": "Articles of Organization - Oklahoma LLC 18 OS 2055\n| $100.00",
+        "official_report_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 50,
+        "yearly_state_fee_usd": 10,
+        "year_one_state_usd": 60,
+        "five_year_state_usd": 100
+      },
+      "canonical_url": "https://llcformation.cc/states/oklahoma"
+    },
+    {
+      "code": "OR",
+      "slug": "oregon",
+      "name": "Oregon",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 100,
+        "year_one_state_usd": 200,
+        "three_year_state_usd": 400,
+        "five_year_state_usd": 600,
+        "diy_year_one_with_agent_usd": 299,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.oregon.gov/business/documents/business-registry-forms/llc-articles.pdf",
+        "official_formation_quote": "Required Processing Fee $100",
+        "official_report_url": "https://sos.oregon.gov/business/pages/dont-be-misled.aspx"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 100,
+        "year_one_state_usd": 200,
+        "five_year_state_usd": 600
+      },
+      "canonical_url": "https://llcformation.cc/states/oregon"
+    },
+    {
+      "code": "PA",
+      "slug": "pennsylvania",
+      "name": "Pennsylvania",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 7,
+        "year_one_state_usd": 132,
+        "three_year_state_usd": 146,
+        "five_year_state_usd": 160,
+        "diy_year_one_with_agent_usd": 231,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments",
+        "official_formation_quote": "Certificate of Organization\n | $125",
+        "official_report_url": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 7,
+        "year_one_state_usd": 132,
+        "five_year_state_usd": 160
+      },
+      "canonical_url": "https://llcformation.cc/states/pennsylvania"
+    },
+    {
+      "code": "RI",
+      "slug": "rhode-island",
+      "name": "Rhode Island",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 150,
+        "yearly_state_fee_usd": 450,
+        "year_one_state_usd": 600,
+        "three_year_state_usd": 1500,
+        "five_year_state_usd": 2400,
+        "diy_year_one_with_agent_usd": 699,
+        "report_frequency": "annual",
+        "minimum_tax_usd": 400,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures",
+        "official_formation_quote": "Complete an initial application for Articles of Organization, a filing fee of $150; one year after the initial filing you will need to submit an annual report yearly for $50 per year",
+        "official_report_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 230,
+        "yearly_state_fee_usd": 450,
+        "year_one_state_usd": 680,
+        "five_year_state_usd": 2480
+      },
+      "canonical_url": "https://llcformation.cc/states/rhode-island"
+    },
+    {
+      "code": "SC",
+      "slug": "south-carolina",
+      "name": "South Carolina",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 110,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 110,
+        "three_year_state_usd": 110,
+        "five_year_state_usd": 110,
+        "diy_year_one_with_agent_usd": 209,
+        "report_frequency": "none",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.scstatehouse.gov/code/t33c044",
+        "official_formation_quote": "(1) articles of organization of a limited liability company: one hundred ten dollars.",
+        "official_report_url": "https://www.scstatehouse.gov/code/t33c044"
+      },
+      "corp": {
+        "complete": false,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": null,
+        "year_one_state_usd": null,
+        "five_year_state_usd": null
+      },
+      "canonical_url": "https://llcformation.cc/states/south-carolina"
+    },
+    {
+      "code": "SD",
+      "slug": "south-dakota",
+      "name": "South Dakota",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 150,
+        "yearly_state_fee_usd": 55,
+        "year_one_state_usd": 205,
+        "three_year_state_usd": 315,
+        "five_year_state_usd": 425,
+        "diy_year_one_with_agent_usd": 304,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sdsos.gov/general-information/filing-fees.aspx",
+        "official_formation_quote": "Domestic Articles of Organization |  Filed Electronically online | $150",
+        "official_report_url": "https://sdsos.gov/general-information/filing-fees.aspx"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 150,
+        "yearly_state_fee_usd": 55,
+        "year_one_state_usd": 205,
+        "five_year_state_usd": 425
+      },
+      "canonical_url": "https://llcformation.cc/states/south-dakota"
+    },
+    {
+      "code": "TN",
+      "slug": "tennessee",
+      "name": "Tennessee",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 300,
+        "yearly_state_fee_usd": 300,
+        "year_one_state_usd": 600,
+        "three_year_state_usd": 1200,
+        "five_year_state_usd": 1800,
+        "diy_year_one_with_agent_usd": 699,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.tn.gov/businesses/services/business-forms-fees",
+        "official_formation_quote": "Articles of Organization Limited Liability Company\n (PDF,\n 294.3KB)\n | \n SS-4270\n | \n $300*",
+        "official_report_url": "https://sos.tn.gov/businesses/faqs"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 20,
+        "year_one_state_usd": 120,
+        "five_year_state_usd": 200
+      },
+      "canonical_url": "https://llcformation.cc/states/tennessee"
+    },
+    {
+      "code": "TX",
+      "slug": "texas",
+      "name": "Texas",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 300,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 300,
+        "three_year_state_usd": 300,
+        "five_year_state_usd": 300,
+        "diy_year_one_with_agent_usd": 399,
+        "report_frequency": "none",
+        "minimum_tax_usd": 0,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.state.tx.us/corp/forms/205_boc.pdf",
+        "official_formation_quote": "Filing Fee: $300",
+        "official_report_url": null
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 300,
+        "yearly_state_fee_usd": 0,
+        "year_one_state_usd": 300,
+        "five_year_state_usd": 300
+      },
+      "canonical_url": "https://llcformation.cc/states/texas"
+    },
+    {
+      "code": "UT",
+      "slug": "utah",
+      "name": "Utah",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 59,
+        "yearly_state_fee_usd": 18,
+        "year_one_state_usd": 77,
+        "three_year_state_usd": 113,
+        "five_year_state_usd": 149,
+        "diy_year_one_with_agent_usd": 176,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf",
+        "official_formation_quote": "Limited liability company (LLC)  - certificate of organization $59",
+        "official_report_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 59,
+        "yearly_state_fee_usd": 18,
+        "year_one_state_usd": 77,
+        "five_year_state_usd": 149
+      },
+      "canonical_url": "https://llcformation.cc/states/utah"
+    },
+    {
+      "code": "VT",
+      "slug": "vermont",
+      "name": "Vermont",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 155,
+        "yearly_state_fee_usd": 45,
+        "year_one_state_usd": 200,
+        "three_year_state_usd": 290,
+        "five_year_state_usd": 380,
+        "diy_year_one_with_agent_usd": 299,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.vermont.gov/business-services/fees-statutes",
+        "official_formation_quote": "Articles of Organization\n | 11 V.S.A. § 4023\n | $155.00",
+        "official_report_url": "https://sos.vermont.gov/business-services/fees-statutes"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 155,
+        "yearly_state_fee_usd": 60,
+        "year_one_state_usd": 215,
+        "five_year_state_usd": 455
+      },
+      "canonical_url": "https://llcformation.cc/states/vermont"
+    },
+    {
+      "code": "VA",
+      "slug": "virginia",
+      "name": "Virginia",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 150,
+        "three_year_state_usd": 250,
+        "five_year_state_usd": 350,
+        "diy_year_one_with_agent_usd": 249,
+        "report_frequency": "none",
+        "minimum_tax_usd": 50,
+        "publication_required": false,
+        "official_formation_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/",
+        "official_formation_quote": "For filing any one of the following, the fee shall be $100:",
+        "official_report_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/article11/"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 75,
+        "yearly_state_fee_usd": 50,
+        "year_one_state_usd": 125,
+        "five_year_state_usd": 325
+      },
+      "canonical_url": "https://llcformation.cc/states/virginia"
+    },
+    {
+      "code": "WA",
+      "slug": "washington",
+      "name": "Washington",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 180,
+        "yearly_state_fee_usd": 70,
+        "year_one_state_usd": 250,
+        "three_year_state_usd": 390,
+        "five_year_state_usd": 530,
+        "diy_year_one_with_agent_usd": 349,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
+        "official_formation_quote": "Original Filings\n | $180",
+        "official_report_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 180,
+        "yearly_state_fee_usd": 70,
+        "year_one_state_usd": 250,
+        "five_year_state_usd": 530
+      },
+      "canonical_url": "https://llcformation.cc/states/washington"
+    },
+    {
+      "code": "WV",
+      "slug": "west-virginia",
+      "name": "West Virginia",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 125,
+        "three_year_state_usd": 175,
+        "five_year_state_usd": 225,
+        "diy_year_one_with_agent_usd": 224,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://sos.wv.gov/sites/default/files/2026-08/lld-1.pdf",
+        "official_formation_quote": "FILING FEE: $100",
+        "official_report_url": "https://sos.wv.gov/sites/default/files/2026-07/annualreportllc.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 125,
+        "five_year_state_usd": 225
+      },
+      "canonical_url": "https://llcformation.cc/states/west-virginia"
+    },
+    {
+      "code": "WI",
+      "slug": "wisconsin",
+      "name": "Wisconsin",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 130,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 155,
+        "three_year_state_usd": 205,
+        "five_year_state_usd": 255,
+        "diy_year_one_with_agent_usd": 254,
+        "report_frequency": "annual",
+        "minimum_tax_usd": null,
+        "publication_required": false,
+        "official_formation_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
+        "official_formation_quote": "| ​$130.00",
+        "official_report_url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP5i.pdf"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 125,
+        "five_year_state_usd": 225
+      },
+      "canonical_url": "https://llcformation.cc/states/wisconsin"
+    },
+    {
+      "code": "WY",
+      "slug": "wyoming",
+      "name": "Wyoming",
+      "read_on": "2026-11-30",
+      "llc": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 60,
+        "year_one_state_usd": 160,
+        "three_year_state_usd": 280,
+        "five_year_state_usd": 400,
+        "diy_year_one_with_agent_usd": 259,
+        "report_frequency": "annual",
+        "minimum_tax_usd": 60,
+        "publication_required": false,
+        "official_formation_url": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf",
+        "official_formation_quote": "Articles of Organization*/Continuance/Domestication ....................................... $100.00",
+        "official_report_url": "https://sos.wyo.gov/faqs.aspx?root=BUS"
+      },
+      "corp": {
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 60,
+        "year_one_state_usd": 160,
+        "five_year_state_usd": 400
+      },
+      "canonical_url": "https://llcformation.cc/states/wyoming"
+    }
+  ]
+}
