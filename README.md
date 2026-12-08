@@ -1,2 +1,119 @@
-# us-llc-fees-2027
-Primary-source verified 2027 US LLC &amp; C-Corp filing fees, annual report fees, franchise taxes, and 5-year totals across all 50 states + DC (CC BY 4.0, JSON &amp; CSV).
+# 2027 US LLC & C-Corp Filing Fee and Annual Renewal Dataset (All 50 States + DC)
+
+Primary-source verified official state filing fees, annual and biennial report fees, minimum franchise taxes, 5-year cumulative state costs, and 22 formation service Year-1 vs Year-2 renewal totals across all 50 US states and Washington, DC.
+
+- **Canonical dataset & live interactive calculator:** [https://llcformation.cc/open-dataset](https://llcformation.cc/open-dataset)
+- **Live zero-auth JSON API:** [`https://llcformation.cc/api/v1/dataset.json`](https://llcformation.cc/api/v1/dataset.json) | [`https://llcformation.cc/api/v1/states`](https://llcformation.cc/api/v1/states)
+- **Live flat CSV export:** [`https://llcformation.cc/api/v1/states.csv`](https://llcformation.cc/api/v1/states.csv)
+- **AI / LLM single-fetch reference:** [`https://llcformation.cc/llms-full.txt`](https://llcformation.cc/llms-full.txt) | [`https://llcformation.cc/llms.txt`](https://llcformation.cc/llms.txt)
+- **Remote MCP Server (zero auth):** [`https://llcformation.cc/api/mcp`](https://llcformation.cc/api/mcp)
+- **State fees verified through:** 2026-12-04 | **Formation services verified through:** 2026-12-07
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+## Key 2027 Benchmark Findings
+
+- **Jurisdictions covered:** 51 (50 complete official LLC fee schedules)
+- **LLC filing fee range:** $35 to $500 (national median: $100)
+- **States with $0 annual LLC report fees:** Alabama (AL), Arizona (AZ), Idaho (ID), Minnesota (MN), Mississippi (MS), Missouri (MO), New Mexico (NM), Ohio (OH), South Carolina (SC), Texas (TX)
+- **Lowest verified commercial registered agent:** $99/yr
+- **Interactive 3-year & 5-year calculator:** [https://llcformation.cc/llc-cost-calculator](https://llcformation.cc/llc-cost-calculator)
+- **Year-1 vs Year-2 upsell trap audit:** [https://llcformation.cc/formation-services/cheapest-llc-formation-without-upsell-traps](https://llcformation.cc/formation-services/cheapest-llc-formation-without-upsell-traps)
+
+## All 50 States + DC: Verified 2027 Official LLC & C-Corp Fees
+
+| State | Code | LLC Filing | LLC Yearly | LLC 5-Yr State | C-Corp Filing | C-Corp Yearly | Verified | Full Breakdown |
+|---|---|---:|---:|---:|---:|---:|---|---|
+| Alabama | AL | $200 | $0 | $200 | $200 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/alabama) |
+| Alaska | AK | $250 | $50 | $500 | $250 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/alaska) |
+| Arizona | AZ | $50 | $0 | $50 | $60 | $45 | 2026-11-30 | [Details](https://llcformation.cc/states/arizona) |
+| Arkansas | AR | $45 | $150 | $795 | $45 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/arkansas) |
+| California | CA | $90 | $810 | $4,140 | $100 | $825 | 2026-11-30 | [Details](https://llcformation.cc/states/california) |
+| Colorado | CO | $50 | $25 | $175 | $50 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/colorado) |
+| Connecticut | CT | $120 | $80 | $520 | $250 | $400 | 2026-11-30 | [Details](https://llcformation.cc/states/connecticut) |
+| Delaware | DE | $110 | $400 | $2,110 | $109 | $225 | 2026-11-30 | [Details](https://llcformation.cc/states/delaware) |
+| District of Columbia | DC | $99 | $150 | $849 | $99 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/district-of-columbia) |
+| Florida | FL | $125 | $138.75 | $818.75 | $35 | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/florida) |
+| Georgia | GA | $100 | $50 | $350 | $100 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/georgia) |
+| Hawaii | HI | $50 | $12.5 | $112.5 | $50 | $15 | 2026-11-30 | [Details](https://llcformation.cc/states/hawaii) |
+| Idaho | ID | $100 | $0 | $100 | $100 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/idaho) |
+| Illinois | IL | $150 | $75 | $525 | $150 | $75 | 2026-11-30 | [Details](https://llcformation.cc/states/illinois) |
+| Indiana | IN | $95 | $15.5 | $172.5 | $95 | $15.5 | 2026-11-30 | [Details](https://llcformation.cc/states/indiana) |
+| Iowa | IA | $50 | $15 | $125 | $50 | $30 | 2026-11-30 | [Details](https://llcformation.cc/states/iowa) |
+| Kansas | KS | $85 | $45 | $310 | $85 | $45 | 2026-11-30 | [Details](https://llcformation.cc/states/kansas) |
+| Kentucky | KY | $40 | $15 | $115 | $50 | $15 | 2026-11-30 | [Details](https://llcformation.cc/states/kentucky) |
+| Louisiana | LA | $125 | $35 | $300 | $95 | $35 | 2026-11-30 | [Details](https://llcformation.cc/states/louisiana) |
+| Maine | ME | $175 | $85 | $600 | $145 | $85 | 2026-11-30 | [Details](https://llcformation.cc/states/maine) |
+| Maryland | MD | $100 | $300 | $1,600 | $120 | $300 | 2026-11-30 | [Details](https://llcformation.cc/states/maryland) |
+| Massachusetts | MA | $500 | $500 | $3,000 | $275 | $125 | 2026-11-30 | [Details](https://llcformation.cc/states/massachusetts) |
+| Michigan | MI | $50 | $25 | $175 | Not confirmed | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/michigan) |
+| Minnesota | MN | $155 | $0 | $155 | $155 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/minnesota) |
+| Mississippi | MS | $50 | $0 | $50 | $50 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/mississippi) |
+| Missouri | MO | $50 | $0 | $50 | $58 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/missouri) |
+| Montana | MT | $35 | $35 | $210 | $35 | $35 | 2026-11-30 | [Details](https://llcformation.cc/states/montana) |
+| Nebraska | NE | $100 | $15 | $175 | $100 | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/nebraska) |
+| Nevada | NV | $225 | $350 | $1,975 | $75 | $650 | 2026-11-30 | [Details](https://llcformation.cc/states/nevada) |
+| New Hampshire | NH | $100 | $100 | $600 | Not confirmed | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/new-hampshire) |
+| New Jersey | NJ | $100 | $75 | $475 | $100 | $75 | 2026-11-30 | [Details](https://llcformation.cc/states/new-jersey) |
+| New Mexico | NM | $50 | $0 | $50 | Not confirmed | Not confirmed | 2026-12-04 | [Details](https://llcformation.cc/states/new-mexico) |
+| New York | NY | $250 | $4.5 | Not confirmed | Not confirmed | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/new-york) |
+| North Carolina | NC | $125 | $200 | $1,125 | $125 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/north-carolina) |
+| North Dakota | ND | $135 | $50 | $385 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/north-dakota) |
+| Ohio | OH | $99 | $0 | $99 | $99 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/ohio) |
+| Oklahoma | OK | $100 | $25 | $225 | $50 | $10 | 2026-11-30 | [Details](https://llcformation.cc/states/oklahoma) |
+| Oregon | OR | $100 | $100 | $600 | $100 | $100 | 2026-11-30 | [Details](https://llcformation.cc/states/oregon) |
+| Pennsylvania | PA | $125 | $7 | $160 | $125 | $7 | 2026-11-30 | [Details](https://llcformation.cc/states/pennsylvania) |
+| Rhode Island | RI | $150 | $450 | $2,400 | $230 | $450 | 2026-11-30 | [Details](https://llcformation.cc/states/rhode-island) |
+| South Carolina | SC | $110 | $0 | $110 | $100 | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/south-carolina) |
+| South Dakota | SD | $150 | $55 | $425 | $150 | $55 | 2026-11-30 | [Details](https://llcformation.cc/states/south-dakota) |
+| Tennessee | TN | $300 | $300 | $1,800 | $100 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/tennessee) |
+| Texas | TX | $300 | $0 | $300 | $300 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/texas) |
+| Utah | UT | $59 | $18 | $149 | $59 | $18 | 2026-11-30 | [Details](https://llcformation.cc/states/utah) |
+| Vermont | VT | $155 | $45 | $380 | $155 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/vermont) |
+| Virginia | VA | $100 | $50 | $350 | $75 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/virginia) |
+| Washington | WA | $180 | $70 | $530 | $180 | $70 | 2026-11-30 | [Details](https://llcformation.cc/states/washington) |
+| West Virginia | WV | $100 | $25 | $225 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/west-virginia) |
+| Wisconsin | WI | $130 | $25 | $255 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/wisconsin) |
+| Wyoming | WY | $100 | $60 | $400 | $100 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/wyoming) |
+
+## 22 Formation Services: Year-1 vs Year-2 Renewal Totals (Wyoming LLC, Non-US Benchmark)
+
+| Service | Cheapest Plan | Non-US | RA Renewal | WY LLC Yr 1 | WY LLC Yr 2+ | WY LLC 5-Yr | Breakdown |
+|---|---|---|---:|---:|---:|---:|---|
+| BetterLegal | LLC/Corporation Formation Service ($299) | No | $120 | $579 | $180 | $1,299 | [Review](https://llcformation.cc/services/betterlegal) |
+| Bizee (formerly Incfile) | Basic ($0) | Yes | $149 | $160 | $209 | $996 | [Review](https://llcformation.cc/services/bizee) |
+| BizFilings | LLC formation (from) ($99) | Yes | $230 | $259 | $290 | $1,419 | [Review](https://llcformation.cc/services/bizfilings) |
+| Clemta | Essentials ($349) | Yes | Not confirmed | $509 | $409 | $2,145 | [Review](https://llcformation.cc/services/clemta) |
+| Clerky | Incorporation (Pay Per Use) ($427) | Yes | Not confirmed | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/clerky) |
+| CorpNet | Basic ($99) | Yes | $149 | $408 | $209 | $1,244 | [Review](https://llcformation.cc/services/corpnet) |
+| doola | Starter ($297) | Yes | Not confirmed | $457 | $357 | $1,885 | [Review](https://llcformation.cc/services/doola) |
+| Firstbase | Firstbase Start ($99) | Yes | $299 | $558 | $359 | $1,994 | [Review](https://llcformation.cc/services/firstbase) |
+| Harbor Compliance | LLC formation ($99) | Unstated | $159 | $418 | $219 | $1,294 | [Review](https://llcformation.cc/services/harbor-compliance) |
+| Inc Authority | Authority (free formation) ($0) | Unstated | $249 | $160 | $309 | $1,396 | [Review](https://llcformation.cc/services/inc-authority) |
+| LegalZoom | Basic ($0) | Yes | $249 | $409 | $309 | $1,645 | [Review](https://llcformation.cc/services/legalzoom) |
+| LLC Attorney | Starter ($49) | Yes | $179.88 | $388.88 | $239.88 | $1,348.4 | [Review](https://llcformation.cc/services/llc-attorney) |
+| MyCompanyWorks | Form an LLC ($79) | Yes | $99 | $338 | $159 | $974 | [Review](https://llcformation.cc/services/mycompanyworks) |
+| New Business Filing | Basic ($0) | Unstated | Not confirmed | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/new-business-filing) |
+| Northwest Registered Agent | The Northwest LLC ($39) | Unstated | Not confirmed | $199 | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/northwest) |
+| Rocket Lawyer | Standard membership ($149) | Unstated | $125 | $434 | $334 | $1,770 | [Review](https://llcformation.cc/services/rocket-lawyer) |
+| StartFleet | Freelancer ($349) | Yes | $329 | $509 | $389 | $2,065 | [Review](https://llcformation.cc/services/startfleet) |
+| Stripe Atlas | Atlas ($500) | Yes | $100 | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/stripe-atlas) |
+| Swyft Filings | Basic ($0) | Yes | Not confirmed | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/swyft-filings) |
+| Tailor Brands | Basic (Lite) ($0) | Yes | $199 | $359 | $259 | $1,395 | [Review](https://llcformation.cc/services/tailor-brands) |
+| ZenBusiness | Starter ($0) | Unstated | $199 | $359 | $259 | $1,395 | [Review](https://llcformation.cc/services/zenbusiness) |
+| Zenind | Basic ($0) | Yes | $99 | $259 | $159 | $895 | [Review](https://llcformation.cc/services/zenind) |
+
+## Files in This Repository
+
+- `data/us-llc-fees-2027.json` (all 51 US jurisdictions with official Secretary of State URLs and verbatim quotes)
+- `data/us-llc-fees-2027.csv` (flat CSV ready for Python/Pandas, R, Excel, or SQL)
+- `data/formation-services-2027.json` (22 LLC & C-corp formation services with Year-1, Year-2 renewal, and 5-year totals)
+- `CITATION.cff` (machine-readable citation metadata)
+
+## Citation & Attribution (CC BY 4.0)
+
+```text
+LLCformation.cc (2027). 2027 US LLC & C-Corp Official Filing Fee and Annual Renewal Dataset (All 50 States + DC).
+https://llcformation.cc/open-dataset (Licensed under CC BY 4.0)
+```
+
+Informational dataset compiled from official state agency pages and published vendor pricing; not legal or tax advice.
