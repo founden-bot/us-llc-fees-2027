@@ -123,3 +123,32 @@ Informational dataset compiled from official state agency pages and published ve
 - [2027 Non-US Founder US LLC, Stripe, EIN & Virtual Address Playbook (PDF)](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
 - [2027 US LLC Formation Services Hidden-Fee & Year-2 Renewal Audit (PDF)](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
 - Live calculators & guides: [3-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator) | [2027 S-Corp Tax Calculator](https://llcformation.cc/s-corp-tax-calculator) | [CorpNet LLC Cost](https://llcformation.cc/services/corpnet) | [US LLC Without SSN](https://llcformation.cc/non-us-founders/llc-without-ssn) | [Step 2 Post-LLC Banking & Address Stack](https://llcformation.cc/post-llc-stack) | [35 Industry LLC Guides](https://llcformation.cc/llc-for)
+
+## Remote MCP Server
+
+LLCformation.cc hosts a public, read-only Streamable HTTP Model Context Protocol (MCP) server for querying official 2027 US LLC & C-corp fees and formation service costs across all 50 states and Washington, DC.
+
+- **Endpoint:** `https://llcformation.cc/api/mcp`
+- **Transport:** Streamable HTTP (`POST` JSON-RPC 2.0)
+- **Authentication:** None required (public, zero-auth, read-only)
+- **Server card:** `https://llcformation.cc/.well-known/mcp/server-card.json`
+
+### Connect (Claude Desktop / Cursor / MCP Clients)
+
+```json
+{
+  "mcpServers": {
+    "llcformation": {
+      "url": "https://llcformation.cc/api/mcp"
+    }
+  }
+}
+```
+
+### Tools
+
+- `get_state_llc_cost`: Returns official state filing fee, annual report fee, minimum franchise tax, and 5-year DIY total for any US state or DC.
+- `compare_formation_services`: Compares Year-1 and Year-2+ totals across 20+ LLC formation services for a chosen state, entity type, and US/non-US SSN status.
+- `get_cheapest_llc_states`: Ranks states with fully confirmed statutory schedules by 1-year and 5-year LLC cost.
+- `compare_two_states`: Compares two states side by side on filing fees, recurring taxes, and 5-year totals.
+- `get_formation_deals`: Lists verified active pricing and sales across LLC formation providers.
