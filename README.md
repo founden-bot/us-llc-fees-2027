@@ -117,3 +117,9 @@ https://llcformation.cc/open-dataset (Licensed under CC BY 4.0)
 ```
 
 Informational dataset compiled from official state agency pages and published vendor pricing; not legal or tax advice.
+
+## 2027 Free PDF Playbooks & Live Tools
+
+- [2027 Non-US Founder US LLC, Stripe, EIN & Virtual Address Playbook (PDF)](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
+- [2027 US LLC Formation Services Hidden-Fee & Year-2 Renewal Audit (PDF)](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
+- Live calculators & guides: [3-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator) | [2027 S-Corp Tax Calculator](https://llcformation.cc/s-corp-tax-calculator) | [CorpNet LLC Cost](https://llcformation.cc/services/corpnet) | [US LLC Without SSN](https://llcformation.cc/non-us-founders/llc-without-ssn) | [Step 2 Post-LLC Banking & Address Stack](https://llcformation.cc/post-llc-stack) | [35 Industry LLC Guides](https://llcformation.cc/llc-for)
