@@ -159,3 +159,9 @@ LLCformation.cc hosts a public, read-only Streamable HTTP Model Context Protocol
 - **Free Embeddable 50-State LLC Cost Calculator (CC BY 4.0 iframe):** https://llcformation.cc/embed/llc-cost-calculator
 - **December vs January 2027 Delayed Effective Date Guide:** https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
 - **50-State Delayed-Effective-Date CSV/JSON (v2027.2):** https://github.com/founden-bot/us-llc-formation-costs-2027/releases/tag/v2027.2
+
+## Interactive Tools, Verified Offers & Partnerships
+- **3-Tap Launch-Stack Matcher:** https://llcformation.cc/matcher
+- **Embeddable 50-State Calculator Widget (1-click iframe):** https://llcformation.cc/embed/llc-cost-calculator
+- **Verified 2027 Formation Codes & Direct Offers:** https://llcformation.cc/codes
+- **CPA, Attorney & Newsletter Partnerships (Q1 2027):** https://llcformation.cc/sponsor
