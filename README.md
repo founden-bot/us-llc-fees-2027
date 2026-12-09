@@ -152,3 +152,10 @@ LLCformation.cc hosts a public, read-only Streamable HTTP Model Context Protocol
 - `get_cheapest_llc_states`: Ranks states with fully confirmed statutory schedules by 1-year and 5-year LLC cost.
 - `compare_two_states`: Compares two states side by side on filing fees, recurring taxes, and 5-year totals.
 - `get_formation_deals`: Lists verified active pricing and sales across LLC formation providers.
+
+## 2027 Interactive Tools & Delayed-Effective-Date Dataset
+
+- **Interactive 3-Tap Launch-Stack Matcher:** https://llcformation.cc/matcher
+- **Free Embeddable 50-State LLC Cost Calculator (CC BY 4.0 iframe):** https://llcformation.cc/embed/llc-cost-calculator
+- **December vs January 2027 Delayed Effective Date Guide:** https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
+- **50-State Delayed-Effective-Date CSV/JSON (v2027.2):** https://github.com/founden-bot/us-llc-formation-costs-2027/releases/tag/v2027.2
