@@ -6,7 +6,7 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **Live zero-auth JSON API:** [`https://llcformation.cc/api/v1/dataset.json`](https://llcformation.cc/api/v1/dataset.json) | [`https://llcformation.cc/api/v1/states`](https://llcformation.cc/api/v1/states)
 - **Live flat CSV export:** [`https://llcformation.cc/api/v1/states.csv`](https://llcformation.cc/api/v1/states.csv)
 - **AI / LLM single-fetch reference:** [`https://llcformation.cc/llms-full.txt`](https://llcformation.cc/llms-full.txt) | [`https://llcformation.cc/llms.txt`](https://llcformation.cc/llms.txt)
-- **Remote MCP Server (zero auth):** [`https://llcformation.cc/api/mcp`](https://llcformation.cc/api/mcp)
+- **Remote MCP Server (zero auth, 14 tools):** [`https://llcformation.cc/api/mcp`](https://llcformation.cc/api/mcp) ([Server Card](https://llcformation.cc/.well-known/mcp/server-card.json)) - includes `check_llc_banking_mailbox_stack`, `calculate_state_llc_fee_renewals`, `get_llc_tax_compliance_guide`, `compare_llc_registered_agents`, `calculate_llc_vs_scorp_savings`, `estimate_first_year_llc_budget`, and `match_state_llc_stack`.
 - **State fees verified through:** 2026-12-04 | **Formation services verified through:** 2026-12-07
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
@@ -18,6 +18,20 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **Lowest verified commercial registered agent:** $99/yr
 - **Interactive 3-year & 5-year calculator:** [https://llcformation.cc/llc-cost-calculator](https://llcformation.cc/llc-cost-calculator)
 - **Year-1 vs Year-2 upsell trap audit:** [https://llcformation.cc/formation-services/cheapest-llc-formation-without-upsell-traps](https://llcformation.cc/formation-services/cheapest-llc-formation-without-upsell-traps)
+
+
+## 2027 Interactive Calculators, Banking KYC Hubs & Business-Type Blueprints
+
+- **Non-US Founder US Bank & CMRA Virtual Mailbox Eligibility Checker:** [https://llcformation.cc/tools/non-us-founder-bank-and-mailbox-eligibility-checker](https://llcformation.cc/tools/non-us-founder-bank-and-mailbox-eligibility-checker)
+- **12 US Banking KYC, CMRA Virtual Mailbox & Compliance Hubs:** [https://llcformation.cc/banking-mailboxes](https://llcformation.cc/banking-mailboxes)
+- **50-State 3-Year LLC Filing, Renewal & Registered Agent Calculator:** [https://llcformation.cc/tools/state-llc-fee-renewal-calculator](https://llcformation.cc/tools/state-llc-fee-renewal-calculator)
+- **2027 LLC vs S-Corp Self-Employment Tax Savings Calculator:** [https://llcformation.cc/tools/llc-vs-scorp-calculator](https://llcformation.cc/tools/llc-vs-scorp-calculator)
+- **2027 Annual Compliance & Renewal Cost Checker:** [https://llcformation.cc/tools/annual-compliance-cost](https://llcformation.cc/tools/annual-compliance-cost)
+- **2027 First-Year LLC & C-Corp Startup Budget Estimator:** [https://llcformation.cc/tools/startup-budget](https://llcformation.cc/tools/startup-budget)
+- **50-State LLC, Registered Agent & Virtual Mailbox Selector:** [https://llcformation.cc/tools/state-llc-matcher](https://llcformation.cc/tools/state-llc-matcher)
+- **12 Business-Type LLC Blueprints (E-Commerce, SaaS/AI, Real Estate, Consulting, Trucking, Creators, Amazon FBA, Airbnb, Holding Co):** [https://llcformation.cc/business-types](https://llcformation.cc/business-types)
+- **12 Q1 2027 Tax, EIN, S-Corp & Foreign-Qualification Playbooks:** [https://llcformation.cc/tax-compliance](https://llcformation.cc/tax-compliance)
+- **22 Head-to-Head Provider & Mailbox Switcher Hubs:** [https://llcformation.cc/vs](https://llcformation.cc/vs)
 
 ## All 50 States + DC: Verified 2027 Official LLC & C-Corp Fees
 
