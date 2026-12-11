@@ -10,6 +10,24 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **State fees verified through:** 2026-12-04 | **Formation services verified through:** 2026-12-07
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
+
+## January 1, 2027 Founder Corridor Playbooks & Embeddable 50-State Widget (CC BY 4.0)
+
+Forming in December 2026 with a January 1, 2027 delayed effective date avoids a 2026 stub tax year (saving Delaware's $400 annual LLC tax and pushing initial foreign-owned LLC IRS Form 5472 filings from April 15, 2027 to April 15, 2028):
+
+- **Main 2027 Guide & Timing Cutoffs:** [Starting a US LLC in 2027](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) | [December vs January 1, 2027 Delayed Effective Dates](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)
+- **All 6 Regional Jan 1, 2027 Launch Stacks:** [Hub](https://llcformation.cc/jan-1-2027-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [EU & EEA Founders](https://llcformation.cc/jan-1-2027-llc-stack/eu-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [UK Founders (HMRC Hybrid Rules)](https://llcformation.cc/jan-1-2027-llc-stack/uk-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [LATAM Founders](https://llcformation.cc/jan-1-2027-llc-stack/latam-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [Canadian Founders (CRA Trap)](https://llcformation.cc/jan-1-2027-llc-stack/canada-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [Australian Founders (ATO Div 830)](https://llcformation.cc/jan-1-2027-llc-stack/australia-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) · [US Resident Founders](https://llcformation.cc/jan-1-2027-llc-stack/us-founders?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)
+- **Live 50-State Fees & Delayed-Date JSON Feed:** [`https://llcformation.cc/api/v1/llc-fees`](https://llcformation.cc/api/v1/llc-fees) (zero auth, CORS `*`, CC BY 4.0)
+
+### Free Embeddable 2027 50-State LLC Cost & Deadline Widget (Zero Signup)
+
+CPA firms, startup newsletters, and founder guides can embed the live 50-state lookup widget directly:
+
+```html
+<iframe src="https://llcformation.cc/embed/llc-cost-deadline-widget?state=wyoming&nonus=1" title="2027 50-State LLC Cost & Deadline Widget by LLCformation.cc" width="100%" height="430" style="border:0;border-radius:12px;max-width:680px;" loading="lazy"></iframe>
+<p style="font-size:12px;margin-top:6px;">2027 50-state LLC fee &amp; deadline data by <a href="https://llcformation.cc/jan-1-2027-llc-stack" rel="noopener">LLCformation.cc</a> (CC BY 4.0).</p>
+```
+
 ## Key 2027 Benchmark Findings
 
 - **Jurisdictions covered:** 51 (50 complete official LLC fee schedules)
