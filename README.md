@@ -11,6 +11,14 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 
+
+## January 2027 Peak Reference: Delayed Effective Dates, EIN Without SSN & Form 5472 (Updated 16 Dec 2026)
+
+- **December 2026 vs January 1, 2027 Delayed Effective Date Rules (Top 10 States):** Filing in December with a January 1, 2027 effective date skips a 2026 stub federal tax year, Delaware's **$400** annual LLC tax for 2026, and a 2026 stub Form 5472 cycle (California does not allow delayed effective dates on original articles, so file on or after Jan 1 to skip its **$800** 2026 tax). Full interactive guide: https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
+- **IRS Form 5472 & Pro Forma Form 1120 (Foreign-Owned Single-Member LLCs):** Due **April 15** (automatic 6-month extension via Form 7004). Penalty is **$25,000** initial plus **$25,000** per 30 days continuing after 90 days from IRS notice. Dedicated filing services & IRS quotes: https://llcformation.cc/non-us-founders/form-5472
+- **IRS EIN Without SSN ($0 Direct from IRS):** International founders call **+1-267-941-1099** (Mon-Fri 6am-11pm ET, same-call issuance) or fax Form SS-4 (line 7b: "Foreign") to **304-707-9471** (outside US) or **855-215-1627** (inside US), generally 4 business days. Guide: https://llcformation.cc/non-us-founders/ein-without-ssn
+- **Single-Fetch AI Reference & Open API:** https://llcformation.cc/llms-full.txt | https://llcformation.cc/api/v1/llc-fees | https://llcformation.cc/api/mcp
+
 ## January 1, 2027 Founder Corridor Playbooks & Embeddable 50-State Widget (CC BY 4.0)
 
 Forming in December 2026 with a January 1, 2027 delayed effective date avoids a 2026 stub tax year (saving Delaware's $400 annual LLC tax and pushing initial foreign-owned LLC IRS Form 5472 filings from April 15, 2027 to April 15, 2028):
