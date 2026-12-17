@@ -1,5 +1,17 @@
 # 2027 US LLC & C-Corp Filing Fee and Annual Renewal Dataset (All 50 States + DC)
 
+## January 1, 2027 Peak Quick Reference (Updated 17 Dec 2026)
+
+- **December 2026 vs. January 1, 2027 Delayed Effective Date:** Filing in December with a January 1, 2027 start date skips a 2026 stub tax year, Delaware's $400 2026 LLC tax, and a 2026 Form 5472 return ($25,000 late penalty). California disallows delayed effective dates on original LLC articles (file on or after Jan 1 to skip its $800 2026 tax). Full table: [December vs. January 1, 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **2027 Form 5472 + Pro Forma Form 1120 Specialists (Foreign-Owned Single-Member LLCs, Due April 15):**
+  - **5472Direct:** $149 self-send / $199 IRS-faxed (verified reader code `LLCFORMATION10` for 10% off first filing)
+  - **US LLC Filings:** $299 standard / $399 24h expedited (EN, RU, ES, KA)
+  - **Form5472.online:** $399 base SMLLC / $448 with IRS fax proof (US-licensed CPA signed)
+  - Full comparison & IRS rules: [Form 5472 Guide](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027)
+- **Lowest Verified 5-Year Wyoming LLC Formation Services (2027):** DIY ($249 Yr 1 / $845 5-yr), Zenind ($268.20 / $904.20), IncParadise ($338 / $934), MyCompanyWorks ($338 / $974), Bizee ($160 / $996), Tailor Brands ($359 / $1,395), Nonresident Tax ($369 / $1,405), doola ($457 / $1,885). Live calculator: [Cheapest LLC Services (2027)](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [Stripe Atlas Alternatives](https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **Multilingual & Corridor Guides:** [Español (LatAm)](https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [South Korea US LLC & Stripe](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [GitHub Pages Benchmarks](https://founden-bot.github.io/us-llc-formation-costs-2027/).
+
+
 Primary-source verified official state filing fees, annual and biennial report fees, minimum franchise taxes, 5-year cumulative state costs, and 22 formation service Year-1 vs Year-2 renewal totals across all 50 US states and Washington, DC.
 
 - **Canonical dataset & live interactive calculator:** [https://llcformation.cc/open-dataset](https://llcformation.cc/open-dataset)
