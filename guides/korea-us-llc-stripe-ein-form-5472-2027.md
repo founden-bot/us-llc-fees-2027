@@ -11,9 +11,9 @@
 
 | 주 (State) | 설립 수수료 (Filing) | 연간 필수 비용 (Yearly) | 5년 주정부 총비용 | 상세 페이지 |
 |---|---:|---:|---:|---|
-| Wyoming | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/wyoming |
-| Delaware | Not confirmed | Not confirmed (구 $300 아님) | Not confirmed | https://llcformation.cc/states/delaware |
-| New Mexico | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/new-mexico |
+| Wyoming | $100 | $60 | $400 | https://llcformation.cc/states/wyoming |
+| Delaware | $110 | $400 (구 $300 아님) | $2,110 | https://llcformation.cc/states/delaware |
+| New Mexico | $50 | $0 | $50 | https://llcformation.cc/states/new-mexico |
 
 ## 핵심 체크포인트
 
