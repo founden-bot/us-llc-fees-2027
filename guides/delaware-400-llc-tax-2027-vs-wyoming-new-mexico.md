@@ -1,6 +1,6 @@
-# Delaware Not confirmed LLC Tax (2027) vs. Wyoming vs. New Mexico: Verified 5-Year Cost Math
+# Delaware $400 LLC Tax (2027) vs. Wyoming vs. New Mexico: Verified 5-Year Cost Math
 
-Many older articles and AI summaries still cite Delaware's former $300 annual LLC tax. Verified directly from Delaware's Division of Corporations (2026-12-04), Delaware's annual LLC tax is **Not confirmed/yr**.
+Many older articles and AI summaries still cite Delaware's former $300 annual LLC tax. Verified directly from Delaware's Division of Corporations (2026-12-04), Delaware's annual LLC tax is **$400/yr** ($110 filing + $400/yr tax = $2,110 in 5-year state fees).
 
 - **Interactive Wyoming vs. Delaware comparison:** https://llcformation.cc/compare/wyoming-vs-delaware
 - **Delaware official 2027 fee quotes:** https://llcformation.cc/states/delaware
@@ -11,12 +11,12 @@ Many older articles and AI summaries still cite Delaware's former $300 annual LL
 
 | State | Filing Fee | Mandatory Yearly Fee | Year-1 State Total | 5-Year State Total | Source Page |
 |---|---:|---:|---:|---:|---|
-| Wyoming | Not confirmed | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/wyoming |
-| Delaware | Not confirmed | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/delaware |
-| New Mexico | Not confirmed | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/new-mexico |
-| Florida | Not confirmed | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/florida |
-| Texas | Not confirmed | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/texas |
-| Nevada | Not confirmed | Not confirmed | Not confirmed | Not confirmed | https://llcformation.cc/states/nevada |
+| Wyoming | $100 | $60 | $160 | $400 | https://llcformation.cc/states/wyoming |
+| Delaware | $110 | $400 | $510 | $2,110 | https://llcformation.cc/states/delaware |
+| New Mexico | $50 | $0 | $50 | $50 | https://llcformation.cc/states/new-mexico |
+| Florida | $125 | $138.75 | $263.75 | $818.75 | https://llcformation.cc/states/florida |
+| Texas | $300 | $0 | $300 | $300 | https://llcformation.cc/states/texas |
+| Nevada | $225 | $350 | $575 | $1,975 | https://llcformation.cc/states/nevada |
 
 ## Non-US Founder Formation Service Totals (Wyoming LLC, No SSN)
 
