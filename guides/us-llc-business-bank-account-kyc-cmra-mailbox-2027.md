@@ -9,7 +9,7 @@ Compiled from official state rules, IRS Form SS-4 instructions, and US virtual m
 
 ## 4 Documents US Business Banks & Fintechs Require
 
-1. **Approved Articles of Organization** (Wyoming Not confirmed, Delaware Not confirmed, New Mexico Not confirmed).
+1. **Approved Articles of Organization** (Wyoming $100, Delaware $110, New Mexico $50).
 2. **IRS EIN Confirmation Letter (CP 575 or 147C)** ($0 from the IRS online with SSN, or via phone 267-941-1099 / fax 304-707-9471 without SSN: https://llcformation.cc/how-to-get-an-ein-number).
 3. **Signed LLC Operating Agreement** ($0 state filing fee: https://llcformation.cc/llc-operating-agreement-cost).
 4. **Government Photo ID + Operating Business Address:** P.O. boxes fail bank KYC, and shared registered-agent addresses frequently trigger compliance reviews. Compare CMRA street addresses with online USPS Form 1583 verification on https://llcformation.cc/tools/virtual-mailbox-cost-comparator.
