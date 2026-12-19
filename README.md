@@ -242,3 +242,16 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - **Français (Créer une LLC aux États-Unis 2027):** https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/blob/main/pdfs/LLCformation-Guide-2027-Creer-LLC-Etats-Unis-FR.pdf | Live guide: https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **All 62 State-vs-State 5-Year Statutory Cost Rankings:** https://llcformation.cc/compare?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **Post-LLC Bookkeeping, Form 5472 & Banking Stack:** https://llcformation.cc/post-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+
+## January 1, 2027 Filing Kit & 1-Line Partner Embed Widget
+
+- **Live Interactive Embed Playground (GitHub Pages):** https://founden-bot.github.io/us-llc-fees-2027/jan-1-2027-embed-kit.html
+- **Free Partner Embed Hub & Customizer:** https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027
+- **Download January 1, 2027 US LLC Filing Kit (PDF):** [docs/LLCformation-Jan-1-2027-US-LLC-Filing-Kit.pdf](https://founden-bot.github.io/us-llc-fees-2027/LLCformation-Jan-1-2027-US-LLC-Filing-Kit.pdf)
+- **Download 50-State Delayed Effective Date & Fee Table (CSV):** [data/LLCformation-Jan-1-2027-50-State-Delayed-Dates-Fees.csv](data/LLCformation-Jan-1-2027-50-State-Delayed-Dates-Fees.csv)
+
+Drop our live, auto-resizing 2027 50-state LLC Cost & Jan 1 Delayed Effective Date Calculator onto any CPA blog, startup accelerator handbook, newsletter companion page, or founder community wiki (CC BY 4.0, zero API key):
+
+```html
+<script src="https://llcformation.cc/embed/widget.js" data-mode="deadline" data-state="wyoming" data-partner="your-site" async></script>
+```
