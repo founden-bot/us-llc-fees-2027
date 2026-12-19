@@ -1,5 +1,16 @@
 # 2027 US LLC & C-Corp Filing Fee and Annual Renewal Dataset (All 50 States + DC)
 
+
+## Verified 2027 Guides, GitHub Pages & Remote MCP Server (Updated 19 Dec 2026)
+
+- **Live Web Mirror (GitHub Pages):** https://founden-bot.github.io/us-llc-fees-2027/
+- **Zero-Auth Remote MCP Server (v1.2.1, 22 tools):** `https://llcformation.cc/api/mcp` (Server Card: https://llcformation.cc/.well-known/mcp/server-card.json)
+- **December 2026 vs. January 1, 2027 Delayed Effective Date Rules (Top 10 States + California $800 & Delaware $400 Traps):** [guides/january-1-2027-delayed-effective-date-rules.md](guides/january-1-2027-delayed-effective-date-rules.md)
+- **Delaware $400 Annual LLC Tax (2027 Verified) vs. Wyoming vs. New Mexico:** [guides/delaware-400-llc-tax-2027-vs-wyoming-new-mexico.md](guides/delaware-400-llc-tax-2027-vs-wyoming-new-mexico.md)
+- **IRS Form 5472 & Pro Forma Form 1120 Filing Costs (5472Direct $149, US LLC Filings $299, Form5472.online $399, Taxhub $469):** [guides/irs-form-5472-non-us-llc-2027-filing-costs.md](guides/irs-form-5472-non-us-llc-2027-filing-costs.md)
+- **2027 Korea US LLC + Stripe + EIN + Form 5472 Guide (KO/EN):** [guides/korea-us-llc-stripe-ein-form-5472-2027.md](guides/korea-us-llc-stripe-ein-form-5472-2027.md)
+- **US LLC Business Bank Account KYC & Virtual Street Address (Form 1583 CMRA) Checklist:** [guides/us-llc-business-bank-account-kyc-cmra-mailbox-2027.md](guides/us-llc-business-bank-account-kyc-cmra-mailbox-2027.md)
+
 ## January 1, 2027 Peak Quick Reference (Updated 17 Dec 2026)
 
 - **December 2026 vs. January 1, 2027 Delayed Effective Date:** Filing in December with a January 1, 2027 start date skips a 2026 stub tax year, Delaware's $400 2026 LLC tax, and a 2026 Form 5472 return ($25,000 late penalty). California disallows delayed effective dates on original LLC articles (file on or after Jan 1 to skip its $800 2026 tax). Full table: [December vs. January 1, 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
