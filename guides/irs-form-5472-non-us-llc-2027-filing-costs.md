@@ -2,15 +2,15 @@
 
 Verified IRS rules and 2027 standalone filing service costs compiled from primary IRS instructions and provider pricing pages (read 2026-12-18, CC BY 4.0).
 
-- **Full Form 5472 guide & live filer comparison:** https://llcformation.cc/non-us-founders/form-5472
-- **Interactive EIN & Form 5472 Deadline Planner:** https://llcformation.cc/tools/ein-form-5472-deadline-planner
+- [Compare filing fees and services](https://llcformation.cc/non-us-founders/form-5472?taxYear=2027&utm_source=github&utm_medium=guide&utm_campaign=filing-calendar-2027#svc)
+- [Add a preparation reminder and the filing date to your calendar](https://llcformation.cc/non-us-founders/form-5472?taxYear=2027&utm_source=github&utm_medium=guide&utm_campaign=filing-calendar-2027#deadline)
 - **Free IRS EIN without an SSN (Form SS-4):** https://llcformation.cc/non-us-founders/ein-without-ssn
 
 ## Verified IRS Rules (2027)
 
-- **Who must file:** A 25%+ foreign-owned domestic disregarded entity (foreign-owned single-member US LLC) with any reportable related-party transaction during the tax year, including formation fees paid by the owner, contributions, or distributions.
-- **FinCEN BOI vs. Form 5472:** FinCEN exempted domestic US-formed LLCs from BOI reporting, but **IRS Form 5472 + pro forma Form 1120 remains mandatory**.
-- **Due date & extension:** April 15 for calendar-year LLCs; automatic 6-month extension to October 15 via IRS Form 7004 filed by April 15.
+- A foreign-owned, single-member US LLC treated as a disregarded entity generally files Form 5472 with a pro forma Form 1120 for each year with a reportable transaction. Formation payments, owner contributions and distributions can count even with no sales.
+- A domestic company’s exemption from FinCEN ownership reporting does not remove its IRS filing requirements.
+- For a calendar year ending in 2026, the regular deadline is April 15, 2027. For 2027, it is April 18, 2028 because of a weekend and the observed DC holiday. With a valid, timely Form 7004 extension, those dates move to October 15, 2027 and October 16, 2028, respectively.
 - **Penalty:** $25,000 initial penalty per missed or incomplete Form 5472, plus $25,000 per 30-day period continuing after 90 days from IRS notice.
 
 ## Verified 2027 Standalone Form 5472 Filing Services (Any US LLC)
