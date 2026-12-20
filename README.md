@@ -113,7 +113,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Mississippi | MS | $50 | $0 | $50 | $50 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/mississippi) |
 | Missouri | MO | $50 | $0 | $50 | $58 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/missouri) |
 | Montana | MT | $35 | $35 | $210 | $35 | $35 | 2026-11-30 | [Details](https://llcformation.cc/states/montana) |
-| Nebraska | NE | $125 | $15 | Not confirmed | $125 | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/nebraska) |
+| Nebraska | NE | $125 | $15 | Not confirmed | $125 | $13 | 2026-11-30 | [Details](https://llcformation.cc/states/nebraska) |
 | Nevada | NV | $225 | $350 | $1,975 | $225 | $650 | 2026-11-30 | [Details](https://llcformation.cc/states/nevada) |
 | New Hampshire | NH | $100 | $100 | $600 | Not confirmed | Not confirmed | 2026-11-30 | [Details](https://llcformation.cc/states/new-hampshire) |
 | New Jersey | NJ | $100 | $75 | $475 | $100 | $75 | 2026-11-30 | [Details](https://llcformation.cc/states/new-jersey) |

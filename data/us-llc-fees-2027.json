@@ -841,8 +841,8 @@
       "corp": {
         "complete": false,
         "filing_fee_usd": 125,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
+        "yearly_state_fee_usd": 13,
+        "year_one_state_usd": 138,
         "five_year_state_usd": null,
         "publication_required": true
       },
