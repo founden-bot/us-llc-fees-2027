@@ -299,11 +299,11 @@
         "official_report_url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/"
       },
       "corp": {
-        "complete": false,
+        "complete": true,
         "filing_fee_usd": 35,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
-        "five_year_state_usd": null,
+        "yearly_state_fee_usd": 150,
+        "year_one_state_usd": 185,
+        "five_year_state_usd": 785,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/florida"
@@ -659,11 +659,11 @@
         "official_report_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
       },
       "corp": {
-        "complete": false,
+        "complete": true,
         "filing_fee_usd": 265,
-        "yearly_state_fee_usd": 110,
-        "year_one_state_usd": 375,
-        "five_year_state_usd": null,
+        "yearly_state_fee_usd": 566,
+        "year_one_state_usd": 831,
+        "five_year_state_usd": 3095,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/massachusetts"
@@ -689,11 +689,11 @@
         "official_report_url": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf"
       },
       "corp": {
-        "complete": false,
-        "filing_fee_usd": null,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
-        "five_year_state_usd": null,
+        "complete": true,
+        "filing_fee_usd": 60,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 85,
+        "five_year_state_usd": 185,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/michigan"
@@ -899,11 +899,11 @@
         "official_report_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies"
       },
       "corp": {
-        "complete": false,
-        "filing_fee_usd": null,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
-        "five_year_state_usd": null,
+        "complete": true,
+        "filing_fee_usd": 100,
+        "yearly_state_fee_usd": 100,
+        "year_one_state_usd": 200,
+        "five_year_state_usd": 600,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/new-hampshire"
@@ -929,11 +929,11 @@
         "official_report_url": "https://www.nj.gov/treasury/revenue/fees.shtml"
       },
       "corp": {
-        "complete": false,
+        "complete": true,
         "filing_fee_usd": 100,
-        "yearly_state_fee_usd": 75,
-        "year_one_state_usd": 175,
-        "five_year_state_usd": null,
+        "yearly_state_fee_usd": 575,
+        "year_one_state_usd": 675,
+        "five_year_state_usd": 2975,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/new-jersey"
@@ -989,11 +989,11 @@
         "official_report_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0"
       },
       "corp": {
-        "complete": false,
-        "filing_fee_usd": null,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
-        "five_year_state_usd": null,
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 29.5,
+        "year_one_state_usd": 154.5,
+        "five_year_state_usd": 272.5,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/new-york"
@@ -1019,11 +1019,11 @@
         "official_report_url": "https://b2b.sosnc.gov/frequently_asked_questions/by_title/_BRD_FAQ_Annual_Reports"
       },
       "corp": {
-        "complete": false,
+        "complete": true,
         "filing_fee_usd": 125,
-        "yearly_state_fee_usd": 25,
-        "year_one_state_usd": 150,
-        "five_year_state_usd": null,
+        "yearly_state_fee_usd": 225,
+        "year_one_state_usd": 350,
+        "five_year_state_usd": 1250,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/north-carolina"
@@ -1079,11 +1079,11 @@
         "official_report_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2025-state-agency-fees-sos.pdf"
       },
       "corp": {
-        "complete": false,
+        "complete": true,
         "filing_fee_usd": 99,
         "yearly_state_fee_usd": 0,
         "year_one_state_usd": 99,
-        "five_year_state_usd": null,
+        "five_year_state_usd": 99,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/ohio"
@@ -1229,11 +1229,11 @@
         "official_report_url": "https://www.scstatehouse.gov/code/t33c044"
       },
       "corp": {
-        "complete": false,
+        "complete": true,
         "filing_fee_usd": 125,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
-        "five_year_state_usd": null,
+        "yearly_state_fee_usd": 25,
+        "year_one_state_usd": 150,
+        "five_year_state_usd": 250,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/south-carolina"
