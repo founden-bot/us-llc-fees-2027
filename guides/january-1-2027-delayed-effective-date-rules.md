@@ -25,6 +25,6 @@ Primary-source benchmark compiled from official Secretary of State and Division 
 | New York | NY | $250 | $4.5 | Not confirmed | Up to 60 days ahead | https://llcformation.cc/states/new-york |
 | Nevada | NV | $225 | $350 | $1,975 | See state page | https://llcformation.cc/states/nevada |
 | Ohio | OH | $99 | $0 | $99 | Up to 90 days ahead | https://llcformation.cc/states/ohio |
-| Georgia | GA | $100 | $50 | $350 | Up to 90 days ahead | https://llcformation.cc/states/georgia |
+| Georgia | GA | $110 | $60 | $410 | Up to 90 days ahead | https://llcformation.cc/states/georgia |
 
 *License: CC BY 4.0. Source: LLCformation.cc (informational cost data, not legal or tax advice).*
