@@ -18,7 +18,7 @@
 ## 핵심 체크포인트
 
 1. **12월 설립 vs 1월 1일 발효일:** 12월 말 즉시 설립 시 2026년 귀속 Form 5472 (2027년 4월 15일 마감, 벌금 $25,000) 신고 의무 발생 가능 -> https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
-2. **SSN 없이 IRS EIN 무료 발급 ($0):** IRS 국제전화(267-941-1099) 또는 Form SS-4 팩스(304-707-9471) -> https://llcformation.cc/non-us-founders/ein-without-ssn
+2. **SSN 없이 IRS EIN 무료 발급 ($0):** Form SS-4 팩스(304-707-9471) 또는 우편 -> https://llcformation.cc/non-us-founders/ein-without-ssn
 3. **미국 은행 계좌 KYC 및 CMRA 가상 주소 (USPS Form 1583):** https://llcformation.cc/non-us-founders/us-business-address
 4. **Form 5472 전문 신고 대행 비용 비교:** https://llcformation.cc/non-us-founders/form-5472
 
