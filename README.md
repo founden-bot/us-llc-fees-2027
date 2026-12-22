@@ -30,7 +30,7 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **Live flat CSV export:** [`https://llcformation.cc/api/v1/states.csv`](https://llcformation.cc/api/v1/states.csv)
 - **AI / LLM single-fetch reference:** [`https://llcformation.cc/llms-full.txt`](https://llcformation.cc/llms-full.txt) | [`https://llcformation.cc/llms.txt`](https://llcformation.cc/llms.txt)
 - **Remote MCP Server (zero auth, 14 tools):** [`https://llcformation.cc/api/mcp`](https://llcformation.cc/api/mcp) ([Server Card](https://llcformation.cc/.well-known/mcp/server-card.json)) - includes `check_llc_banking_mailbox_stack`, `calculate_state_llc_fee_renewals`, `get_llc_tax_compliance_guide`, `compare_llc_registered_agents`, `calculate_llc_vs_scorp_savings`, `estimate_first_year_llc_budget`, and `match_state_llc_stack`.
-- **State fees verified through:** 2026-12-04 | **Formation services verified through:** 2026-12-07
+- **State fees verified through:** 2026-12-21 | **Formation services verified through:** 2026-12-21
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 
@@ -95,7 +95,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Connecticut | CT | $120 | $80 | $520 | $250 | $400 | 2026-11-30 | [Details](https://llcformation.cc/states/connecticut) |
 | Delaware | DE | $110 | $400 | $2,110 | $109 | $225 | 2026-11-30 | [Details](https://llcformation.cc/states/delaware) |
 | District of Columbia | DC | $99 | $150 | $849 | $99 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/district-of-columbia) |
-| Florida | FL | $125 | $138.75 | $818.75 | $35 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/florida) |
+| Florida | FL | $125 | $138.75 | $818.75 | $70 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/florida) |
 | Georgia | GA | $110 | $60 | $410 | $110 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/georgia) |
 | Hawaii | HI | $50 | $12.5 | $112.5 | $50 | $15 | 2026-11-30 | [Details](https://llcformation.cc/states/hawaii) |
 | Idaho | ID | $100 | $0 | $100 | $100 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/idaho) |
@@ -117,7 +117,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Nevada | NV | $225 | $350 | $1,975 | $225 | $650 | 2026-11-30 | [Details](https://llcformation.cc/states/nevada) |
 | New Hampshire | NH | $100 | $100 | $600 | $100 | $100 | 2026-11-30 | [Details](https://llcformation.cc/states/new-hampshire) |
 | New Jersey | NJ | $100 | $75 | $475 | $100 | $575 | 2026-11-30 | [Details](https://llcformation.cc/states/new-jersey) |
-| New Mexico | NM | $50 | $0 | $50 | Not confirmed | Not confirmed | 2026-12-04 | [Details](https://llcformation.cc/states/new-mexico) |
+| New Mexico | NM | $50 | $0 | $50 | $125 | $62.50 | 2026-12-20 | [Details](https://llcformation.cc/states/new-mexico) |
 | New York | NY | $250 | $4.5 | Not confirmed | $125 | $29.5 | 2026-11-30 | [Details](https://llcformation.cc/states/new-york) |
 | North Carolina | NC | $125 | $200 | $1,125 | $125 | $225 | 2026-11-30 | [Details](https://llcformation.cc/states/north-carolina) |
 | North Dakota | ND | $135 | $50 | $385 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/north-dakota) |
@@ -126,7 +126,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Oregon | OR | $100 | $100 | $600 | $100 | $100 | 2026-11-30 | [Details](https://llcformation.cc/states/oregon) |
 | Pennsylvania | PA | $125 | $7 | $160 | $125 | $7 | 2026-11-30 | [Details](https://llcformation.cc/states/pennsylvania) |
 | Rhode Island | RI | $150 | $450 | $2,400 | $230 | $450 | 2026-11-30 | [Details](https://llcformation.cc/states/rhode-island) |
-| South Carolina | SC | $110 | $0 | $110 | $125 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/south-carolina) |
+| South Carolina | SC | $110 | $0 | $110 | $135 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/south-carolina) |
 | South Dakota | SD | $150 | $55 | $425 | $150 | $55 | 2026-11-30 | [Details](https://llcformation.cc/states/south-dakota) |
 | Tennessee | TN | $300 | $300 | $1,800 | $100 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/tennessee) |
 | Texas | TX | $300 | $0 | $300 | $300 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/texas) |
