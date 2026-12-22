@@ -23,7 +23,7 @@
 - **Multilingual & Corridor Guides:** [Español (LatAm)](https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [South Korea US LLC & Stripe](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027) · [GitHub Pages Benchmarks](https://founden-bot.github.io/us-llc-formation-costs-2027/).
 
 
-Primary-source verified official state filing fees, annual and biennial report fees, minimum franchise taxes, 5-year cumulative state costs, and 22 formation service Year-1 vs Year-2 renewal totals across all 50 US states and Washington, DC.
+Primary-source verified official state filing fees, annual and biennial report fees, minimum franchise taxes, 5-year cumulative state costs, and 21 formation service Year-1 vs Year-2 renewal totals across all 50 US states and Washington, DC.
 
 - **Canonical dataset & live interactive calculator:** [https://llcformation.cc/open-dataset](https://llcformation.cc/open-dataset)
 - **Live zero-auth JSON API:** [`https://llcformation.cc/api/v1/dataset.json`](https://llcformation.cc/api/v1/dataset.json) | [`https://llcformation.cc/api/v1/states`](https://llcformation.cc/api/v1/states)
@@ -138,7 +138,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Wisconsin | WI | $130 | $25 | $255 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/wisconsin) |
 | Wyoming | WY | $100 | $60 | $400 | $100 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/wyoming) |
 
-## 22 Formation Services: Year-1 vs Year-2 Renewal Totals (Wyoming LLC, Non-US Benchmark)
+## 21 Formation Services: Year-1 vs Year-2 Renewal Totals (Wyoming LLC, Non-US Benchmark)
 
 | Service | Cheapest Plan | Non-US | RA Renewal | WY LLC Yr 1 | WY LLC Yr 2+ | WY LLC 5-Yr | Breakdown |
 |---|---|---|---:|---:|---:|---:|---|
@@ -150,7 +150,6 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | CorpNet | Basic ($99) | Yes | $149 | $408 | $209 | $1,244 | [Review](https://llcformation.cc/services/corpnet) |
 | doola | Starter ($297) | Yes | Not confirmed | $457 | $357 | $1,885 | [Review](https://llcformation.cc/services/doola) |
 | Firstbase | Firstbase Start ($99) | Yes | $299 | $558 | $359 | $1,994 | [Review](https://llcformation.cc/services/firstbase) |
-| Harbor Compliance | LLC formation ($99) | Unstated | $159 | $418 | $219 | $1,294 | [Review](https://llcformation.cc/services/harbor-compliance) |
 | Inc Authority | Authority (free formation) ($0) | Unstated | $249 | $160 | $309 | $1,396 | [Review](https://llcformation.cc/services/inc-authority) |
 | LegalZoom | Basic ($0) | Yes | $249 | $409 | $309 | $1,645 | [Review](https://llcformation.cc/services/legalzoom) |
 | LLC Attorney | Starter ($49) | Yes | $179.88 | $388.88 | $239.88 | $1,348.4 | [Review](https://llcformation.cc/services/llc-attorney) |
@@ -169,7 +168,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 
 - `data/us-llc-fees-2027.json` (all 51 US jurisdictions with official Secretary of State URLs and verbatim quotes)
 - `data/us-llc-fees-2027.csv` (flat CSV ready for Python/Pandas, R, Excel, or SQL)
-- `data/formation-services-2027.json` (22 LLC & C-corp formation services with Year-1, Year-2 renewal, and 5-year totals)
+- `data/formation-services-2027.json` (21 LLC & C-corp formation services with Year-1, Year-2 renewal, and 5-year totals)
 - `CITATION.cff` (machine-readable citation metadata)
 
 ## Citation & Attribution (CC BY 4.0)
