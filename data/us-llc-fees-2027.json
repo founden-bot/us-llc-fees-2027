@@ -4,7 +4,7 @@
   "canonical_url": "https://llcformation.cc/open-dataset",
   "license": "CC BY 4.0",
   "verified_through": "2026-12-04",
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-22",
   "cheapest_verified_registered_agent_usd_per_year": 89,
   "count": 51,
   "states": [
@@ -36,7 +36,8 @@
         "five_year_state_usd": 225,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/alabama"
+      "canonical_url": "https://llcformation.cc/states/alabama",
+      "official_source_url": "https://www.sos.alabama.gov/business-entities/llcs"
     },
     {
       "code": "AK",
@@ -66,7 +67,8 @@
         "five_year_state_usd": 500,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/alaska"
+      "canonical_url": "https://llcformation.cc/states/alaska",
+      "official_source_url": "https://www.commerce.alaska.gov/web/Portals/5/pub/corp0484.pdf"
     },
     {
       "code": "AZ",
@@ -96,7 +98,8 @@
         "five_year_state_usd": 285,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/arizona"
+      "canonical_url": "https://llcformation.cc/states/arizona",
+      "official_source_url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-llcs.pdf"
     },
     {
       "code": "AR",
@@ -126,7 +129,8 @@
         "five_year_state_usd": 795,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/arkansas"
+      "canonical_url": "https://llcformation.cc/states/arkansas",
+      "official_source_url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc"
     },
     {
       "code": "CA",
@@ -140,7 +144,7 @@
         "year_one_state_usd": 900,
         "three_year_state_usd": 2520,
         "five_year_state_usd": 4140,
-        "diy_year_one_with_agent_usd": 989,
+        "diy_year_one_with_agent_usd": 945,
         "report_frequency": "biennial",
         "minimum_tax_usd": 800,
         "publication_required": false,
@@ -156,7 +160,8 @@
         "five_year_state_usd": 4225,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/california"
+      "canonical_url": "https://llcformation.cc/states/california",
+      "official_source_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california"
     },
     {
       "code": "CO",
@@ -186,7 +191,8 @@
         "five_year_state_usd": 175,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/colorado"
+      "canonical_url": "https://llcformation.cc/states/colorado",
+      "official_source_url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html"
     },
     {
       "code": "CT",
@@ -216,7 +222,8 @@
         "five_year_state_usd": 2250,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/connecticut"
+      "canonical_url": "https://llcformation.cc/states/connecticut",
+      "official_source_url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees"
     },
     {
       "code": "DE",
@@ -246,7 +253,8 @@
         "five_year_state_usd": 1234,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/delaware"
+      "canonical_url": "https://llcformation.cc/states/delaware",
+      "official_source_url": "https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf"
     },
     {
       "code": "DC",
@@ -276,7 +284,8 @@
         "five_year_state_usd": 849,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/district-of-columbia"
+      "canonical_url": "https://llcformation.cc/states/district-of-columbia",
+      "official_source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company"
     },
     {
       "code": "FL",
@@ -300,13 +309,14 @@
       },
       "corp": {
         "complete": true,
-        "filing_fee_usd": 35,
+        "filing_fee_usd": 70,
         "yearly_state_fee_usd": 150,
-        "year_one_state_usd": 185,
-        "five_year_state_usd": 785,
+        "year_one_state_usd": 220,
+        "five_year_state_usd": 820,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/florida"
+      "canonical_url": "https://llcformation.cc/states/florida",
+      "official_source_url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/"
     },
     {
       "code": "GA",
@@ -336,7 +346,8 @@
         "five_year_state_usd": null,
         "publication_required": true
       },
-      "canonical_url": "https://llcformation.cc/states/georgia"
+      "canonical_url": "https://llcformation.cc/states/georgia",
+      "official_source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
     },
     {
       "code": "HI",
@@ -366,7 +377,8 @@
         "five_year_state_usd": 125,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/hawaii"
+      "canonical_url": "https://llcformation.cc/states/hawaii",
+      "official_source_url": "https://cca.hawaii.gov/breg/registration/dllc/fees/"
     },
     {
       "code": "ID",
@@ -396,7 +408,8 @@
         "five_year_state_usd": 100,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/idaho"
+      "canonical_url": "https://llcformation.cc/states/idaho",
+      "official_source_url": "https://sos.idaho.gov/business-forms/"
     },
     {
       "code": "IL",
@@ -426,7 +439,8 @@
         "five_year_state_usd": 525,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/illinois"
+      "canonical_url": "https://llcformation.cc/states/illinois",
+      "official_source_url": "https://www.ilsos.gov/publications/business-services/llc.html"
     },
     {
       "code": "IN",
@@ -456,7 +470,8 @@
         "five_year_state_usd": 172.5,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/indiana"
+      "canonical_url": "https://llcformation.cc/states/indiana",
+      "official_source_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf"
     },
     {
       "code": "IA",
@@ -486,7 +501,8 @@
         "five_year_state_usd": 200,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/iowa"
+      "canonical_url": "https://llcformation.cc/states/iowa",
+      "official_source_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees"
     },
     {
       "code": "KS",
@@ -516,7 +532,8 @@
         "five_year_state_usd": 310,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/kansas"
+      "canonical_url": "https://llcformation.cc/states/kansas",
+      "official_source_url": "https://www.sos.ks.gov/forms/business_services/dl.pdf"
     },
     {
       "code": "KY",
@@ -546,7 +563,8 @@
         "five_year_state_usd": 125,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/kentucky"
+      "canonical_url": "https://llcformation.cc/states/kentucky",
+      "official_source_url": "https://www.sos.ky.gov/bus/business-filings/Pages/Fees.aspx"
     },
     {
       "code": "LA",
@@ -576,7 +594,8 @@
         "five_year_state_usd": 270,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/louisiana"
+      "canonical_url": "https://llcformation.cc/states/louisiana",
+      "official_source_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf"
     },
     {
       "code": "ME",
@@ -606,7 +625,8 @@
         "five_year_state_usd": 570,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/maine"
+      "canonical_url": "https://llcformation.cc/states/maine",
+      "official_source_url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf"
     },
     {
       "code": "MD",
@@ -636,7 +656,8 @@
         "five_year_state_usd": 1620,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/maryland"
+      "canonical_url": "https://llcformation.cc/states/maryland",
+      "official_source_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule"
     },
     {
       "code": "MA",
@@ -666,7 +687,8 @@
         "five_year_state_usd": 3095,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/massachusetts"
+      "canonical_url": "https://llcformation.cc/states/massachusetts",
+      "official_source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
     },
     {
       "code": "MI",
@@ -696,7 +718,8 @@
         "five_year_state_usd": 185,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/michigan"
+      "canonical_url": "https://llcformation.cc/states/michigan",
+      "official_source_url": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf"
     },
     {
       "code": "MN",
@@ -726,7 +749,8 @@
         "five_year_state_usd": 155,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/minnesota"
+      "canonical_url": "https://llcformation.cc/states/minnesota",
+      "official_source_url": "https://www.sos.mn.gov/media/1824/llcarticlesoforganization.pdf"
     },
     {
       "code": "MS",
@@ -745,7 +769,7 @@
         "minimum_tax_usd": null,
         "publication_required": false,
         "official_formation_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
-        "official_formation_quote": "F0100   MS LLC Certificate of Formation  $50",
+        "official_formation_quote": "F0100\u00a0\u00a0\u00a0MS\u00a0LLC\u00a0Certificate\u00a0of\u00a0Formation\u00a0 $50",
         "official_report_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf"
       },
       "corp": {
@@ -756,7 +780,8 @@
         "five_year_state_usd": 300,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/mississippi"
+      "canonical_url": "https://llcformation.cc/states/mississippi",
+      "official_source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf"
     },
     {
       "code": "MO",
@@ -786,7 +811,8 @@
         "five_year_state_usd": 158,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/missouri"
+      "canonical_url": "https://llcformation.cc/states/missouri",
+      "official_source_url": "https://www.sos.mo.gov/business/faqs"
     },
     {
       "code": "MT",
@@ -816,7 +842,8 @@
         "five_year_state_usd": 135,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/montana"
+      "canonical_url": "https://llcformation.cc/states/montana",
+      "official_source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf"
     },
     {
       "code": "NE",
@@ -846,7 +873,8 @@
         "five_year_state_usd": null,
         "publication_required": true
       },
-      "canonical_url": "https://llcformation.cc/states/nebraska"
+      "canonical_url": "https://llcformation.cc/states/nebraska",
+      "official_source_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateOfOrganization.pdf"
     },
     {
       "code": "NV",
@@ -876,7 +904,8 @@
         "five_year_state_usd": 3475,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/nevada"
+      "canonical_url": "https://llcformation.cc/states/nevada",
+      "official_source_url": "https://bizhub.nv.gov/filing-processing-fees"
     },
     {
       "code": "NH",
@@ -906,7 +935,8 @@
         "five_year_state_usd": 600,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/new-hampshire"
+      "canonical_url": "https://llcformation.cc/states/new-hampshire",
+      "official_source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies"
     },
     {
       "code": "NJ",
@@ -936,7 +966,8 @@
         "five_year_state_usd": 2975,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/new-jersey"
+      "canonical_url": "https://llcformation.cc/states/new-jersey",
+      "official_source_url": "https://www.nj.gov/treasury/revenue/fees.shtml"
     },
     {
       "code": "NM",
@@ -959,14 +990,15 @@
         "official_report_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63"
       },
       "corp": {
-        "complete": false,
-        "filing_fee_usd": null,
-        "yearly_state_fee_usd": null,
-        "year_one_state_usd": null,
-        "five_year_state_usd": null,
+        "complete": true,
+        "filing_fee_usd": 125,
+        "yearly_state_fee_usd": 62.5,
+        "year_one_state_usd": 187.5,
+        "five_year_state_usd": 437.5,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/new-mexico"
+      "canonical_url": "https://llcformation.cc/states/new-mexico",
+      "official_source_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63"
     },
     {
       "code": "NY",
@@ -996,7 +1028,8 @@
         "five_year_state_usd": 272.5,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/new-york"
+      "canonical_url": "https://llcformation.cc/states/new-york",
+      "official_source_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0"
     },
     {
       "code": "NC",
@@ -1026,7 +1059,8 @@
         "five_year_state_usd": 1250,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/north-carolina"
+      "canonical_url": "https://llcformation.cc/states/north-carolina",
+      "official_source_url": "https://sosnc.gov/fees"
     },
     {
       "code": "ND",
@@ -1056,7 +1090,8 @@
         "five_year_state_usd": 225,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/north-dakota"
+      "canonical_url": "https://llcformation.cc/states/north-dakota",
+      "official_source_url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc"
     },
     {
       "code": "OH",
@@ -1086,7 +1121,8 @@
         "five_year_state_usd": 99,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/ohio"
+      "canonical_url": "https://llcformation.cc/states/ohio",
+      "official_source_url": "https://www.ohiosos.gov/business/business-filing-forms"
     },
     {
       "code": "OK",
@@ -1116,7 +1152,8 @@
         "five_year_state_usd": 100,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/oklahoma"
+      "canonical_url": "https://llcformation.cc/states/oklahoma",
+      "official_source_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html"
     },
     {
       "code": "OR",
@@ -1146,7 +1183,8 @@
         "five_year_state_usd": 600,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/oregon"
+      "canonical_url": "https://llcformation.cc/states/oregon",
+      "official_source_url": "https://sos.oregon.gov/business/documents/business-registry-forms/llc-articles.pdf"
     },
     {
       "code": "PA",
@@ -1176,7 +1214,8 @@
         "five_year_state_usd": null,
         "publication_required": true
       },
-      "canonical_url": "https://llcformation.cc/states/pennsylvania"
+      "canonical_url": "https://llcformation.cc/states/pennsylvania",
+      "official_source_url": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments"
     },
     {
       "code": "RI",
@@ -1206,7 +1245,8 @@
         "five_year_state_usd": 2480,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/rhode-island"
+      "canonical_url": "https://llcformation.cc/states/rhode-island",
+      "official_source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures"
     },
     {
       "code": "SC",
@@ -1230,13 +1270,14 @@
       },
       "corp": {
         "complete": true,
-        "filing_fee_usd": 125,
+        "filing_fee_usd": 135,
         "yearly_state_fee_usd": 25,
-        "year_one_state_usd": 150,
-        "five_year_state_usd": 250,
+        "year_one_state_usd": 160,
+        "five_year_state_usd": 260,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/south-carolina"
+      "canonical_url": "https://llcformation.cc/states/south-carolina",
+      "official_source_url": "https://www.scstatehouse.gov/code/t33c044"
     },
     {
       "code": "SD",
@@ -1266,7 +1307,8 @@
         "five_year_state_usd": 425,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/south-dakota"
+      "canonical_url": "https://llcformation.cc/states/south-dakota",
+      "official_source_url": "https://sdsos.gov/general-information/filing-fees.aspx"
     },
     {
       "code": "TN",
@@ -1296,7 +1338,8 @@
         "five_year_state_usd": 200,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/tennessee"
+      "canonical_url": "https://llcformation.cc/states/tennessee",
+      "official_source_url": "https://sos.tn.gov/businesses/services/business-forms-fees"
     },
     {
       "code": "TX",
@@ -1326,7 +1369,8 @@
         "five_year_state_usd": 300,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/texas"
+      "canonical_url": "https://llcformation.cc/states/texas",
+      "official_source_url": "https://www.sos.state.tx.us/corp/forms/205_boc.pdf"
     },
     {
       "code": "UT",
@@ -1356,7 +1400,8 @@
         "five_year_state_usd": 149,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/utah"
+      "canonical_url": "https://llcformation.cc/states/utah",
+      "official_source_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf"
     },
     {
       "code": "VT",
@@ -1375,7 +1420,7 @@
         "minimum_tax_usd": null,
         "publication_required": false,
         "official_formation_url": "https://sos.vermont.gov/business-services/fees-statutes",
-        "official_formation_quote": "Articles of Organization\n | 11 V.S.A. § 4023\n | $155.00",
+        "official_formation_quote": "Articles of Organization\n | 11 V.S.A. \u00a7 4023\n | $155.00",
         "official_report_url": "https://sos.vermont.gov/business-services/fees-statutes"
       },
       "corp": {
@@ -1386,7 +1431,8 @@
         "five_year_state_usd": 455,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/vermont"
+      "canonical_url": "https://llcformation.cc/states/vermont",
+      "official_source_url": "https://sos.vermont.gov/business-services/fees-statutes"
     },
     {
       "code": "VA",
@@ -1416,7 +1462,8 @@
         "five_year_state_usd": 325,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/virginia"
+      "canonical_url": "https://llcformation.cc/states/virginia",
+      "official_source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/"
     },
     {
       "code": "WA",
@@ -1446,7 +1493,8 @@
         "five_year_state_usd": 530,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/washington"
+      "canonical_url": "https://llcformation.cc/states/washington",
+      "official_source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
     },
     {
       "code": "WV",
@@ -1476,7 +1524,8 @@
         "five_year_state_usd": 225,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/west-virginia"
+      "canonical_url": "https://llcformation.cc/states/west-virginia",
+      "official_source_url": "https://sos.wv.gov/media/282/download"
     },
     {
       "code": "WI",
@@ -1495,7 +1544,7 @@
         "minimum_tax_usd": null,
         "publication_required": false,
         "official_formation_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
-        "official_formation_quote": "| ​$130.00",
+        "official_formation_quote": "| \u200b$130.00",
         "official_report_url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP5i.pdf"
       },
       "corp": {
@@ -1506,7 +1555,8 @@
         "five_year_state_usd": 225,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/wisconsin"
+      "canonical_url": "https://llcformation.cc/states/wisconsin",
+      "official_source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx"
     },
     {
       "code": "WY",
@@ -1536,7 +1586,8 @@
         "five_year_state_usd": 400,
         "publication_required": false
       },
-      "canonical_url": "https://llcformation.cc/states/wyoming"
+      "canonical_url": "https://llcformation.cc/states/wyoming",
+      "official_source_url": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf"
     }
   ]
 }
