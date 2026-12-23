@@ -18,12 +18,12 @@ Primary-source benchmark compiled from official Secretary of State and Division 
 |---|---|---:|---:|---:|---|---|
 | Wyoming | WY | $100 | $60 | $400 | Up to 90 days ahead | https://llcformation.cc/states/wyoming |
 | Delaware | DE | $110 | $400 | $2,110 | Up to 180 days ahead | https://llcformation.cc/states/delaware |
-| New Mexico | NM | $50 | $0 | $50 | See state page | https://llcformation.cc/states/new-mexico |
+| New Mexico | NM | $50 | $0 | $50 | Any later date you name (the law sets no limit) | https://llcformation.cc/states/new-mexico |
 | Florida | FL | $125 | $138.75 | $818.75 | Up to 90 days ahead | https://llcformation.cc/states/florida |
 | Texas | TX | $300 | $0 | $300 | Up to 90 days ahead | https://llcformation.cc/states/texas |
 | California | CA | $90 | $810 | $4,140 | Not allowed on original articles (file on or after Jan 1) | https://llcformation.cc/states/california |
 | New York | NY | $250 | $4.5 | Not confirmed | Up to 60 days ahead | https://llcformation.cc/states/new-york |
-| Nevada | NV | $225 | $350 | $1,975 | See state page | https://llcformation.cc/states/nevada |
+| Nevada | NV | $225 | $350 | $1,975 | Any later date you name (the law sets no limit) | https://llcformation.cc/states/nevada |
 | Ohio | OH | $99 | $0 | $99 | Up to 90 days ahead | https://llcformation.cc/states/ohio |
 | Georgia | GA | $110 | $60 | $410 | Up to 90 days ahead | https://llcformation.cc/states/georgia |
 

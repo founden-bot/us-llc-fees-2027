@@ -4,7 +4,7 @@
   "canonical_url": "https://llcformation.cc/open-dataset",
   "license": "CC BY 4.0",
   "verified_through": "2026-12-04",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-23",
   "cheapest_verified_registered_agent_usd_per_year": 89,
   "count": 51,
   "states": [
@@ -356,25 +356,31 @@
       "read_on": "2026-11-30",
       "llc": {
         "complete": true,
-        "filing_fee_usd": 50,
+        "filing_fee_usd": 51,
         "yearly_state_fee_usd": 12.5,
-        "year_one_state_usd": 62.5,
-        "three_year_state_usd": 87.5,
-        "five_year_state_usd": 112.5,
-        "diy_year_one_with_agent_usd": 151.5,
+        "year_one_state_usd": 63.5,
+        "three_year_state_usd": 88.5,
+        "five_year_state_usd": 113.5,
+        "diy_year_one_with_agent_usd": 152.5,
         "report_frequency": "annual",
         "minimum_tax_usd": null,
         "publication_required": false,
         "official_formation_url": "https://cca.hawaii.gov/breg/registration/dllc/fees/",
         "official_formation_quote": "Articles of Organization\n | $50.00",
-        "official_report_url": "https://cca.hawaii.gov/wp-content/uploads/2025/12/LLC-INFO_3-2023.pdf"
+        "official_report_url": "https://cca.hawaii.gov/wp-content/uploads/2025/12/LLC-INFO_3-2023.pdf",
+        "official_formation_added_charge": {
+          "usd": 1,
+          "what": "the State Archives fee",
+          "quote": "There is an additional State Archives fee of $1.00.",
+          "source_url": "https://cca.hawaii.gov/breg/registration/dllc/"
+        }
       },
       "corp": {
         "complete": true,
-        "filing_fee_usd": 50,
-        "yearly_state_fee_usd": 15,
-        "year_one_state_usd": 65,
-        "five_year_state_usd": 125,
+        "filing_fee_usd": 51,
+        "yearly_state_fee_usd": 12.5,
+        "year_one_state_usd": 63.5,
+        "five_year_state_usd": 113.5,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/hawaii",
@@ -666,18 +672,30 @@
       "read_on": "2026-11-30",
       "llc": {
         "complete": true,
-        "filing_fee_usd": 500,
-        "yearly_state_fee_usd": 500,
-        "year_one_state_usd": 1000,
-        "three_year_state_usd": 2000,
-        "five_year_state_usd": 3000,
-        "diy_year_one_with_agent_usd": 1089,
+        "filing_fee_usd": 520,
+        "yearly_state_fee_usd": 520,
+        "year_one_state_usd": 1040,
+        "three_year_state_usd": 2080,
+        "five_year_state_usd": 3120,
+        "diy_year_one_with_agent_usd": 1129,
         "report_frequency": "annual",
         "minimum_tax_usd": null,
         "publication_required": false,
         "official_formation_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
-        "official_formation_quote": "Certificate of Organization (Professional) $500.00 $500.00 plus $20.00 expedite fee MAINTAIN Annual Report $500.00",
-        "official_report_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
+        "official_formation_quote": "Certificate of Organization $500.00 $500.00 plus $20.00 expedite fee",
+        "official_report_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+        "official_formation_added_charge": {
+          "usd": 20,
+          "what": "the expedite fee on every online filing",
+          "quote": "$500.00 plus $20.00 expedite fee",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
+        },
+        "official_report_added_charge": {
+          "usd": 20,
+          "what": "the expedite fee on every online filing",
+          "quote": "$500.00 plus $20.00 expedite fee",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
+        }
       },
       "corp": {
         "complete": true,
@@ -1224,29 +1242,41 @@
       "read_on": "2026-11-30",
       "llc": {
         "complete": true,
-        "filing_fee_usd": 150,
-        "yearly_state_fee_usd": 450,
-        "year_one_state_usd": 600,
-        "three_year_state_usd": 1500,
-        "five_year_state_usd": 2400,
-        "diy_year_one_with_agent_usd": 689,
+        "filing_fee_usd": 156,
+        "yearly_state_fee_usd": 452.5,
+        "year_one_state_usd": 608.5,
+        "three_year_state_usd": 1513.5,
+        "five_year_state_usd": 2418.5,
+        "diy_year_one_with_agent_usd": 697.5,
         "report_frequency": "annual",
         "minimum_tax_usd": 400,
         "publication_required": false,
-        "official_formation_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures",
-        "official_formation_quote": "Complete an initial application for Articles of Organization, a filing fee of $150; one year after the initial filing you will need to submit an annual report yearly for $50 per year",
-        "official_report_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees"
+        "official_formation_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf",
+        "official_formation_quote": "400 ARTICLES OF ORGANIZATION YES $150.00 $6.00",
+        "official_report_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf",
+        "official_formation_added_charge": {
+          "usd": 6,
+          "what": "the state's enhanced fee for filing online",
+          "quote": "400 ARTICLES OF ORGANIZATION YES $150.00 $6.00",
+          "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
+        },
+        "official_report_added_charge": {
+          "usd": 2.5,
+          "what": "the state's enhanced fee for filing online",
+          "quote": "632 ANNUAL REPORT YES $50.00 $2.50",
+          "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
+        }
       },
       "corp": {
         "complete": true,
-        "filing_fee_usd": 230,
-        "yearly_state_fee_usd": 450,
-        "year_one_state_usd": 680,
-        "five_year_state_usd": 2480,
+        "filing_fee_usd": 238,
+        "yearly_state_fee_usd": 452.5,
+        "year_one_state_usd": 690.5,
+        "five_year_state_usd": 2500.5,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/rhode-island",
-      "official_source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures"
+      "official_source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
     },
     {
       "code": "SC",
@@ -1266,7 +1296,7 @@
         "publication_required": false,
         "official_formation_url": "https://www.scstatehouse.gov/code/t33c044",
         "official_formation_quote": "(1) articles of organization of a limited liability company: one hundred ten dollars.",
-        "official_report_url": "https://www.scstatehouse.gov/code/t33c044"
+        "official_report_url": "https://dor.sc.gov/business-income-taxes/corporate/corporate-faqs"
       },
       "corp": {
         "complete": true,
@@ -1472,29 +1502,35 @@
       "read_on": "2026-11-30",
       "llc": {
         "complete": true,
-        "filing_fee_usd": 180,
+        "filing_fee_usd": 200,
         "yearly_state_fee_usd": 70,
-        "year_one_state_usd": 250,
-        "three_year_state_usd": 390,
-        "five_year_state_usd": 530,
-        "diy_year_one_with_agent_usd": 339,
+        "year_one_state_usd": 270,
+        "three_year_state_usd": 410,
+        "five_year_state_usd": 550,
+        "diy_year_one_with_agent_usd": 359,
         "report_frequency": "annual",
         "minimum_tax_usd": null,
         "publication_required": false,
-        "official_formation_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
-        "official_formation_quote": "Original Filings\n | $180",
-        "official_report_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
+        "official_formation_url": "https://www.sos.wa.gov/corporations-charities/business-entities/online-filing-instructions/start-domestic-wa-limited-liability-company-llc-online",
+        "official_formation_quote": "Filing Fee: $180 in addition to an online processing fee.",
+        "official_report_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
+        "official_formation_added_charge": {
+          "usd": 20,
+          "what": "the state's online processing fee",
+          "quote": "Online filings will be subject to an online processing fee of $20",
+          "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=434-112&full=true"
+        }
       },
       "corp": {
         "complete": true,
-        "filing_fee_usd": 180,
+        "filing_fee_usd": 200,
         "yearly_state_fee_usd": 70,
-        "year_one_state_usd": 250,
-        "five_year_state_usd": 530,
+        "year_one_state_usd": 270,
+        "five_year_state_usd": 550,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/washington",
-      "official_source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
+      "official_source_url": "https://www.sos.wa.gov/corporations-charities/business-entities/online-filing-instructions/start-domestic-wa-limited-liability-company-llc-online"
     },
     {
       "code": "WV",
@@ -1503,25 +1539,37 @@
       "read_on": "2026-11-30",
       "llc": {
         "complete": true,
-        "filing_fee_usd": 100,
-        "yearly_state_fee_usd": 25,
-        "year_one_state_usd": 125,
-        "three_year_state_usd": 175,
-        "five_year_state_usd": 225,
-        "diy_year_one_with_agent_usd": 214,
+        "filing_fee_usd": 101,
+        "yearly_state_fee_usd": 26,
+        "year_one_state_usd": 127,
+        "three_year_state_usd": 179,
+        "five_year_state_usd": 231,
+        "diy_year_one_with_agent_usd": 216,
         "report_frequency": "annual",
         "minimum_tax_usd": null,
         "publication_required": false,
-        "official_formation_url": "https://sos.wv.gov/sites/default/files/2026-08/lld-1.pdf",
+        "official_formation_url": "https://sos.wv.gov/media/282/download",
         "official_formation_quote": "FILING FEE: $100",
-        "official_report_url": "https://sos.wv.gov/sites/default/files/2026-07/annualreportllc.pdf"
+        "official_report_url": "https://sos.wv.gov/limited-liability-companies",
+        "official_formation_added_charge": {
+          "usd": 1,
+          "what": "the state's online processing fee",
+          "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+          "source_url": "https://sos.wv.gov/register-new-wv-business"
+        },
+        "official_report_added_charge": {
+          "usd": 1,
+          "what": "the state's online processing fee",
+          "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+          "source_url": "https://sos.wv.gov/limited-liability-companies"
+        }
       },
       "corp": {
         "complete": true,
-        "filing_fee_usd": 100,
-        "yearly_state_fee_usd": 25,
-        "year_one_state_usd": 125,
-        "five_year_state_usd": 225,
+        "filing_fee_usd": 101,
+        "yearly_state_fee_usd": 26,
+        "year_one_state_usd": 127,
+        "five_year_state_usd": 231,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/west-virginia",

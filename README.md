@@ -31,7 +31,7 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **Live flat CSV export:** [`https://llcformation.cc/api/v1/states.csv`](https://llcformation.cc/api/v1/states.csv)
 - **AI / LLM single-fetch reference:** [`https://llcformation.cc/llms-full.txt`](https://llcformation.cc/llms-full.txt) | [`https://llcformation.cc/llms.txt`](https://llcformation.cc/llms.txt)
 - **Remote MCP Server (zero auth, 14 tools):** [`https://llcformation.cc/api/mcp`](https://llcformation.cc/api/mcp) ([Server Card](https://llcformation.cc/.well-known/mcp/server-card.json)) - includes `check_llc_banking_mailbox_stack`, `calculate_state_llc_fee_renewals`, `get_llc_tax_compliance_guide`, `compare_llc_registered_agents`, `calculate_llc_vs_scorp_savings`, `estimate_first_year_llc_budget`, and `match_state_llc_stack`.
-- **State fees verified through:** 2026-12-21 | **Formation services verified through:** 2026-12-21
+- **State fees verified through:** 2026-12-23 | **Formation services verified through:** 2026-12-21
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 
@@ -63,7 +63,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 ## Key 2027 Benchmark Findings
 
 - **Jurisdictions covered:** 51 (49 complete official LLC fee schedules; Nebraska and New York require local newspaper publication)
-- **LLC filing fee range:** $35 to $500 (national median: $100)
+- **LLC filing fee range:** $35 to $520 (national median: $101)
 - **States with $0 annual LLC report fees:** Alabama (AL), Arizona (AZ), Idaho (ID), Minnesota (MN), Mississippi (MS), Missouri (MO), New Mexico (NM), Ohio (OH), South Carolina (SC), Texas (TX)
 - **Lowest verified commercial registered agent:** $89/yr
 - **Interactive 3-year & 5-year calculator:** [https://llcformation.cc/llc-cost-calculator](https://llcformation.cc/llc-cost-calculator)
@@ -85,6 +85,8 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 
 ## All 50 States + DC: Verified 2027 Official LLC & C-Corp Fees
 
+Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Washington $20, Massachusetts $20 (on the yearly report too), Rhode Island $6 ($8 for a corporation, $2.50 on a report), Hawaii $1, West Virginia $1. Card and portal payment charges are not. (Corrected 23 December 2026.)
+
 | State | Code | LLC Filing | LLC Yearly | LLC 5-Yr State | C-Corp Filing | C-Corp Yearly | Verified | Full Breakdown |
 |---|---|---:|---:|---:|---:|---:|---|---|
 | Alabama | AL | $225 | $0 | $225 | $225 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/alabama) |
@@ -98,7 +100,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | District of Columbia | DC | $99 | $150 | $849 | $99 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/district-of-columbia) |
 | Florida | FL | $125 | $138.75 | $818.75 | $70 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/florida) |
 | Georgia | GA | $110 | $60 | $410 | $110 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/georgia) |
-| Hawaii | HI | $50 | $12.5 | $112.5 | $50 | $15 | 2026-11-30 | [Details](https://llcformation.cc/states/hawaii) |
+| Hawaii | HI | $51 | $12.5 | $113.5 | $51 | $12.50 | 2026-11-30 | [Details](https://llcformation.cc/states/hawaii) |
 | Idaho | ID | $100 | $0 | $100 | $100 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/idaho) |
 | Illinois | IL | $150 | $75 | $525 | $150 | $75 | 2026-11-30 | [Details](https://llcformation.cc/states/illinois) |
 | Indiana | IN | $95 | $15.5 | $172.5 | $95 | $15.5 | 2026-11-30 | [Details](https://llcformation.cc/states/indiana) |
@@ -108,7 +110,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Louisiana | LA | $125 | $35 | $300 | $95 | $35 | 2026-11-30 | [Details](https://llcformation.cc/states/louisiana) |
 | Maine | ME | $175 | $85 | $600 | $145 | $85 | 2026-11-30 | [Details](https://llcformation.cc/states/maine) |
 | Maryland | MD | $100 | $300 | $1,600 | $120 | $300 | 2026-11-30 | [Details](https://llcformation.cc/states/maryland) |
-| Massachusetts | MA | $500 | $500 | $3,000 | $265 | $566 | 2026-11-30 | [Details](https://llcformation.cc/states/massachusetts) |
+| Massachusetts | MA | $520 | $520 | $3,120 | $265 | $566 | 2026-11-30 | [Details](https://llcformation.cc/states/massachusetts) |
 | Michigan | MI | $50 | $25 | $175 | $60 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/michigan) |
 | Minnesota | MN | $155 | $0 | $155 | $155 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/minnesota) |
 | Mississippi | MS | $50 | $0 | $50 | $50 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/mississippi) |
@@ -126,7 +128,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Oklahoma | OK | $100 | $25 | $225 | $50 | $10 | 2026-11-30 | [Details](https://llcformation.cc/states/oklahoma) |
 | Oregon | OR | $100 | $100 | $600 | $100 | $100 | 2026-11-30 | [Details](https://llcformation.cc/states/oregon) |
 | Pennsylvania | PA | $125 | $7 | $160 | $125 | $7 | 2026-11-30 | [Details](https://llcformation.cc/states/pennsylvania) |
-| Rhode Island | RI | $150 | $450 | $2,400 | $230 | $450 | 2026-11-30 | [Details](https://llcformation.cc/states/rhode-island) |
+| Rhode Island | RI | $156 | $452.50 | $2,418.50 | $238 | $452.50 | 2026-11-30 | [Details](https://llcformation.cc/states/rhode-island) |
 | South Carolina | SC | $110 | $0 | $110 | $135 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/south-carolina) |
 | South Dakota | SD | $150 | $55 | $425 | $150 | $55 | 2026-11-30 | [Details](https://llcformation.cc/states/south-dakota) |
 | Tennessee | TN | $300 | $300 | $1,800 | $100 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/tennessee) |
@@ -134,8 +136,8 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 | Utah | UT | $59 | $18 | $149 | $59 | $18 | 2026-11-30 | [Details](https://llcformation.cc/states/utah) |
 | Vermont | VT | $155 | $45 | $380 | $155 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/vermont) |
 | Virginia | VA | $100 | $50 | $350 | $75 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/virginia) |
-| Washington | WA | $180 | $70 | $530 | $180 | $70 | 2026-11-30 | [Details](https://llcformation.cc/states/washington) |
-| West Virginia | WV | $100 | $25 | $225 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/west-virginia) |
+| Washington | WA | $200 | $70 | $550 | $200 | $70 | 2026-11-30 | [Details](https://llcformation.cc/states/washington) |
+| West Virginia | WV | $101 | $26 | $231 | $101 | $26 | 2026-11-30 | [Details](https://llcformation.cc/states/west-virginia) |
 | Wisconsin | WI | $130 | $25 | $255 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/wisconsin) |
 | Wyoming | WY | $100 | $60 | $400 | $100 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/wyoming) |
 

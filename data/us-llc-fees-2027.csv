@@ -10,7 +10,7 @@ DE,Delaware,delaware,2026-11-30,true,110,400,510,1310,2110,599,none,false,109,22
 DC,District of Columbia,district-of-columbia,2026-11-30,true,99,150,249,549,849,338,biennial,false,99,150,849,https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company,https://llcformation.cc/states/district-of-columbia
 FL,Florida,florida,2026-11-30,true,125,138.75,263.75,541.25,818.75,352.75,annual,false,70,150,820,https://dos.fl.gov/sunbiz/forms/fees/llc-fees/,https://llcformation.cc/states/florida
 GA,Georgia,georgia,2026-11-30,true,110,60,170,290,410,259,annual,false,110,60,,https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity,https://llcformation.cc/states/georgia
-HI,Hawaii,hawaii,2026-11-30,true,50,12.5,62.5,87.5,112.5,151.5,annual,false,50,15,125,https://cca.hawaii.gov/breg/registration/dllc/fees/,https://llcformation.cc/states/hawaii
+HI,Hawaii,hawaii,2026-11-30,true,51,12.5,63.5,88.5,113.5,152.5,annual,false,51,12.5,113.5,https://cca.hawaii.gov/breg/registration/dllc/fees/,https://llcformation.cc/states/hawaii
 ID,Idaho,idaho,2026-11-30,true,100,0,100,100,100,189,annual,false,100,0,100,https://sos.idaho.gov/business-forms/,https://llcformation.cc/states/idaho
 IL,Illinois,illinois,2026-11-30,true,150,75,225,375,525,314,annual,false,150,75,525,https://www.ilsos.gov/publications/business-services/llc.html,https://llcformation.cc/states/illinois
 IN,Indiana,indiana,2026-11-30,true,95,15.5,110.5,141.5,172.5,199.5,biennial,false,95,15.5,172.5,https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf,https://llcformation.cc/states/indiana
@@ -20,7 +20,7 @@ KY,Kentucky,kentucky,2026-11-30,true,40,15,55,85,115,144,annual,false,50,15,125,
 LA,Louisiana,louisiana,2026-11-30,true,125,35,160,230,300,249,annual,false,95,35,270,https://static.sos.la.gov/shared/fee_changes_2026.pdf,https://llcformation.cc/states/louisiana
 ME,Maine,maine,2026-11-30,true,175,85,260,430,600,349,annual,false,145,85,570,https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf,https://llcformation.cc/states/maine
 MD,Maryland,maryland,2026-11-30,true,100,300,400,1000,1600,489,annual,false,120,300,1620,https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule,https://llcformation.cc/states/maryland
-MA,Massachusetts,massachusetts,2026-11-30,true,500,500,1000,2000,3000,1089,annual,false,265,566,3095,https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf,https://llcformation.cc/states/massachusetts
+MA,Massachusetts,massachusetts,2026-11-30,true,520,520,1040,2080,3120,1129,annual,false,265,566,3095,https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf,https://llcformation.cc/states/massachusetts
 MI,Michigan,michigan,2026-11-30,true,50,25,75,125,175,164,annual,false,60,25,185,https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf,https://llcformation.cc/states/michigan
 MN,Minnesota,minnesota,2026-11-30,true,155,0,155,155,155,244,annual,false,155,0,155,https://www.sos.mn.gov/media/1824/llcarticlesoforganization.pdf,https://llcformation.cc/states/minnesota
 MS,Mississippi,mississippi,2026-11-30,true,50,0,50,50,50,139,annual,false,50,50,300,https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf,https://llcformation.cc/states/mississippi
@@ -38,7 +38,7 @@ OH,Ohio,ohio,2026-11-30,true,99,0,99,99,99,188,none,false,99,0,99,https://www.oh
 OK,Oklahoma,oklahoma,2026-11-30,true,100,25,125,175,225,214,annual,false,50,10,100,https://oklahoma.gov/sos/businesses/business-services/fees.html,https://llcformation.cc/states/oklahoma
 OR,Oregon,oregon,2026-11-30,true,100,100,200,400,600,289,annual,false,100,100,600,https://sos.oregon.gov/business/documents/business-registry-forms/llc-articles.pdf,https://llcformation.cc/states/oregon
 PA,Pennsylvania,pennsylvania,2026-11-30,true,125,7,132,146,160,221,annual,false,125,7,,https://www.pa.gov/agencies/dos/programs/business/fees-and-payments,https://llcformation.cc/states/pennsylvania
-RI,Rhode Island,rhode-island,2026-11-30,true,150,450,600,1500,2400,689,annual,false,230,450,2480,https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures,https://llcformation.cc/states/rhode-island
+RI,Rhode Island,rhode-island,2026-11-30,true,156,452.5,608.5,1513.5,2418.5,697.5,annual,false,238,452.5,2500.5,https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures,https://llcformation.cc/states/rhode-island
 SC,South Carolina,south-carolina,2026-11-30,true,110,0,110,110,110,199,none,false,135,25,260,https://www.scstatehouse.gov/code/t33c044,https://llcformation.cc/states/south-carolina
 SD,South Dakota,south-dakota,2026-11-30,true,150,55,205,315,425,294,annual,false,150,55,425,https://sdsos.gov/general-information/filing-fees.aspx,https://llcformation.cc/states/south-dakota
 TN,Tennessee,tennessee,2026-11-30,true,300,300,600,1200,1800,689,annual,false,100,20,200,https://sos.tn.gov/businesses/services/business-forms-fees,https://llcformation.cc/states/tennessee
@@ -46,7 +46,7 @@ TX,Texas,texas,2026-11-30,true,300,0,300,300,300,389,none,false,300,0,300,https:
 UT,Utah,utah,2026-11-30,true,59,18,77,113,149,166,annual,false,59,18,149,https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf,https://llcformation.cc/states/utah
 VT,Vermont,vermont,2026-11-30,true,155,45,200,290,380,289,annual,false,155,60,455,https://sos.vermont.gov/business-services/fees-statutes,https://llcformation.cc/states/vermont
 VA,Virginia,virginia,2026-11-30,true,100,50,150,250,350,239,none,false,75,50,325,https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/,https://llcformation.cc/states/virginia
-WA,Washington,washington,2026-11-30,true,180,70,250,390,530,339,annual,false,180,70,530,https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services,https://llcformation.cc/states/washington
-WV,West Virginia,west-virginia,2026-11-30,true,100,25,125,175,225,214,annual,false,100,25,225,https://sos.wv.gov/media/282/download,https://llcformation.cc/states/west-virginia
+WA,Washington,washington,2026-11-30,true,200,70,270,410,550,359,annual,false,200,70,550,https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services,https://llcformation.cc/states/washington
+WV,West Virginia,west-virginia,2026-11-30,true,101,26,127,179,231,216,annual,false,101,26,231,https://sos.wv.gov/media/282/download,https://llcformation.cc/states/west-virginia
 WI,Wisconsin,wisconsin,2026-11-30,true,130,25,155,205,255,244,annual,false,100,25,225,https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx,https://llcformation.cc/states/wisconsin
 WY,Wyoming,wyoming,2026-11-30,true,100,60,160,280,400,249,annual,false,100,60,400,https://sos.wyo.gov/Business/docs/BusinessFees.pdf,https://llcformation.cc/states/wyoming
