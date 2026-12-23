@@ -1,5 +1,5 @@
 code,state,slug,read_on,llc_complete,llc_filing_fee_usd,llc_yearly_fee_usd,llc_year_one_state_usd,llc_three_year_state_usd,llc_five_year_state_usd,llc_diy_year_one_with_agent_usd,llc_report_frequency,llc_publication_required,corp_filing_fee_usd,corp_yearly_fee_usd,corp_five_year_state_usd,official_source_url,canonical_url
-AL,Alabama,alabama,2026-11-30,true,225,0,225,225,225,314,none,false,225,0,225,https://www.sos.alabama.gov/business-entities/llcs,https://llcformation.cc/states/alabama
+AL,Alabama,alabama,2026-11-30,true,236,0,236,236,236,325,none,false,236,0,236,https://www.sos.alabama.gov/business-entities/llcs,https://llcformation.cc/states/alabama
 AK,Alaska,alaska,2026-11-30,true,250,50,300,400,500,389,biennial,false,250,50,500,https://www.commerce.alaska.gov/web/Portals/5/pub/corp0484.pdf,https://llcformation.cc/states/alaska
 AZ,Arizona,arizona,2026-11-30,true,50,0,50,50,50,139,none,false,60,45,285,https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-llcs.pdf,https://llcformation.cc/states/arizona
 AR,Arkansas,arkansas,2026-11-30,true,45,150,195,495,795,284,annual,false,45,150,795,https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc,https://llcformation.cc/states/arkansas
@@ -28,7 +28,7 @@ MO,Missouri,missouri,2026-11-30,true,50,0,50,50,50,139,none,false,58,20,158,http
 MT,Montana,montana,2026-11-30,true,35,20,55,95,135,144,annual,false,35,20,135,https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf,https://llcformation.cc/states/montana
 NE,Nebraska,nebraska,2026-11-30,false,125,15,140,,,229,biennial,true,125,13,,https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateOfOrganization.pdf,https://llcformation.cc/states/nebraska
 NV,Nevada,nevada,2026-11-30,true,225,350,575,1275,1975,664,annual,false,225,650,3475,https://bizhub.nv.gov/filing-processing-fees,https://llcformation.cc/states/nevada
-NH,New Hampshire,new-hampshire,2026-11-30,true,100,100,200,400,600,289,annual,false,100,100,600,https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies,https://llcformation.cc/states/new-hampshire
+NH,New Hampshire,new-hampshire,2026-11-30,true,102,102,204,408,612,293,annual,false,102,102,612,https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies,https://llcformation.cc/states/new-hampshire
 NJ,New Jersey,new-jersey,2026-11-30,true,100,75,175,325,475,264,annual,false,100,575,2975,https://www.nj.gov/treasury/revenue/fees.shtml,https://llcformation.cc/states/new-jersey
 NM,New Mexico,new-mexico,2026-12-04,true,50,0,50,50,50,139,none,false,125,62.5,437.5,https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63,https://llcformation.cc/states/new-mexico
 NY,New York,new-york,2026-11-30,false,250,4.5,254.5,,,343.5,biennial,true,125,29.5,272.5,https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0,https://llcformation.cc/states/new-york
@@ -39,7 +39,7 @@ OK,Oklahoma,oklahoma,2026-11-30,true,100,25,125,175,225,214,annual,false,50,10,1
 OR,Oregon,oregon,2026-11-30,true,100,100,200,400,600,289,annual,false,100,100,600,https://sos.oregon.gov/business/documents/business-registry-forms/llc-articles.pdf,https://llcformation.cc/states/oregon
 PA,Pennsylvania,pennsylvania,2026-11-30,true,125,7,132,146,160,221,annual,false,125,7,,https://www.pa.gov/agencies/dos/programs/business/fees-and-payments,https://llcformation.cc/states/pennsylvania
 RI,Rhode Island,rhode-island,2026-11-30,true,156,452.5,608.5,1513.5,2418.5,697.5,annual,false,238,452.5,2500.5,https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures,https://llcformation.cc/states/rhode-island
-SC,South Carolina,south-carolina,2026-11-30,true,110,0,110,110,110,199,none,false,135,25,260,https://www.scstatehouse.gov/code/t33c044,https://llcformation.cc/states/south-carolina
+SC,South Carolina,south-carolina,2026-11-30,true,125,0,125,125,125,214,none,false,150,25,275,https://www.scstatehouse.gov/code/t33c044,https://llcformation.cc/states/south-carolina
 SD,South Dakota,south-dakota,2026-11-30,true,150,55,205,315,425,294,annual,false,150,55,425,https://sdsos.gov/general-information/filing-fees.aspx,https://llcformation.cc/states/south-dakota
 TN,Tennessee,tennessee,2026-11-30,true,300,300,600,1200,1800,689,annual,false,100,20,200,https://sos.tn.gov/businesses/services/business-forms-fees,https://llcformation.cc/states/tennessee
 TX,Texas,texas,2026-11-30,true,300,0,300,300,300,389,none,false,300,0,300,https://www.sos.state.tx.us/corp/forms/205_boc.pdf,https://llcformation.cc/states/texas

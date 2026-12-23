@@ -63,7 +63,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 ## Key 2027 Benchmark Findings
 
 - **Jurisdictions covered:** 51 (49 complete official LLC fee schedules; Nebraska and New York require local newspaper publication)
-- **LLC filing fee range:** $35 to $520 (national median: $101)
+- **LLC filing fee range:** $35 to $520 (national median: $102)
 - **States with $0 annual LLC report fees:** Alabama (AL), Arizona (AZ), Idaho (ID), Minnesota (MN), Mississippi (MS), Missouri (MO), New Mexico (NM), Ohio (OH), South Carolina (SC), Texas (TX)
 - **Lowest verified commercial registered agent:** $89/yr
 - **Interactive 3-year & 5-year calculator:** [https://llcformation.cc/llc-cost-calculator](https://llcformation.cc/llc-cost-calculator)
@@ -85,11 +85,11 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 
 ## All 50 States + DC: Verified 2027 Official LLC & C-Corp Fees
 
-Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Washington $20, Massachusetts $20 (on the yearly report too), Rhode Island $6 ($8 for a corporation, $2.50 on a report), Hawaii $1, West Virginia $1. Card and portal payment charges are not. (Corrected 23 December 2026.)
+Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Alabama $11, Hawaii $1, Massachusetts $20 (LLC only, the same on the yearly report), New Hampshire $2 (the same on the yearly report), Rhode Island $6 ($8 for a corporation, $2.50 on the yearly report), South Carolina $15, Washington $20, West Virginia $1 (the same on the yearly report). What a payment page adds for paying by card is not. (Corrected 23 December 2026.)
 
 | State | Code | LLC Filing | LLC Yearly | LLC 5-Yr State | C-Corp Filing | C-Corp Yearly | Verified | Full Breakdown |
 |---|---|---:|---:|---:|---:|---:|---|---|
-| Alabama | AL | $225 | $0 | $225 | $225 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/alabama) |
+| Alabama | AL | $236 | $0 | $236 | $236 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/alabama) |
 | Alaska | AK | $250 | $50 | $500 | $250 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/alaska) |
 | Arizona | AZ | $50 | $0 | $50 | $60 | $45 | 2026-11-30 | [Details](https://llcformation.cc/states/arizona) |
 | Arkansas | AR | $45 | $150 | $795 | $45 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/arkansas) |
@@ -118,7 +118,7 @@ Every figure is the state's price for filing online, so a charge the state itsel
 | Montana | MT | $35 | $20 | $135 | $35 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/montana) |
 | Nebraska | NE | $125 | $15 | Not confirmed | $125 | $13 | 2026-11-30 | [Details](https://llcformation.cc/states/nebraska) |
 | Nevada | NV | $225 | $350 | $1,975 | $225 | $650 | 2026-11-30 | [Details](https://llcformation.cc/states/nevada) |
-| New Hampshire | NH | $100 | $100 | $600 | $100 | $100 | 2026-11-30 | [Details](https://llcformation.cc/states/new-hampshire) |
+| New Hampshire | NH | $102 | $102 | $612 | $102 | $102 | 2026-11-30 | [Details](https://llcformation.cc/states/new-hampshire) |
 | New Jersey | NJ | $100 | $75 | $475 | $100 | $575 | 2026-11-30 | [Details](https://llcformation.cc/states/new-jersey) |
 | New Mexico | NM | $50 | $0 | $50 | $125 | $62.50 | 2026-12-20 | [Details](https://llcformation.cc/states/new-mexico) |
 | New York | NY | $250 | $4.5 | Not confirmed | $125 | $29.5 | 2026-11-30 | [Details](https://llcformation.cc/states/new-york) |
@@ -129,7 +129,7 @@ Every figure is the state's price for filing online, so a charge the state itsel
 | Oregon | OR | $100 | $100 | $600 | $100 | $100 | 2026-11-30 | [Details](https://llcformation.cc/states/oregon) |
 | Pennsylvania | PA | $125 | $7 | $160 | $125 | $7 | 2026-11-30 | [Details](https://llcformation.cc/states/pennsylvania) |
 | Rhode Island | RI | $156 | $452.50 | $2,418.50 | $238 | $452.50 | 2026-11-30 | [Details](https://llcformation.cc/states/rhode-island) |
-| South Carolina | SC | $110 | $0 | $110 | $135 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/south-carolina) |
+| South Carolina | SC | $125 | $0 | $125 | $150 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/south-carolina) |
 | South Dakota | SD | $150 | $55 | $425 | $150 | $55 | 2026-11-30 | [Details](https://llcformation.cc/states/south-dakota) |
 | Tennessee | TN | $300 | $300 | $1,800 | $100 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/tennessee) |
 | Texas | TX | $300 | $0 | $300 | $300 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/texas) |
