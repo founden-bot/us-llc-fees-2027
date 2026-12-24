@@ -4,7 +4,7 @@
   "canonical_url": "https://llcformation.cc/open-dataset",
   "license": "CC BY 4.0",
   "verified_through": "2026-12-04",
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "cheapest_verified_registered_agent_usd_per_year": 89,
   "count": 51,
   "states": [
@@ -105,9 +105,9 @@
       "corp": {
         "complete": true,
         "filing_fee_usd": 60,
-        "yearly_state_fee_usd": 45,
-        "year_one_state_usd": 105,
-        "five_year_state_usd": 285,
+        "yearly_state_fee_usd": 95,
+        "year_one_state_usd": 155,
+        "five_year_state_usd": 535,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/arizona",
@@ -421,9 +421,9 @@
       "corp": {
         "complete": true,
         "filing_fee_usd": 100,
-        "yearly_state_fee_usd": 0,
-        "year_one_state_usd": 100,
-        "five_year_state_usd": 100,
+        "yearly_state_fee_usd": 30,
+        "year_one_state_usd": 130,
+        "five_year_state_usd": 250,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/idaho",
@@ -1378,11 +1378,11 @@
       "llc": {
         "complete": true,
         "filing_fee_usd": 300,
-        "yearly_state_fee_usd": 300,
-        "year_one_state_usd": 600,
-        "three_year_state_usd": 1200,
-        "five_year_state_usd": 1800,
-        "diy_year_one_with_agent_usd": 689,
+        "yearly_state_fee_usd": 400,
+        "year_one_state_usd": 700,
+        "three_year_state_usd": 1500,
+        "five_year_state_usd": 2300,
+        "diy_year_one_with_agent_usd": 789,
         "report_frequency": "annual",
         "minimum_tax_usd": null,
         "publication_required": false,
@@ -1393,9 +1393,9 @@
       "corp": {
         "complete": true,
         "filing_fee_usd": 100,
-        "yearly_state_fee_usd": 20,
-        "year_one_state_usd": 120,
-        "five_year_state_usd": 200,
+        "yearly_state_fee_usd": 120,
+        "year_one_state_usd": 220,
+        "five_year_state_usd": 700,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/tennessee",
@@ -1455,9 +1455,9 @@
       "corp": {
         "complete": true,
         "filing_fee_usd": 59,
-        "yearly_state_fee_usd": 18,
-        "year_one_state_usd": 77,
-        "five_year_state_usd": 149,
+        "yearly_state_fee_usd": 118,
+        "year_one_state_usd": 177,
+        "five_year_state_usd": 649,
         "publication_required": false
       },
       "canonical_url": "https://llcformation.cc/states/utah",
