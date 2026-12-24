@@ -258,3 +258,11 @@ Drop our live, auto-resizing 2027 50-state LLC Cost & Jan 1 Delayed Effective Da
 ```html
 <script src="https://llcformation.cc/embed/widget.js" data-mode="deadline" data-state="wyoming" data-partner="your-site" async></script>
 ```
+
+## For US bookkeepers, CPAs and tax preparers
+
+Acting for a client who asks whether they need an LLC and how to get one? See our dedicated 51-jurisdiction preparer reference and companion open dataset:
+
+- Interactive 51-state preparer guide, client cost ranking (lowest client 3-year total first), state LLC tax return rules, S-corporation election rules, IRS form signer table, and free 2-page client handout PDF (English or Spanish): [LLCformation.cc/set-up-an-llc-for-a-client](https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-crosslink)
+- All 50 states and D.C. on one printable page (PDF): [Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf](https://llcformation.cc/downloads/Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf)
+- Companion CC BY 4.0 CSV repository (`llc-for-a-client-state-rules-2027.csv`, `llc-state-tax-return-2027.csv`, `s-corporation-election-by-state-2027.csv`): [founden-bot/llc-for-a-client-state-rules-2027](https://github.com/founden-bot/llc-for-a-client-state-rules-2027) ([web table](https://founden-bot.github.io/llc-for-a-client-state-rules-2027/))
