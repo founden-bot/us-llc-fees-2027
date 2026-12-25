@@ -3,6 +3,7 @@
 
 ## Verified 2027 Guides, GitHub Pages & Remote MCP Server (Updated 24 Dec 2026)
 
+- **LLC fees that changed (old fee, new fee, day, official source):** [data/llc-fee-changes.csv](data/llc-fee-changes.csv), from the [log on LLCformation.cc](https://llcformation.cc/llc-fee-changes-2027?utm_source=github&utm_medium=readme&utm_campaign=fee-changes)
 - **Live Web Mirror (GitHub Pages):** https://founden-bot.github.io/us-llc-fees-2027/
 - **Zero-Auth Remote MCP Server (v1.2.1, 24 tools, including `check_form_1099_nec` and `get_us_tax_form_guide`):** `https://llcformation.cc/api/mcp` (Server Card: https://llcformation.cc/.well-known/mcp/server-card.json)
 - **December 2026 vs. January 1, 2027 Delayed Effective Date Rules (Top 10 States + California $800 & Delaware $400 Traps):** [guides/january-1-2027-delayed-effective-date-rules.md](guides/january-1-2027-delayed-effective-date-rules.md)
@@ -32,7 +33,7 @@ Primary-source verified official state filing fees, annual and biennial report f
 - **Live flat CSV export:** [`https://llcformation.cc/api/v1/states.csv`](https://llcformation.cc/api/v1/states.csv)
 - **AI / LLM single-fetch reference:** [`https://llcformation.cc/llms-full.txt`](https://llcformation.cc/llms-full.txt) | [`https://llcformation.cc/llms.txt`](https://llcformation.cc/llms.txt)
 - **Remote MCP Server (zero auth, 14 tools):** [`https://llcformation.cc/api/mcp`](https://llcformation.cc/api/mcp) ([Server Card](https://llcformation.cc/.well-known/mcp/server-card.json)) - includes `check_llc_banking_mailbox_stack`, `calculate_state_llc_fee_renewals`, `get_llc_tax_compliance_guide`, `compare_llc_registered_agents`, `calculate_llc_vs_scorp_savings`, `estimate_first_year_llc_budget`, and `match_state_llc_stack`.
-- **State fees verified through:** 2026-12-24 | **Formation services verified through:** 2026-12-21
+- **State fees verified through:** 2026-12-25 | **Formation services verified through:** 2026-12-21
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 
@@ -86,7 +87,7 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 
 ## All 50 States + DC: Verified 2027 Official LLC & C-Corp Fees
 
-Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Alabama $11, Hawaii $1, Massachusetts $20 (LLC only, the same on the yearly report), New Hampshire $2 (the same on the yearly report), Rhode Island $6 ($8 for a corporation, $2.50 on the yearly report), South Carolina $15, Washington $20, West Virginia $1 (the same on the yearly report). What a payment page adds for paying by card is not. (Corrected 24 December 2026.)
+Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Alabama $11, Hawaii $1, Massachusetts $20 (LLC only, the same on the yearly report), New Hampshire $2 (the same on the yearly report), Rhode Island $6 ($8 for a corporation, $2.50 on the yearly report), South Carolina $15, Washington $20, West Virginia $1 (the same on the yearly report). What a payment page adds for paying by card is not. (Corrected 25 December 2026.)
 
 | State | Code | LLC Filing | LLC Yearly | LLC 5-Yr State | C-Corp Filing | C-Corp Yearly | Verified | Full Breakdown |
 |---|---|---:|---:|---:|---:|---:|---|---|
@@ -117,7 +118,7 @@ Every figure is the state's price for filing online, so a charge the state itsel
 | Mississippi | MS | $50 | $0 | $50 | $50 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/mississippi) |
 | Missouri | MO | $50 | $0 | $50 | $58 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/missouri) |
 | Montana | MT | $35 | $20 | $135 | $35 | $20 | 2026-11-30 | [Details](https://llcformation.cc/states/montana) |
-| Nebraska | NE | $125 | $15 | Not confirmed | $125 | $13 | 2026-11-30 | [Details](https://llcformation.cc/states/nebraska) |
+| Nebraska | NE | $125 | $12.50 | Not confirmed | $125 | $13 | 2026-11-30 | [Details](https://llcformation.cc/states/nebraska) |
 | Nevada | NV | $225 | $350 | $1,975 | $225 | $650 | 2026-11-30 | [Details](https://llcformation.cc/states/nevada) |
 | New Hampshire | NH | $102 | $102 | $612 | $102 | $102 | 2026-11-30 | [Details](https://llcformation.cc/states/new-hampshire) |
 | New Jersey | NJ | $100 | $75 | $475 | $100 | $575 | 2026-11-30 | [Details](https://llcformation.cc/states/new-jersey) |

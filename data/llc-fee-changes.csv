@@ -1,0 +1,15 @@
+state_code,state,fee,old_usd,new_usd,since,note,official_source
+LA,Louisiana,filing fee,100,125,2026-10-01,$125 since 1 October 2026. Louisiana raised it from $100.,https://www.legis.la.gov/legis/ViewDocument.aspx?d=1486702
+LA,Louisiana,report fee,30,35,2026-10-01,"$35 a year since 1 October 2026, up from $30.",https://www.legis.la.gov/legis/ViewDocument.aspx?d=1486702
+NJ,New Jersey,filing fee,125,100,2026-07-01,$100 since 1 July 2026. New Jersey cut it from $125.,https://pub.njleg.gov/Bills/2026/PL26/24_.HTM
+KS,Kansas,report fee,53,90,2026-05-26,"$90 every two years, filed online ($110 on paper), after a cut announced on 26 May 2026. Kansas used to take the report every year, at $53 online and $55 on paper on its old form.",https://sos.ks.gov/media/press-releases/2026/05-26-26-secretary-of-state-reduces-fees-for-kansans.html
+KS,Kansas,filing fee,160,85,2026-02-27,"$85 online and $90 on paper since 27 February 2026. Kansas halved the part its law had set at $150, so the older $160 online and $165 on paper are out of date.",https://sos.ks.gov/publications/register/Volume-45/Issues/Issue-07/02-12-26-53865.html
+DE,Delaware,yearly LLC tax,300,400,2026-01-01,"$400 a year. Delaware raised its yearly LLC tax from $300 with effect from 1 January 2026, so the tax for 2026, due 1 June 2027, is the first at $400.",https://corpfiles.delaware.gov/2026_Legislation/House_Bill_400.pdf
+SD,South Dakota,report fee,50,55,2025-07-01,"$55 online since 1 July 2025, up from $50.",https://www.sdsos.gov/about-the-office/assets/Press%20Releases/BusinessServices.pdf
+CO,Colorado,report fee,10,25,2024-07-01,$25 since 1 July 2024. It had been $10 since 2006.,https://coloradosos.gov/pubs/newsRoom/pressReleases/2024/PR20240617Fees.html
+AL,Alabama,yearly LLC tax,50,0,2024-01-01,"Nothing for most small LLCs. Since the 2024 tax year an Alabama LLC whose business privilege tax works out at $100 or less files no return for it, so the old $50 and $100 minimums are gone.",https://www.revenue.alabama.gov/faqs/how-do-i-withdraw-or-dissolve-my-business/
+WA,Washington,report fee,60,70,2023-10-01,"$70 a year since 1 October 2023, up from $60.",https://lawfilesext.leg.wa.gov/law/wsr/2023/18/23-18-053.htm
+DE,Delaware,filing fee,90,110,2023-08-01,"$110 since 1 August 2023, when a $20 rise in the courthouse municipality fee took it up from $90.",https://legis.delaware.gov/BillDetail/130318
+VT,Vermont,filing fee,125,155,2023-06-20,$155 since June 2023. Vermont raised it from $125.,https://legislature.vermont.gov/Documents/2024/Docs/ACTS/ACT077/ACT077%20As%20Enacted.pdf
+VT,Vermont,report fee,35,45,2023-06-20,"$45 a year since June 2023, up from $35.",https://legislature.vermont.gov/Documents/2024/Docs/ACTS/ACT077/ACT077%20As%20Enacted.pdf
+NE,Nebraska,report fee,10,25,2021-07-01,"$25 every two years, filed online ($30 on paper), since 1 July 2021. It had been $10, printed as $13 in many lists.",https://nebraskalegislature.gov/FloorDocs/106/PDF/Slip/LB910.pdf

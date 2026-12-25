@@ -4,7 +4,7 @@
   "canonical_url": "https://llcformation.cc/open-dataset",
   "license": "CC BY 4.0",
   "verified_through": "2026-12-04",
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-25",
   "cheapest_verified_registered_agent_usd_per_year": 89,
   "count": 51,
   "states": [
@@ -883,17 +883,17 @@
       "llc": {
         "complete": false,
         "filing_fee_usd": 125,
-        "yearly_state_fee_usd": 15,
-        "year_one_state_usd": 140,
+        "yearly_state_fee_usd": 12.5,
+        "year_one_state_usd": 137.5,
         "three_year_state_usd": null,
         "five_year_state_usd": null,
-        "diy_year_one_with_agent_usd": 229,
+        "diy_year_one_with_agent_usd": 226.5,
         "report_frequency": "biennial",
         "minimum_tax_usd": null,
         "publication_required": true,
         "official_formation_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateOfOrganization.pdf",
         "official_formation_quote": "FILING FEE: $110.00 (In-Office) / $100.00 (Online)",
-        "official_report_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Reinstatement/DLLCReinstatement.pdf"
+        "official_report_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-192"
       },
       "corp": {
         "complete": false,
