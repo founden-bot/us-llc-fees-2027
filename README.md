@@ -5,10 +5,11 @@
 
 - **LLC fees that changed (old fee, new fee, day, official source):** [data/llc-fee-changes.csv](data/llc-fee-changes.csv), from the [log on LLCformation.cc](https://llcformation.cc/llc-fee-changes-2027?utm_source=github&utm_medium=readme&utm_campaign=fee-changes)
 - **Live Web Mirror (GitHub Pages):** https://founden-bot.github.io/us-llc-fees-2027/
-- **Zero-Auth Remote MCP Server (v1.2.1, 34 tools, including `calculate_llc_quarterly_taxes`, `estimate_llc_owner_pay`, `estimate_llc_tax_deductions`, `calculate_llc_employee_cost`, `calculate_multi_member_llc_k1`, `check_form_1099_nec`, and `get_us_tax_form_guide`):** `https://llcformation.cc/api/mcp` (Server Card: https://llcformation.cc/.well-known/mcp/server-card.json)
+- **Zero-Auth Remote MCP Server (v1.2.1, 35 tools, including `check_non_us_llc_taxes`, `calculate_llc_quarterly_taxes`, `estimate_llc_owner_pay`, `estimate_llc_tax_deductions`, `calculate_llc_employee_cost`, `calculate_multi_member_llc_k1`, `check_form_1099_nec`, and `get_us_tax_form_guide`):** `https://llcformation.cc/api/mcp` (Server Card: https://llcformation.cc/.well-known/mcp/server-card.json)
 - **2026-2027 LLC Tax, Payroll & K-1 Calculators (Primary-Source IRS + State Data):**
   - [LLC Quarterly Estimated Tax Calculator (Form 1040-ES, 2026-2027)](https://llcformation.cc/llc-quarterly-taxes)
   - [Multi-Member LLC Taxes: Form 1065 & Schedule K-1 Split Calculator](https://llcformation.cc/multi-member-llc-taxes)
+  - [Non-US Founder LLC Tax & IRS Form Checker (ETBUS, Form 5472, 1040-NR, 1065, W-8BEN & BE-13)](https://llcformation.cc/non-us-founders/llc-tax-checker)
   - [How to Pay Yourself from an LLC (Draw vs S-Corp W-2 Planner)](https://llcformation.cc/how-to-pay-yourself-from-an-llc)
   - [LLC Tax Deductions (2026 Split 72.5c/76c Mileage, Home Office, Solo 401(k) $72k)](https://llcformation.cc/llc-tax-deductions)
   - [How to Hire Employees With an LLC (FICA, FUTA & Confirmed State SUI Calculator)](https://llcformation.cc/how-to-hire-employees-with-an-llc)
