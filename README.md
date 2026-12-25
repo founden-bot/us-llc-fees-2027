@@ -5,9 +5,10 @@
 
 - **LLC fees that changed (old fee, new fee, day, official source):** [data/llc-fee-changes.csv](data/llc-fee-changes.csv), from the [log on LLCformation.cc](https://llcformation.cc/llc-fee-changes-2027?utm_source=github&utm_medium=readme&utm_campaign=fee-changes)
 - **Live Web Mirror (GitHub Pages):** https://founden-bot.github.io/us-llc-fees-2027/
-- **Zero-Auth Remote MCP Server (v1.2.1, 37 tools, including `assess_need_for_llc`, `calculate_llc_total_taxes`, `check_non_us_llc_taxes`, `calculate_llc_quarterly_taxes`, `estimate_llc_owner_pay`, `estimate_llc_tax_deductions`, `calculate_llc_employee_cost`, `calculate_multi_member_llc_k1`, `check_form_1099_nec`, and `get_us_tax_form_guide`):** `https://llcformation.cc/api/mcp` (Server Card: https://llcformation.cc/.well-known/mcp/server-card.json)
+- **Zero-Auth Remote MCP Server (v1.2.1, 38 tools, including `match_llc_bookkeeping_stack`, `assess_need_for_llc`, `calculate_llc_total_taxes`, `check_non_us_llc_taxes`, `calculate_llc_quarterly_taxes`, `estimate_llc_owner_pay`, `estimate_llc_tax_deductions`, `calculate_llc_employee_cost`, `calculate_multi_member_llc_k1`, `check_form_1099_nec`, and `get_us_tax_form_guide`):** `https://llcformation.cc/api/mcp` (Server Card: https://llcformation.cc/.well-known/mcp/server-card.json)
 - **2026-2027 LLC Tax, Payroll & K-1 Calculators (Primary-Source IRS + State Data):**
   - [Do I Need an LLC? (2027 Decision Checker & Real State Costs)](https://llcformation.cc/do-i-need-an-llc)
+  - [LLC Bookkeeping & Accounting Stack Matcher (2027 Software & IRS Pub 583 Checklist)](https://llcformation.cc/llc-bookkeeping)
   - [All-in-One LLC Tax Calculator (2026-2027: Default LLC vs S-Corp vs C-Corp + 50 States)](https://llcformation.cc/llc-tax-calculator)
   - [LLC Quarterly Estimated Tax Calculator (Form 1040-ES, 2026-2027)](https://llcformation.cc/llc-quarterly-taxes)
   - [Multi-Member LLC Taxes: Form 1065 & Schedule K-1 Split Calculator](https://llcformation.cc/multi-member-llc-taxes)
