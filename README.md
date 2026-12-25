@@ -145,31 +145,30 @@ Every figure is the state's price for filing online, so a charge the state itsel
 | Wisconsin | WI | $130 | $25 | $255 | $100 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/wisconsin) |
 | Wyoming | WY | $100 | $60 | $400 | $100 | $60 | 2026-11-30 | [Details](https://llcformation.cc/states/wyoming) |
 
-## 21 Formation Services: Year-1 vs Year-2 Renewal Totals (Wyoming LLC, Non-US Benchmark)
+## 20 Formation Services: Year-1 vs Year-2 Renewal Totals (Wyoming LLC, cheapest plan)
 
 | Service | Cheapest Plan | Non-US | RA Renewal | WY LLC Yr 1 | WY LLC Yr 2+ | WY LLC 5-Yr | Breakdown |
 |---|---|---|---:|---:|---:|---:|---|
 | BetterLegal | LLC/Corporation Formation Service ($299) | No | $120 | $579 | $180 | $1,299 | [Review](https://llcformation.cc/services/betterlegal) |
 | Bizee (formerly Incfile) | Basic ($0) | Yes | $149 | $160 | $209 | $996 | [Review](https://llcformation.cc/services/bizee) |
-| BizFilings | LLC formation (from) ($99) | Yes | $230 | $259 | $290 | $1,419 | [Review](https://llcformation.cc/services/bizfilings) |
-| Clemta | Essentials ($349) | Yes | Not confirmed | $509 | $409 | $2,145 | [Review](https://llcformation.cc/services/clemta) |
-| Clerky | Incorporation (Pay Per Use) ($427) | Yes | Not confirmed | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/clerky) |
-| CorpNet | Basic ($99) | Yes | $149 | $408 | $209 | $1,244 | [Review](https://llcformation.cc/services/corpnet) |
-| doola | Starter ($297) | Yes | Not confirmed | $457 | $357 | $1,885 | [Review](https://llcformation.cc/services/doola) |
+| BizFilings | LLC formation (from) ($99) | Yes | $220 | $479 | $280 | $1,599 | [Review](https://llcformation.cc/services/bizfilings) |
+| Clemta | Essentials ($349) | Yes | Included | $509 | $409 | $2,145 | [Review](https://llcformation.cc/services/clemta) |
+| CorpNet | Deluxe ($219) | Yes | $149 | $379 | $209 | $1,215 | [Review](https://llcformation.cc/services/corpnet) |
+| doola | Starter ($297) | Yes | Included | $457 | $357 | $1,885 | [Review](https://llcformation.cc/services/doola) |
 | Firstbase | Firstbase Start ($99) | Yes | $299 | $558 | $359 | $1,994 | [Review](https://llcformation.cc/services/firstbase) |
 | Inc Authority | Authority (free formation) ($0) | Unstated | $249 | $160 | $309 | $1,396 | [Review](https://llcformation.cc/services/inc-authority) |
 | LegalZoom | Basic ($0) | Yes | $249 | $409 | $309 | $1,645 | [Review](https://llcformation.cc/services/legalzoom) |
-| LLC Attorney | Starter ($49) | Yes | $179.88 | $388.88 | $239.88 | $1,348.4 | [Review](https://llcformation.cc/services/llc-attorney) |
+| LLC Attorney | Starter ($49) | Yes | $179.88 | $388.88 | $239.88 | $1,348.40 | [Review](https://llcformation.cc/services/llc-attorney) |
 | MyCompanyWorks | Form an LLC ($79) | Yes | $99 | $338 | $159 | $974 | [Review](https://llcformation.cc/services/mycompanyworks) |
-| New Business Filing | Basic ($0) | Unstated | Not confirmed | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/new-business-filing) |
-| Northwest Registered Agent | The Northwest LLC ($39) | Unstated | Not confirmed | $199 | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/northwest) |
-| Rocket Lawyer | Standard membership ($149) | Unstated | $125 | $434 | $334 | $1,770 | [Review](https://llcformation.cc/services/rocket-lawyer) |
+| New Business Filing | Basic ($0) | Unstated | Included | Not stated | Not stated | Not stated | [Review](https://llcformation.cc/services/new-business-filing) |
+| Northwest Registered Agent | The Northwest LLC ($39) | Unstated | $125 | $199 | $185 | $939 | [Review](https://llcformation.cc/services/northwest) |
+| Rocket Lawyer | Plus membership ($249) | Unstated | $125 | $534 | $434 | $2,270 | [Review](https://llcformation.cc/services/rocket-lawyer) |
 | StartFleet | Freelancer ($349) | Yes | $329 | $509 | $389 | $2,065 | [Review](https://llcformation.cc/services/startfleet) |
 | Stripe Atlas | Atlas ($500) | Yes | $100 | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/stripe-atlas) |
-| Swyft Filings | Basic ($0) | Yes | Not confirmed | Not confirmed | Not confirmed | Not confirmed | [Review](https://llcformation.cc/services/swyft-filings) |
+| Swyft Filings | Basic ($0) | Yes | $596 | $756 | $656 | $3,380 | [Review](https://llcformation.cc/services/swyft-filings) |
 | Tailor Brands | Basic (Lite) ($0) | Yes | $199 | $359 | $259 | $1,395 | [Review](https://llcformation.cc/services/tailor-brands) |
-| ZenBusiness | Starter ($0) | Unstated | $199 | $359 | $259 | $1,395 | [Review](https://llcformation.cc/services/zenbusiness) |
-| Zenind | Basic ($0) | Yes | $99 | $259 | $159 | $895 | [Review](https://llcformation.cc/services/zenind) |
+| ZenBusiness | Starter ($0) | Unstated | $199 | $259 | $259 | $1,295 | [Review](https://llcformation.cc/services/zenbusiness) |
+| Zenind | Basic ($0) | Yes | $99 | $268.20 | $159 | $904.20 | [Review](https://llcformation.cc/services/zenind) |
 
 ## Files in This Repository
 
@@ -189,8 +188,8 @@ Informational dataset compiled from official state agency pages and published ve
 
 ## 2027 Free PDF Playbooks & Live Tools
 
-- [2027 Non-US Founder US LLC, Stripe, EIN & Virtual Address Playbook (PDF)](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
-- [2027 US LLC Formation Services Hidden-Fee & Year-2 Renewal Audit (PDF)](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
+- [2027 Non-US Founder US LLC, Stripe, EIN & Virtual Address Playbook](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-playbook-2027.html)
+- [Formation services for founders abroad: five-year costs (PDF)](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-Non-US-LLC-Formation-Services-5-Year-Audit.pdf)
 - Live calculators & guides: [3-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator) | [2027 S-Corp Tax Calculator](https://llcformation.cc/s-corp-tax-calculator) | [CorpNet LLC Cost](https://llcformation.cc/services/corpnet) | [US LLC Without SSN](https://llcformation.cc/non-us-founders/llc-without-ssn) | [Step 2 Post-LLC Banking & Address Stack](https://llcformation.cc/post-llc-stack) | [35 Industry LLC Guides](https://llcformation.cc/llc-for)
 
 ## Remote MCP Server

@@ -27,8 +27,8 @@ Many older articles and AI summaries still cite Delaware's former $300 annual LL
 | Nonresident Tax | Formation Essentials | $369 | $259 | $1,405 | Yes | https://llcformation.cc/services/nonresident-tax |
 | MyCompanyWorks | Form an LLC | $338 | $159 | $974 | Yes | https://llcformation.cc/services/mycompanyworks |
 | IncParadise | LLC formation | $338 | $149 | $934 | Unstated | https://llcformation.cc/services/incparadise |
-| CorpNet | Basic | $408 | $209 | $1,244 | Unstated | https://llcformation.cc/services/corpnet |
-| Rocket Lawyer | Standard membership | $434 | $334 | $1,770 | Unstated | https://llcformation.cc/services/rocket-lawyer |
+| CorpNet | Deluxe | $379 | $209 | $1,215 | Unstated | https://llcformation.cc/services/corpnet |
+| Rocket Lawyer | Plus membership | $534 | $434 | $2,270 | Unstated | https://llcformation.cc/services/rocket-lawyer |
 | LegalZoom | Basic | $409 | $309 | $1,645 | Yes | https://llcformation.cc/services/legalzoom |
 | Firstbase | Firstbase Start | $558 | $359 | $1,994 | Yes | https://llcformation.cc/services/firstbase |
 
