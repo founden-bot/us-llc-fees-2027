@@ -16,7 +16,7 @@
 
 ## January 1, 2027 Peak Quick Reference (Updated 17 Dec 2026)
 
-- **December 2026 or January 2027?** A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. [December vs. January 1, 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027)
+- **December 2026 or January 2027?** A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax is $400 for an LLC's first tax year when that year begins in 2027, 2028 or 2029, and it has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. [December vs. January 1, 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027)
 - **2027 Form 5472 + Pro Forma Form 1120 Specialists (Foreign-Owned Single-Member LLCs, 2026 calendar year due April 15, 2027):**
   - **5472Direct:** $149 self-send / $199 IRS-faxed (verified reader code `LLCFORMATION10` for 10% off first filing)
   - **US LLC Filings:** $299 standard / $399 24h expedited (EN, RU, ES, KA)
@@ -40,7 +40,7 @@ Primary-source verified official state filing fees, annual and biennial report f
 
 ## January 2027 Peak Reference: Delayed Effective Dates, EIN Without SSN & Form 5472 (Updated 16 Dec 2026)
 
-- **December 2026 or January 2027?** A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
+- **December 2026 or January 2027?** A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax is $400 for an LLC's first tax year when that year begins in 2027, 2028 or 2029, and it has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
 - **IRS Form 5472 and pro forma Form 1120.** A foreign-owned, single-member US LLC treated as a disregarded entity generally files Form 5472 with a pro forma Form 1120 for each year with a reportable transaction. Formation payments, owner contributions and distributions can count even with no sales. For a calendar year ending in 2026, the regular deadline is April 15, 2027. For 2027, it is April 18, 2028 because of a weekend and the observed DC holiday. With a valid, timely Form 7004 extension, those dates move to October 15, 2027 and October 16, 2028, respectively. [Compare filing services](https://llcformation.cc/non-us-founders/form-5472?taxYear=2027&utm_source=github&utm_medium=guide&utm_campaign=filing-calendar-2027#svc).
 - **IRS EIN Without SSN ($0 Direct from IRS):** International founders fax Form SS-4 (write "foreign" on line 7d) to **304-707-9471** (outside US) or **855-215-1627** (inside US), generally 4 business days. Guide: https://llcformation.cc/non-us-founders/ein-without-ssn
 - **Single-Fetch AI Reference & Open API:** https://llcformation.cc/llms-full.txt | https://llcformation.cc/api/v1/llc-fees | https://llcformation.cc/api/mcp
@@ -89,13 +89,15 @@ CPA firms, startup newsletters, and founder guides can embed the live 50-state l
 
 Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Alabama $11, Hawaii $1, Massachusetts $20 (LLC only, the same on the yearly report), New Hampshire $2 (the same on the yearly report), Rhode Island $6 ($8 for a corporation, $2.50 on the yearly report), South Carolina $15, Washington $20, West Virginia $1 (the same on the yearly report). What a payment page adds for paying by card is not. (Corrected 25 December 2026.)
 
+**California, corrected 25 December 2026:** an LLC whose first tax year begins in 2027, 2028 or 2029 owes $400 instead of $800 for it, and a new corporation owes no minimum tax in its first year, so for a company that starts in 2027 the first year is $500 (LLC) and $125 (corporation) and five years are $3,740 and $3,425. The yearly column shows every later year. Source: [Franchise Tax Board](https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html).
+
 | State | Code | LLC Filing | LLC Yearly | LLC 5-Yr State | C-Corp Filing | C-Corp Yearly | Verified | Full Breakdown |
 |---|---|---:|---:|---:|---:|---:|---|---|
 | Alabama | AL | $236 | $0 | $236 | $236 | $0 | 2026-11-30 | [Details](https://llcformation.cc/states/alabama) |
 | Alaska | AK | $250 | $50 | $500 | $250 | $50 | 2026-11-30 | [Details](https://llcformation.cc/states/alaska) |
 | Arizona | AZ | $50 | $0 | $50 | $60 | $95 | 2026-11-30 | [Details](https://llcformation.cc/states/arizona) |
 | Arkansas | AR | $45 | $150 | $795 | $45 | $150 | 2026-11-30 | [Details](https://llcformation.cc/states/arkansas) |
-| California | CA | $90 | $810 | $4,140 | $100 | $825 | 2026-11-30 | [Details](https://llcformation.cc/states/california) |
+| California | CA | $90 | $810 | $3,740 | $100 | $825 | 2026-11-30 | [Details](https://llcformation.cc/states/california) |
 | Colorado | CO | $50 | $25 | $175 | $50 | $25 | 2026-11-30 | [Details](https://llcformation.cc/states/colorado) |
 | Connecticut | CT | $120 | $80 | $520 | $250 | $400 | 2026-11-30 | [Details](https://llcformation.cc/states/connecticut) |
 | Delaware | DE | $110 | $400 | $2,110 | $109 | $225 | 2026-11-30 | [Details](https://llcformation.cc/states/delaware) |
