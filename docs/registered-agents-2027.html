@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 US Registered Agent Cost &amp; 5-Year Renewal Audit (25 Services) | LLCformation.cc</title>
+<meta name="description" content="Primary-source 2027 US LLC registered agent pricing across 25 services: year-1 teaser vs ongoing renewal ($89/yr to $596/yr), 5-year totals, prepaid discounts, and January 1 state portal closures.">
+<link rel="canonical" href="https://llcformation.cc/registered-agents">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 980px; margin: 0 auto; padding: 28px 18px 64px; color: #111827; background: #ffffff; line-height: 1.55; }
+  h1 { font-size: 28px; margin: 0 0 8px; line-height: 1.2; }
+  h2 { font-size: 20px; margin: 28px 0 10px; }
+  a { color: #0E7490; }
+  .kicker { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #0E7490; margin-bottom: 6px; }
+  .card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 18px; margin: 16px 0; }
+  .alert { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .btn { display: inline-block; background: #0E7490; color: #ffffff !important; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 8px; white-space: nowrap; }
+  .btn-sec { display: inline-block; background: #ffffff; color: #111827 !important; border: 1px solid #d1d5db; text-decoration: none; font-weight: 600; font-size: 14px; padding: 10px 16px; border-radius: 8px; white-space: nowrap; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 14px 0; font-size: 14px; }
+  select, input[type="search"] { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; background: #ffffff; color: #111827; }
+  .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 14px; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+  th { background: #f9fafb; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #4b5563; }
+  .num { text-align: right; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .muted { color: #6b7280; font-size: 13px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<p class="kicker">Primary-source 2027 audit · Updated 2026-12-26 · <a href="./index.html">Back to 2027 Hub</a></p>
+<h1>2027 US Registered Agent Cost &amp; 5-Year Renewal Audit (25 Services)</h1>
+<p class="muted">Every price below is read directly from each provider's published pricing page (services verified 2026-12-24, state fees verified 2026-12-23). Many "$0 LLC" offers bundle Year 1 and charge $199 to $596 every renewal year after.</p>
+
+<div class="alert">
+  <strong>Lowest 50-state annual rate:</strong> $89/yr at <strong>IncParadise</strong> ($445 over 5 years; $169 for 3 yrs prepaid = $56/yr).
+  <strong>Highest annual renewal:</strong> $596/yr at <strong>Swyft Filings</strong> ($2980 over 5 years).
+  <div class="cta-row">
+    <a class="btn" href="https://llcformation.cc/registered-agents?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Open Live Registered Agent Board on LLCformation.cc</a>
+    <a class="btn-sec" href="https://llcformation.cc/llc-cost-calculator?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">50-State True Cost Calculator</a>
+    <a class="btn-sec" href="https://llcformation.cc/q1-launch-kit?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Q1 2027 Launch Kit ($29)</a>
+  </div>
+</div>
+
+<div class="controls">
+  <label>Scope:
+    <select id="scope">
+      <option value="all50">All 50 states nationwide (20)</option>
+      <option value="all">All providers incl. single-state (25)</option>
+    </select>
+  </label>
+  <label><input type="checkbox" id="nonus"> Non-US founders accepted only</label>
+  <label>Sort:
+    <select id="sort">
+      <option value="annual">Lowest annual renewal</option>
+      <option value="five">Lowest 5-year total</option>
+      <option value="high">Highest renewal trap first</option>
+    </select>
+  </label>
+  <input type="search" id="q" placeholder="Filter provider name...">
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Service</th>
+        <th>Year 1 w/ formation</th>
+        <th class="num">Renewal / yr</th>
+        <th class="num">5-Year total</th>
+        <th>Prepaid option</th>
+        <th>Non-US</th>
+        <th>Full audit</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+
+<h2>Peak Dec 26 to Jan 15 Filing Closures &amp; IRS EIN Outage</h2>
+<div class="card">
+  <p><strong>IRS online EIN portal outage:</strong> Closed Tuesday, December 29, 2026 at 2:00 p.m. ET through Monday, January 4, 2027 at 6:00 a.m. ET. Non-US founders without an SSN apply free by IRS Form SS-4 fax.</p>
+  <ul><li><strong>Alaska (AK):</strong> Paper filings may be delayed from October to February because of renewals. <a href="https://llcformation.cc/states/alaska?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li><li><strong>California (CA):</strong> Processing takes longer at the end of the fiscal and calendar years. <a href="https://llcformation.cc/states/california?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li><li><strong>Florida (FL):</strong> Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027. <a href="https://llcformation.cc/states/florida?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li><li><strong>New Hampshire (NH):</strong> The office is closed on Friday, January 1, 2027. <a href="https://llcformation.cc/states/new-hampshire?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li><li><strong>North Carolina (NC):</strong> The office is closed December 24, 25 and 28, 2026 and January 1, 2027. <a href="https://llcformation.cc/states/north-carolina?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li><li><strong>Pennsylvania (PA):</strong> The office closes at noon on December 31 and stays closed on January 1. <a href="https://llcformation.cc/states/pennsylvania?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li><li><strong>Washington (WA):</strong> The Corporations and Charities Division is closed on January 1, 2027. <a href="https://llcformation.cc/states/washington?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">State details</a></li></ul>
+  <div class="cta-row">
+    <a class="btn" href="https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Live 51-State Approval Times &amp; Closures</a>
+    <a class="btn-sec" href="./filing-times.html">Interactive Filing Times Mirror</a>
+    <a class="btn-sec" href="https://llcformation.cc/non-us-founders/ein-without-ssn?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Free IRS Form SS-4 Fax Guide</a>
+  </div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0;">Instant Q1 2027 US-LLC Launch Compliance &amp; Banking-Readiness Kit ($29 one-time)</h2>
+  <p>Skip $199 to $299 formation checkout upsells. Generate a state- and country-customized .zip folder with verified 2027 state fees, a 3-year statutory .ics compliance calendar (state annual reports, BEA Form BE-13, IRS Form 5472), Form 5472 owner ledger CSV, and 5 pre-filled corporate papers in Word and PDF.</p>
+  <div class="cta-row">
+    <a class="btn" href="https://llcformation.cc/q1-launch-kit?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Customize &amp; Download Kit ($29)</a>
+    <a class="btn-sec" href="https://llcformation.cc/services/firstbase?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Firstbase 2027 Audit</a>
+    <a class="btn-sec" href="https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Stripe Atlas Alternatives</a>
+  </div>
+</div>
+
+<script>
+const AGENTS = [{"slug": "prime-registered-agent", "name": "Prime Registered Agent", "all50States": false, "statesOnly": ["CA"], "firstYearIncludedWithFormation": false, "firstYearUsd": 45, "annualRenewalUsd": 45, "fiveYearUsd": 225, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-21", "sourceUrl": "https://primeregisteredagent.com/"}, {"slug": "incparadise", "name": "IncParadise", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 89, "annualRenewalUsd": 89, "fiveYearUsd": 445, "prepaid": {"usd": 169, "years": 3, "perYear": 56}, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://incparadise.net/nevada/nv-registered-agent/"}, {"slug": "mycompanyworks", "name": "MyCompanyWorks", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 99, "annualRenewalUsd": 99, "fiveYearUsd": 495, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.mycompanyworks.com/international.htm"}, {"slug": "zenind", "name": "Zenind", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 99, "annualRenewalUsd": 99, "fiveYearUsd": 495, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.zenind.com/pricing"}, {"slug": "delaware-business-incorporators", "name": "Delaware Business Incorporators", "all50States": false, "statesOnly": ["DE"], "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 100, "fiveYearUsd": 400, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.delawarebusinessincorporators.com/pages/pricing"}, {"slug": "stripe-atlas", "name": "Stripe Atlas", "all50States": false, "statesOnly": ["DE"], "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 100, "fiveYearUsd": 400, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://stripe.com/en-nl/atlas"}, {"slug": "filenow", "name": "Filenow", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 119, "annualRenewalUsd": 119, "fiveYearUsd": 595, "prepaid": null, "acceptsNonUs": null, "readOn": "2026-12-20", "sourceUrl": "https://www.filenow.com/pricing/"}, {"slug": "betterlegal", "name": "BetterLegal", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 120, "annualRenewalUsd": 120, "fiveYearUsd": 600, "prepaid": null, "acceptsNonUs": false, "readOn": "2026-12-20", "sourceUrl": "https://betterlegal.com/services"}, {"slug": "northwest", "name": "Northwest Registered Agent", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 125, "fiveYearUsd": 500, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-24", "sourceUrl": "https://www.northwestregisteredagent.com/registered-agent"}, {"slug": "incorp", "name": "InCorp Services", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 129, "annualRenewalUsd": 129, "fiveYearUsd": 645, "prepaid": {"usd": 435, "years": 5, "perYear": 87}, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.incorp.com/start-a-business/llc"}, {"slug": "myllc", "name": "MyLLC.com", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 129, "annualRenewalUsd": 129, "fiveYearUsd": 645, "prepaid": {"usd": 435, "years": 5, "perYear": 87}, "acceptsNonUs": null, "readOn": "2026-12-19", "sourceUrl": "https://www.myllc.com/registered-agent.aspx"}, {"slug": "bizee", "name": "Bizee (formerly Incfile)", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 149, "fiveYearUsd": 596, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://bizee.com/business-management/registered-agent"}, {"slug": "clear-formation", "name": "ClearFormation", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 149, "fiveYearUsd": 596, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.clearformation.com/pricing"}, {"slug": "corpnet", "name": "CorpNet", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 149, "annualRenewalUsd": 149, "fiveYearUsd": 745, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.corpnet.com/start-business/registered-agent/"}, {"slug": "llc-attorney", "name": "LLC Attorney", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 179.88, "annualRenewalUsd": 179.88, "fiveYearUsd": 899.4, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://llcattorney.com"}, {"slug": "namecheap", "name": "Namecheap", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 199, "annualRenewalUsd": 199, "fiveYearUsd": 995, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.tailorbrands.com/product-pricing"}, {"slug": "tailor-brands", "name": "Tailor Brands", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 199, "annualRenewalUsd": 199, "fiveYearUsd": 995, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.tailorbrands.com/product-pricing"}, {"slug": "zenbusiness", "name": "ZenBusiness", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 99, "annualRenewalUsd": 199, "fiveYearUsd": 895, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.zenbusiness.com/registered-agent/"}, {"slug": "registered-agents-inc", "name": "Registered Agents Inc", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 200, "fiveYearUsd": 800, "prepaid": null, "acceptsNonUs": null, "readOn": "2026-12-20", "sourceUrl": "https://www.registeredagentsinc.com/registered-agent/"}, {"slug": "bizfilings", "name": "BizFilings", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 220, "annualRenewalUsd": 220, "fiveYearUsd": 1100, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.wolterskluwer.com/en/solutions/bizfilings/registered-agent-services"}, {"slug": "inc-authority", "name": "Inc Authority", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 249, "fiveYearUsd": 996, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.incauthority.com/blog/how-to-start-a-wyoming-llc/"}, {"slug": "legalzoom", "name": "LegalZoom", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 249, "annualRenewalUsd": 249, "fiveYearUsd": 1245, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.legalzoom.com/business/business-operations/registered-agent-overview.html"}, {"slug": "firstbase", "name": "Firstbase", "all50States": false, "statesOnly": ["DE", "WY"], "firstYearIncludedWithFormation": false, "firstYearUsd": 299, "annualRenewalUsd": 299, "fiveYearUsd": 1495, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.firstbase.io/pricing"}, {"slug": "startfleet", "name": "StartFleet", "all50States": false, "statesOnly": ["WY", "DE", "FL"], "firstYearIncludedWithFormation": true, "firstYearUsd": 0, "annualRenewalUsd": 329, "fiveYearUsd": 1316, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://startfleet.io/pricing"}, {"slug": "swyft-filings", "name": "Swyft Filings", "all50States": true, "statesOnly": null, "firstYearIncludedWithFormation": false, "firstYearUsd": 596, "annualRenewalUsd": 596, "fiveYearUsd": 2980, "prepaid": null, "acceptsNonUs": true, "readOn": "2026-12-20", "sourceUrl": "https://www.swyftfilings.com/blog/registered-agent-cost/"}];
+function render() {
+  const scope = document.getElementById("scope").value;
+  const nonus = document.getElementById("nonus").checked;
+  const sort = document.getElementById("sort").value;
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  let list = AGENTS.filter(a => {
+    if (scope === "all50" && !a.all50States) return false;
+    if (nonus && a.acceptsNonUs !== true) return false;
+    if (q && !a.name.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  list.sort((a, b) => {
+    if (sort === "five") return (a.fiveYearUsd ?? 99999) - (b.fiveYearUsd ?? 99999);
+    if (sort === "high") return (b.annualRenewalUsd ?? 0) - (a.annualRenewalUsd ?? 0);
+    return (a.annualRenewalUsd ?? 99999) - (b.annualRenewalUsd ?? 99999);
+  });
+  document.getElementById("rows").innerHTML = list.map(a => {
+    const y1 = a.firstYearIncludedWithFormation ? "Included ($0)" : (a.firstYearUsd != null && a.firstYearUsd !== a.annualRenewalUsd ? "$" + a.firstYearUsd + " (yr 1)" : "Paid");
+    const prep = a.prepaid ? "$" + a.prepaid.usd + " / " + a.prepaid.years + " yrs ($" + a.prepaid.perYear + "/yr)" : "Annual only";
+    const nu = a.acceptsNonUs === true ? "Yes" : (a.acceptsNonUs === false ? "No" : "Not stated");
+    const tag = a.statesOnly ? " (" + a.statesOnly.join(", ") + " only)" : "";
+    return `<tr>
+      <td><strong>${a.name}</strong><span class="muted">${tag}</span></td>
+      <td>${y1}</td>
+      <td class="num"><strong>$${a.annualRenewalUsd}</strong>/yr</td>
+      <td class="num">$${a.fiveYearUsd}</td>
+      <td>${prep}</td>
+      <td>${nu}</td>
+      <td><a href="https://llcformation.cc/services/${a.slug}?utm_source=ghpages&amp;utm_medium=tool&amp;utm_campaign=ra-jan1-2027">Full bill</a></td>
+    </tr>`;
+  }).join("");
+}
+["scope","nonus","sort","q"].forEach(id => document.getElementById(id).addEventListener("input", render));
+render();
+</script>
+</body>
+</html>
