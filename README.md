@@ -143,3 +143,14 @@
 
 ---
 Primary-source benchmark dataset compiled from official state agencies, IRS, FinCEN, BEA, and published provider schedules. Informational only; not legal or tax advice.
+
+## For Cross-Border Accountants, Bookkeepers, Agencies & Founder Newsletters
+
+If you advise repeat 2027 US and non-US founders each month, use the live **2027 Advisor & Intermediary Desk Reference** ([HTML with embeddable calculator](https://founden-bot.github.io/us-llc-fees-2027/advisor-2027.html)) or link clients directly to:
+
+- **CPA & Bookkeeper 51-State UPL Rules + Printable Client Handoff PDF (EN/ES):** https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **2027 51-State Online LLC Filing & Annual Fees:** https://llcformation.cc/states?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **EIN Without SSN/ITIN (Revised Dec 2026 IRS Form SS-4 Line 7d & Fax-TIN):** https://llcformation.cc/non-us-founders/ein-without-ssn?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **IRS Form 5472 + Pro Forma 1120 ($25,000 Penalty Trigger) & Browser-Only Filler:** https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Formation Service 1-Year & 5-Year Bill Comparison (20+ Providers):** https://llcformation.cc/services?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Registered-Agent Renewal Comparison ($45/yr to $596/yr):** https://llcformation.cc/registered-agents?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
