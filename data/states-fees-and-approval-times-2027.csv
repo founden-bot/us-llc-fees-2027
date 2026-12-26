@@ -1,0 +1,52 @@
+code,name,complete,formation_usd,annual_usd,year1_state_usd,five_year_state_usd,online_approval_time,mail_approval_time,expedite_from,working_on_date,jan1_notice,jan1_portal_shut,read_on,llcformation_url
+AL,Alabama,true,,0,,,,,,,,,2026-12-23,https://llcformation.cc/states/alabama?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+AK,Alaska,true,,50,,,,3 weeks,,,Paper filings may be delayed from October to February because of renewals.,,2026-11-30,https://llcformation.cc/states/alaska?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+AZ,Arizona,true,,0,,,12 days,12 days,$35 (6 days),,,,2026-11-30,https://llcformation.cc/states/arizona?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+AR,Arkansas,true,,150,,,1 to 3 business days,1 to 3 business days,,,,,2026-11-30,https://llcformation.cc/states/arkansas?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+CA,California,true,,810,,,,,$350 (24 hours),"2026-12-22 (as of 2026-12-24, online)",Processing takes longer at the end of the fiscal and calendar years.,,2026-11-30,https://llcformation.cc/states/california?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+CO,Colorado,true,,25,,,At once,,,,,,2026-11-30,https://llcformation.cc/states/colorado?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+CT,Connecticut,true,,80,,,At once,,$50 (24 hours),,,,2026-11-30,https://llcformation.cc/states/connecticut?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+DE,Delaware,true,,400,,,,,$50 (next business day (24-hour)),,,,2026-11-30,https://llcformation.cc/states/delaware?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+DC,District of Columbia,true,,150,,,5 business days,,$50 (3 days),,,,2026-11-30,https://llcformation.cc/states/district-of-columbia?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+FL,Florida,true,,138.75,,,,,,"2026-12-20 (as of 2026-12-22, online)","Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027.",2026-12-30 to 2027-01-04,2026-11-30,https://llcformation.cc/states/florida?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+GA,Georgia,true,,60,,,7 business days,15 business days,$120 (2 business days),,,,2026-11-30,https://llcformation.cc/states/georgia?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+HI,Hawaii,true,,12.5,,,,,,,,,2026-11-30,https://llcformation.cc/states/hawaii?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+ID,Idaho,true,,0,,,3 to 5 days,3 to 5 days,$40 (8 business hours),"2026-12-22 (as of 2026-12-26, all)",,,2026-11-30,https://llcformation.cc/states/idaho?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+IL,Illinois,true,,75,,,10 business days,,$100 (24 business hours),,,,2026-11-30,https://llcformation.cc/states/illinois?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+IN,Indiana,true,,15.5,,,,,,,,,2026-11-30,https://llcformation.cc/states/indiana?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+IA,Iowa,true,,15,,,,,$15 (5 business days),,,,2026-11-30,https://llcformation.cc/states/iowa?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+KS,Kansas,true,,45,,,At once,,,,,,2026-11-30,https://llcformation.cc/states/kansas?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+KY,Kentucky,true,,15,,,1 to 3 business days,1 to 3 business days,,,,,2026-11-30,https://llcformation.cc/states/kentucky?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+LA,Louisiana,true,,35,,,,,$35 (24 hours),,,,2026-11-30,https://llcformation.cc/states/louisiana?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+ME,Maine,true,,85,,,2 to 7 business days,2 to 7 business days,$50 (next business day),,,,2026-11-30,https://llcformation.cc/states/maine?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MD,Maryland,true,,300,,,The month after next,8 weeks,$50 (7 to 14 business days),"2026-12-10 (as of 2026-12-26, paid)",,,2026-11-30,https://llcformation.cc/states/maryland?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MA,Massachusetts,true,,520,,,,,,,,,2026-11-30,https://llcformation.cc/states/massachusetts?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MI,Michigan,true,,25,,,10 business days,,$50 (24 hours),"2026-12-19 (as of 2026-12-26, all)",,,2026-11-30,https://llcformation.cc/states/michigan?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MN,Minnesota,true,,0,,,2 to 5 business days,,,,,,2026-11-30,https://llcformation.cc/states/minnesota?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MS,Mississippi,true,,0,,,24 hours,,,,,,2026-11-30,https://llcformation.cc/states/mississippi?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MO,Missouri,true,,0,,,,,,,,,2026-11-30,https://llcformation.cc/states/missouri?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+MT,Montana,true,,20,,,,,$20 (24 hours),,,,2026-11-30,https://llcformation.cc/states/montana?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NE,Nebraska,false,,12.5,,,,,,,,,2026-11-30,https://llcformation.cc/states/nebraska?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NV,Nevada,true,,350,,,Same day,,$125 (24 hours),"2026-12-21 (as of 2026-12-23, mail)",,,2026-11-30,https://llcformation.cc/states/nevada?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NH,New Hampshire,true,,102,,,2 to 3 business days,,"$25 (faster, in person)","2026-12-21 (as of 2026-12-24, online)","The office is closed on Friday, January 1, 2027.",,2026-12-23,https://llcformation.cc/states/new-hampshire?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NJ,New Jersey,true,,75,,,,,$25 (8.5 business hours),,,,2026-11-30,https://llcformation.cc/states/new-jersey?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NM,New Mexico,true,,0,,,,,,,,,2026-12-04,https://llcformation.cc/states/new-mexico?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NY,New York,false,,4.5,,,,7 business days,$25 (24 hours),,,,2026-11-30,https://llcformation.cc/states/new-york?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+NC,North Carolina,true,,200,,,5 to 7 business days,,$100 (24 hours),,"The office is closed December 24, 25 and 28, 2026 and January 1, 2027.",,2026-11-30,https://llcformation.cc/states/north-carolina?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+ND,North Dakota,true,,50,,,,,,,,,2026-11-30,https://llcformation.cc/states/north-dakota?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+OH,Ohio,true,,0,,,1 to 2 business days,3 to 7 business days,$100 (2 business days),,,,2026-11-30,https://llcformation.cc/states/ohio?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+OK,Oklahoma,true,,25,,,,,,,,,2026-11-30,https://llcformation.cc/states/oklahoma?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+OR,Oregon,true,,100,,,1 to 3 business days,,,"2026-12-17 (as of 2026-12-24, mail)",,,2026-11-30,https://llcformation.cc/states/oregon?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+PA,Pennsylvania,true,,7,,,1 business day,,$100 (same day),,The office closes at noon on December 31 and stays closed on January 1.,,2026-11-30,https://llcformation.cc/states/pennsylvania?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+RI,Rhode Island,true,,452.5,,,1 to 3 business days,,,,,,2026-11-30,https://llcformation.cc/states/rhode-island?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+SC,South Carolina,true,,0,,,24 to 48 business hours,,,,,,2026-12-23,https://llcformation.cc/states/south-carolina?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+SD,South Dakota,true,,55,,,At once,1 to 3 business days,$50 (no set time),,,,2026-11-30,https://llcformation.cc/states/south-dakota?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+TN,Tennessee,true,,400,,,,,,,,,2026-11-30,https://llcformation.cc/states/tennessee?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+TX,Texas,true,,0,,,,,$50 (typically 2-3 business days),,,,2026-11-30,https://llcformation.cc/states/texas?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+UT,Utah,true,,18,,,At once,5 to 7 business days,,,,,2026-11-30,https://llcformation.cc/states/utah?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+VT,Vermont,true,,45,,,1 business day,7 to 10 business days,,,,,2026-11-30,https://llcformation.cc/states/vermont?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+VA,Virginia,true,,50,,,,,$100 (next business day),,,,2026-11-30,https://llcformation.cc/states/virginia?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+WA,Washington,true,,70,,,5 business days,7 to 10 business days,$100 (within three business days),,"The Corporations and Charities Division is closed on January 1, 2027.",,2026-11-30,https://llcformation.cc/states/washington?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+WV,West Virginia,true,,26,,,,5 to 10 business days,$25 (24 hours),,,,2026-11-30,https://llcformation.cc/states/west-virginia?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+WI,Wisconsin,true,,25,,,At once,,$100 (next business day),,,,2026-11-30,https://llcformation.cc/states/wisconsin?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+WY,Wyoming,true,,60,,,At once,15 business days,$700 (next business day),,,,2026-11-30,https://llcformation.cc/states/wyoming?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
