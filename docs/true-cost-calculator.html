@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>50-State 2027 Total LLC Year-1, Annual Report & S-Corp True Cost Calculator | LLCformation.cc</title>
+<meta name="description" content="Zero-login, shareable 50-state 2027 US LLC True Cost Calculator: DIY state fees, annual report due dates, registered agent, formation services, and S-Corp tax-savings break-even." />
+<style>
+  :root { --primary:#0E7490; --ink:#0F2128; --muted:#53636A; --bg:#F6F8F9; --card:#FFFFFF; --border:#D9E2E6; --tint:#E7F1F4; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Public Sans", "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:18px; }
+  .kicker { font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--primary); margin:0 0 6px; }
+  h1 { margin:0 0 8px; font-size:28px; line-height:1.15; letter-spacing:-0.02em; }
+  h2 { margin:0 0 10px; font-size:18px; }
+  .sub { margin:0; color:var(--muted); font-size:15px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:12px; margin-top:16px; }
+  label { display:block; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  select, input { width:100%; height:42px; border:1px solid var(--border); border-radius:8px; padding:0 12px; font-size:15px; background:#fff; color:var(--ink); }
+  .metrics { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:12px; margin-top:16px; }
+  .m { background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:14px; }
+  .m.hi { background:var(--tint); border-color:var(--primary); }
+  .ml { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  .mv { font-size:24px; font-weight:700; font-variant-numeric: tabular-nums; margin-top:4px; }
+  .ms { font-size:12px; color:var(--muted); margin-top:4px; }
+  .btns { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; height:42px; padding:0 16px; border-radius:8px; font-size:14px; font-weight:600; text-decoration:none; cursor:pointer; border:1px solid transparent; }
+  .btn-primary { background:var(--primary); color:#fff; }
+  .btn-outline { background:#fff; color:var(--ink); border-color:var(--border); }
+  .preview { margin-top:16px; border:1px solid var(--border); border-radius:10px; overflow:hidden; background:#fff; }
+  .preview img { display:block; width:100%; height:auto; }
+  .foot { font-size:12px; color:var(--muted); margin-top:12px; }
+  a { color:var(--primary); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <p class="kicker">LLCformation.cc · Zero-Login 2027 Benchmark Tool (CC BY 4.0)</p>
+    <h1>50-State 2027 Total LLC Year-1, Annual Report &amp; S-Corp True Cost Calculator</h1>
+    <p class="sub">Compare verified 2027 state filing fees, annual reports, registered agent costs, 5-year DIY totals, and S-Corp tax-savings break-even across all 50 US states and DC.</p>
+
+    <div class="grid">
+      <div>
+        <label for="st">Formation State</label>
+        <select id="st"></select>
+      </div>
+      <div>
+        <label for="res">Founder Residency</label>
+        <select id="res">
+          <option value="us">US Resident</option>
+          <option value="non-us">Non-US Founder (No SSN)</option>
+        </select>
+      </div>
+      <div>
+        <label for="prof">Expected 2027 Net Profit ($)</label>
+        <input id="prof" type="number" min="10000" max="2000000" step="5000" value="120000" />
+      </div>
+      <div>
+        <label for="sal">S-Corp W-2 Salary Share (%)</label>
+        <input id="sal" type="number" min="20" max="90" step="5" value="60" />
+      </div>
+    </div>
+
+    <div class="metrics">
+      <div class="m">
+        <div class="ml">DIY Year 1 (State + Agent)</div>
+        <div class="mv" id="m-yr1">-</div>
+        <div class="ms" id="m-yr1-s">-</div>
+      </div>
+      <div class="m">
+        <div class="ml">Annual Report / Tax</div>
+        <div class="mv" id="m-yr">-</div>
+        <div class="ms" id="m-due">-</div>
+      </div>
+      <div class="m">
+        <div class="ml">5-Year DIY Total</div>
+        <div class="mv" id="m-5yr">-</div>
+        <div class="ms" id="m-5yr-s">State + commercial agent</div>
+      </div>
+      <div class="m hi">
+        <div class="ml" id="m-sc-l">S-Corp Break-Even</div>
+        <div class="mv" id="m-sc-v">-</div>
+        <div class="ms" id="m-sc-s">-</div>
+      </div>
+    </div>
+
+    <div class="btns">
+      <a id="cta-full" class="btn btn-primary" target="_blank" rel="noopener">Open Full Calculator &amp; Compare Formation Services</a>
+      <a id="cta-kit" class="btn btn-outline" target="_blank" rel="noopener">Get Custom Q1 2027 Launch Kit ($29)</a>
+      <a id="cta-png" class="btn btn-outline" target="_blank" rel="noopener">Download 1200x630 PNG Card</a>
+      <button id="cta-copy" class="btn btn-outline" type="button">Copy Shareable Link</button>
+    </div>
+
+    <div class="preview">
+      <img id="card-img" alt="2027 LLC True Cost Result Card" width="1200" height="630" loading="eager" />
+    </div>
+
+    <p class="foot">
+      Primary-source data verified through 2026-12-24. Open feeds:
+      <a href="https://llcformation.cc/api/v1/true-cost-2027.csv" target="_blank" rel="noopener">CSV</a> ·
+      <a href="https://llcformation.cc/api/v1/true-cost-2027.json" target="_blank" rel="noopener">JSON</a> ·
+      <a href="https://llcformation.cc/api/v1/true-cost-2027.md" target="_blank" rel="noopener">Markdown</a> ·
+      <a href="https://llcformation.cc/api/mcp" target="_blank" rel="noopener">Remote MCP Server</a>.
+      Not legal or tax advice.
+    </p>
+  </div>
+</div>
+<script>
+const STATES = [{"code": "AL", "slug": "alabama", "name": "Alabama", "filing": 236, "stateYr1": 236, "yearly": 0, "agent": 89, "diyYr1": 325, "diy5Yr": 681, "due": "None", "dueSummary": "No LLC annual report", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "AK", "slug": "alaska", "name": "Alaska", "filing": 250, "stateYr1": 300, "yearly": 50, "agent": 89, "diyYr1": 389, "diy5Yr": 945, "due": "2029-01-02", "dueSummary": "January 2 every two years: in even years if it was formed in an even year, in odd years if not. A free first report is due within 6 months of forming it", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "AZ", "slug": "arizona", "name": "Arizona", "filing": 50, "stateYr1": 50, "yearly": 0, "agent": 89, "diyYr1": 139, "diy5Yr": 495, "due": "None", "dueSummary": "No LLC annual report", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "AR", "slug": "arkansas", "name": "Arkansas", "filing": 45, "stateYr1": 195, "yearly": 150, "agent": 89, "diyYr1": 284, "diy5Yr": 1240, "due": "2028-05-01", "dueSummary": "May 1 each year. The franchise tax is due with it", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "CA", "slug": "california", "name": "California", "filing": 90, "stateYr1": 500, "yearly": 810, "agent": 45, "diyYr1": 545, "diy5Yr": 3965, "due": "2027-04-15", "dueSummary": "Within 90 days of forming it, then every two years. The yearly tax is due by the 15th day of the fourth month of its tax year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "1.5% S-corp tax"}, {"code": "CO", "slug": "colorado", "name": "Colorado", "filing": 50, "stateYr1": 75, "yearly": 25, "agent": 89, "diyYr1": 164, "diy5Yr": 620, "due": "2028-01-31", "dueSummary": "Each year in the month it was formed, starting the year after. Up to two months earlier or later is still on time", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "CT", "slug": "connecticut", "name": "Connecticut", "filing": 120, "stateYr1": 200, "yearly": 80, "agent": 89, "diyYr1": 289, "diy5Yr": 965, "due": "2028-03-31", "dueSummary": "January 1 to March 31 each year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "DE", "slug": "delaware", "name": "Delaware", "filing": 110, "stateYr1": 510, "yearly": 400, "agent": 89, "diyYr1": 599, "diy5Yr": 2555, "due": "2028-06-01", "dueSummary": "No annual report. The yearly LLC tax is due June 1", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "DC", "slug": "district-of-columbia", "name": "District of Columbia", "filing": 99, "stateYr1": 249, "yearly": 150, "agent": 89, "diyYr1": 338, "diy5Yr": 1294, "due": "2028-04-01", "dueSummary": "April 1 every two years, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "FL", "slug": "florida", "name": "Florida", "filing": 125, "stateYr1": 263.75, "yearly": 138.75, "agent": 89, "diyYr1": 352.75, "diy5Yr": 1263.75, "due": "2028-05-01", "dueSummary": "January 1 to May 1 each year. A late fee applies after May 1", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "GA", "slug": "georgia", "name": "Georgia", "filing": 110, "stateYr1": 170, "yearly": 60, "agent": 89, "diyYr1": 259, "diy5Yr": 855, "due": "2028-04-01", "dueSummary": "January 1 to April 1 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "HI", "slug": "hawaii", "name": "Hawaii", "filing": 51, "stateYr1": 63.5, "yearly": 12.5, "agent": 89, "diyYr1": 152.5, "diy5Yr": 558.5, "due": "2028-03-31", "dueSummary": "Each year by the end of the calendar quarter it was registered in", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "ID", "slug": "idaho", "name": "Idaho", "filing": 100, "stateYr1": 100, "yearly": 0, "agent": 89, "diyYr1": 189, "diy5Yr": 545, "due": "2028-01-31", "dueSummary": "Each year by the last day of the month it was formed in", "beSw": 16000, "beCpa": 32000, "sav120": 5182, "scorpTax": "S-corp tax from $20 a year"}, {"code": "IL", "slug": "illinois", "name": "Illinois", "filing": 150, "stateYr1": 225, "yearly": 75, "agent": 89, "diyYr1": 314, "diy5Yr": 970, "due": "2027-12-31", "dueSummary": "Each year before the first day of the month it was formed in", "beSw": 17000, "beCpa": 35000, "sav120": 4576, "scorpTax": "1.5% S-corp tax"}, {"code": "IN", "slug": "indiana", "name": "Indiana", "filing": 95, "stateYr1": 110.5, "yearly": 15.5, "agent": 89, "diyYr1": 199.5, "diy5Yr": 617.5, "due": "2029-01-31", "dueSummary": "Every two years in the month it was formed in", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "IA", "slug": "iowa", "name": "Iowa", "filing": 50, "stateYr1": 65, "yearly": 15, "agent": 89, "diyYr1": 154, "diy5Yr": 570, "due": "2029-04-01", "dueSummary": "April 1 of every odd-numbered year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "KS", "slug": "kansas", "name": "Kansas", "filing": 85, "stateYr1": 130, "yearly": 45, "agent": 89, "diyYr1": 219, "diy5Yr": 755, "due": "2029-04-15", "dueSummary": "April 15 every two years: in even years if it was formed in an even year, in odd years if not", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "KY", "slug": "kentucky", "name": "Kentucky", "filing": 40, "stateYr1": 55, "yearly": 15, "agent": 89, "diyYr1": 144, "diy5Yr": 560, "due": "2028-04-15", "dueSummary": "June 30 each year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "LA", "slug": "louisiana", "name": "Louisiana", "filing": 125, "stateYr1": 160, "yearly": 35, "agent": 89, "diyYr1": 249, "diy5Yr": 745, "due": "2028-01-01", "dueSummary": "Each year by the date it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "ME", "slug": "maine", "name": "Maine", "filing": 175, "stateYr1": 260, "yearly": 85, "agent": 89, "diyYr1": 349, "diy5Yr": 1045, "due": "2028-06-01", "dueSummary": "June 1 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "MD", "slug": "maryland", "name": "Maryland", "filing": 100, "stateYr1": 400, "yearly": 300, "agent": 89, "diyYr1": 489, "diy5Yr": 2045, "due": "2028-04-15", "dueSummary": "April 15 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "MA", "slug": "massachusetts", "name": "Massachusetts", "filing": 520, "stateYr1": 1040, "yearly": 520, "agent": 89, "diyYr1": 1129, "diy5Yr": 3565, "due": "2028-01-01", "dueSummary": "Each year by the date it was formed", "beSw": 25000, "beCpa": 41000, "sav120": 4746, "scorpTax": "S-corp tax from $456 a year"}, {"code": "MI", "slug": "michigan", "name": "Michigan", "filing": 50, "stateYr1": 75, "yearly": 25, "agent": 89, "diyYr1": 164, "diy5Yr": 620, "due": "2028-02-15", "dueSummary": "February 15 each year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "MN", "slug": "minnesota", "name": "Minnesota", "filing": 155, "stateYr1": 155, "yearly": 0, "agent": 89, "diyYr1": 244, "diy5Yr": 600, "due": "2028-12-31", "dueSummary": "December 31 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "MS", "slug": "mississippi", "name": "Mississippi", "filing": 50, "stateYr1": 50, "yearly": 0, "agent": 89, "diyYr1": 139, "diy5Yr": 495, "due": "2028-04-15", "dueSummary": "April 15 each year", "beSw": 16000, "beCpa": 32000, "sav120": 5177, "scorpTax": "S-corp tax from $25 a year"}, {"code": "MO", "slug": "missouri", "name": "Missouri", "filing": 50, "stateYr1": 50, "yearly": 0, "agent": 89, "diyYr1": 139, "diy5Yr": 495, "due": "None", "dueSummary": "No LLC annual report", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "MT", "slug": "montana", "name": "Montana", "filing": 35, "stateYr1": 55, "yearly": 20, "agent": 89, "diyYr1": 144, "diy5Yr": 580, "due": "2028-04-15", "dueSummary": "April 15 each year. Filed by then, it is free in 2027", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "NE", "slug": "nebraska", "name": "Nebraska", "filing": 125, "stateYr1": 137.5, "yearly": 12.5, "agent": 89, "diyYr1": 226.5, "diy5Yr": 632.5, "due": "2029-04-01", "dueSummary": "April 1 of every odd-numbered year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "NV", "slug": "nevada", "name": "Nevada", "filing": 225, "stateYr1": 575, "yearly": 350, "agent": 89, "diyYr1": 664, "diy5Yr": 2420, "due": "2028-01-31", "dueSummary": "Each year by the last day of the month it was formed in", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "NH", "slug": "new-hampshire", "name": "New Hampshire", "filing": 102, "stateYr1": 204, "yearly": 102, "agent": 89, "diyYr1": 293, "diy5Yr": 1057, "due": "2028-04-01", "dueSummary": "April 1 each year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "NJ", "slug": "new-jersey", "name": "New Jersey", "filing": 100, "stateYr1": 175, "yearly": 75, "agent": 89, "diyYr1": 264, "diy5Yr": 920, "due": "2028-01-31", "dueSummary": "Each year by the last day of the month it was formed in", "beSw": 23000, "beCpa": 39000, "sav120": 4827, "scorpTax": "S-corp tax from $375 a year"}, {"code": "NM", "slug": "new-mexico", "name": "New Mexico", "filing": 50, "stateYr1": 50, "yearly": 0, "agent": 89, "diyYr1": 139, "diy5Yr": 495, "due": "None", "dueSummary": "No LLC annual report", "beSw": 16000, "beCpa": 33000, "sav120": 5152, "scorpTax": "S-corp tax from $50 a year"}, {"code": "NY", "slug": "new-york", "name": "New York", "filing": 250, "stateYr1": 254.5, "yearly": 4.5, "agent": 89, "diyYr1": 343.5, "diy5Yr": 717.5, "due": "2029-01-31", "dueSummary": "Every two years in the month it was formed in", "beSw": 16000, "beCpa": 32000, "sav120": 5177, "scorpTax": "S-corp tax from $25 a year"}, {"code": "NC", "slug": "north-carolina", "name": "North Carolina", "filing": 125, "stateYr1": 325, "yearly": 200, "agent": 89, "diyYr1": 414, "diy5Yr": 1570, "due": "2028-04-15", "dueSummary": "April 15 each year, starting the year after it was formed", "beSw": 19000, "beCpa": 36000, "sav120": 5002, "scorpTax": "S-corp tax from $200 a year"}, {"code": "ND", "slug": "north-dakota", "name": "North Dakota", "filing": 135, "stateYr1": 185, "yearly": 50, "agent": 89, "diyYr1": 274, "diy5Yr": 830, "due": "2028-11-15", "dueSummary": "November 15 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "OH", "slug": "ohio", "name": "Ohio", "filing": 99, "stateYr1": 99, "yearly": 0, "agent": 89, "diyYr1": 188, "diy5Yr": 544, "due": "None", "dueSummary": "No LLC annual report", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "OK", "slug": "oklahoma", "name": "Oklahoma", "filing": 100, "stateYr1": 125, "yearly": 25, "agent": 89, "diyYr1": 214, "diy5Yr": 670, "due": "2028-01-01", "dueSummary": "Each year by the date it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "OR", "slug": "oregon", "name": "Oregon", "filing": 100, "stateYr1": 200, "yearly": 100, "agent": 89, "diyYr1": 289, "diy5Yr": 1045, "due": "2028-01-01", "dueSummary": "Each year by the date it was formed", "beSw": 18000, "beCpa": 35000, "sav120": 5052, "scorpTax": "S-corp tax from $150 a year"}, {"code": "PA", "slug": "pennsylvania", "name": "Pennsylvania", "filing": 125, "stateYr1": 132, "yearly": 7, "agent": 89, "diyYr1": 221, "diy5Yr": 605, "due": "2028-09-30", "dueSummary": "September 30 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "RI", "slug": "rhode-island", "name": "Rhode Island", "filing": 156, "stateYr1": 608.5, "yearly": 452.5, "agent": 89, "diyYr1": 697.5, "diy5Yr": 2863.5, "due": "2028-04-15", "dueSummary": "February 1 to May 1 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "SC", "slug": "south-carolina", "name": "South Carolina", "filing": 125, "stateYr1": 125, "yearly": 0, "agent": 89, "diyYr1": 214, "diy5Yr": 570, "due": "None", "dueSummary": "No LLC annual report", "beSw": 16000, "beCpa": 32000, "sav120": 5177, "scorpTax": "S-corp tax from $25 a year"}, {"code": "SD", "slug": "south-dakota", "name": "South Dakota", "filing": 150, "stateYr1": 205, "yearly": 55, "agent": 89, "diyYr1": 294, "diy5Yr": 870, "due": "2028-01-01", "dueSummary": "Each year in the month it was formed in, or by January 31 if the formation papers pick that", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "TN", "slug": "tennessee", "name": "Tennessee", "filing": 300, "stateYr1": 700, "yearly": 400, "agent": 89, "diyYr1": 789, "diy5Yr": 2745, "due": "2028-04-01", "dueSummary": "April 1 each year when its tax year is the calendar year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "TX", "slug": "texas", "name": "Texas", "filing": 300, "stateYr1": 300, "yearly": 0, "agent": 89, "diyYr1": 389, "diy5Yr": 745, "due": "2028-05-15", "dueSummary": "No report to the Secretary of State. A free Public Information Report is due to the Comptroller by May 15 each year", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "UT", "slug": "utah", "name": "Utah", "filing": 59, "stateYr1": 77, "yearly": 18, "agent": 89, "diyYr1": 166, "diy5Yr": 594, "due": "2028-01-01", "dueSummary": "Each year by the date it was registered", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "VT", "slug": "vermont", "name": "Vermont", "filing": 155, "stateYr1": 200, "yearly": 45, "agent": 89, "diyYr1": 289, "diy5Yr": 825, "due": "2028-03-31", "dueSummary": "Within three months after its tax year ends: March 31 for the calendar year", "beSw": 20000, "beCpa": 37000, "sav120": 4952, "scorpTax": "S-corp tax from $250 a year"}, {"code": "VA", "slug": "virginia", "name": "Virginia", "filing": 100, "stateYr1": 150, "yearly": 50, "agent": 89, "diyYr1": 239, "diy5Yr": 795, "due": "2028-01-31", "dueSummary": "No annual report. The yearly registration fee is due by the last day of the month it was formed in", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "WA", "slug": "washington", "name": "Washington", "filing": 200, "stateYr1": 270, "yearly": 70, "agent": 89, "diyYr1": 359, "diy5Yr": 995, "due": "2028-01-31", "dueSummary": "Each year by the last day of the month it was formed in", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "WV", "slug": "west-virginia", "name": "West Virginia", "filing": 101, "stateYr1": 127, "yearly": 26, "agent": 89, "diyYr1": 216, "diy5Yr": 676, "due": "2028-06-30", "dueSummary": "June 30 each year, starting the year after it was formed", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "WI", "slug": "wisconsin", "name": "Wisconsin", "filing": 130, "stateYr1": 155, "yearly": 25, "agent": 89, "diyYr1": 244, "diy5Yr": 700, "due": "2028-03-31", "dueSummary": "Each year by the end of the calendar quarter it was formed in", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}, {"code": "WY", "slug": "wyoming", "name": "Wyoming", "filing": 100, "stateYr1": 160, "yearly": 60, "agent": 89, "diyYr1": 249, "diy5Yr": 845, "due": "2028-01-01", "dueSummary": "Each year by the first day of the month it was formed in. The license tax is paid with it", "beSw": 15000, "beCpa": 31000, "sav120": 5202, "scorpTax": "None"}];
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => n == null ? "Pub. varies" : "$" + Math.round(n).toLocaleString("en-US");
+const sel = $("st");
+STATES.forEach((s) => {
+  const o = document.createElement("option");
+  o.value = s.slug;
+  o.textContent = s.name + " (" + s.code + ")";
+  if (s.slug === "texas") o.selected = true;
+  sel.appendChild(o);
+});
+function computeSCorpNet(profit, salPct) {
+  const wageBase = 192300;
+  const seEarn = profit * 0.9235;
+  const seTax = 0.124 * Math.min(seEarn, wageBase) + 0.029 * seEarn + 0.009 * Math.max(0, seEarn - 200000);
+  const salary = Math.round(profit * (salPct / 100));
+  const fica = 0.124 * Math.min(salary, wageBase) + 0.029 * salary + 0.009 * Math.max(0, salary - 200000) + Math.round(0.006 * Math.min(salary, 7000));
+  return Math.round(seTax - (fica + 492 + 204));
+}
+function update() {
+  const s = STATES.find((x) => x.slug === sel.value) || STATES[0];
+  const res = $("res").value;
+  const prof = Math.max(10000, Math.min(2000000, Number($("prof").value) || 120000));
+  const sal = Math.max(20, Math.min(90, Number($("sal").value) || 60));
+  $("m-yr1").textContent = fmt(s.diyYr1);
+  $("m-yr1-s").textContent = (s.filing != null ? fmt(s.filing) + " filing" : "Check state") + " + " + (s.agent != null ? fmt(s.agent) + "/yr agent" : "agent");
+  $("m-yr").textContent = s.yearly != null ? fmt(s.yearly) + "/yr" : "Check";
+  $("m-due").textContent = "1st due (Jan 1 start): " + s.due;
+  $("m-5yr").textContent = fmt(s.diy5Yr);
+  if (res === "us") {
+    const net = computeSCorpNet(prof, sal);
+    $("m-sc-l").textContent = "S-Corp Check (" + sal + "% W-2)";
+    $("m-sc-v").textContent = net > 0 ? "Save " + fmt(net) + "/yr" : "Stay LLC";
+    $("m-sc-s").textContent = "Break-even ~" + fmt(s.beSw) + " (SW) / " + fmt(s.beCpa) + " (CPA). State S-Corp tax: " + s.scorpTax;
+  } else {
+    $("m-sc-l").textContent = "Non-US Founder Rules";
+    $("m-sc-v").textContent = "$0 IRS EIN";
+    $("m-sc-s").textContent = "Nonresident aliens cannot elect S-Corp; file Form SS-4 fax + Form 5472 & BEA BE-13.";
+  }
+  const qs = new URLSearchParams({ state: s.slug, residency: res, profit: String(prof), salary: String(sal) }).toString();
+  const fullUrl = "https://llcformation.cc/llc-cost-calculator?" + qs + "&utm_source=external_calculator_embed&utm_medium=tool&utm_campaign=true-cost-2027";
+  const cardUrl = "https://llcformation.cc/api/v1/true-cost-card?" + qs;
+  const kitUrl = "https://llcformation.cc/q1-launch-kit?state=" + encodeURIComponent(s.slug) + "&residency=" + res + "&utm_source=external_calculator_embed";
+  $("cta-full").href = fullUrl;
+  $("cta-kit").href = kitUrl;
+  $("cta-png").href = cardUrl + "&download=1";
+  $("card-img").src = cardUrl;
+  $("cta-copy").onclick = async () => {
+    try { await navigator.clipboard.writeText(fullUrl); $("cta-copy").textContent = "Link copied!"; setTimeout(() => $("cta-copy").textContent = "Copy Shareable Link", 2000); } catch {}
+  };
+}
+["st","res","prof","sal"].forEach((id) => $(id).addEventListener("input", update));
+update();
+</script>
+</body>
+</html>
