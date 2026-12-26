@@ -1,5 +1,16 @@
 # 2027 50-State US LLC Filing Fee, Annual Report & Non-US EIN Benchmark Dataset
 
+## New: Zero-Login 50-State 2027 LLC True Cost & S-Corp Break-Even Calculator
+
+- **Interactive Calculator (with Shareable 1200x630 PNG Result Cards):** https://llcformation.cc/llc-cost-calculator
+- **Live GitHub Pages Calculator Mirror:** https://founden-bot.github.io/us-llc-fees-2027/true-cost-calculator.html
+- **Structured 2027 True Cost & S-Corp Break-Even Feeds (CC BY 4.0):** [`data/true-cost-2027.csv`](data/true-cost-2027.csv) · [`data/true-cost-2027.json`](data/true-cost-2027.json) · [`data/true-cost-2027.md`](data/true-cost-2027.md) · Live API: `https://llcformation.cc/api/v1/true-cost-2027.md`
+- **Hugging Face Dataset & Space:** https://huggingface.co/datasets/llcformation/us-llc-2027-true-cost-and-scorp-breakeven · https://huggingface.co/spaces/llcformation/us-llc-2027-true-cost-scorp-calculator
+- **Q1 2027 Self-Serve Launch Compliance Kit ($29):** https://llcformation.cc/q1-launch-kit
+
+---
+
+
 > Source: LLCformation.cc 2027 50-State LLC Filing Fee, Annual Report & Non-US EIN Benchmark Dataset (https://llcformation.cc/open-dataset), licensed under CC BY 4.0. Verified through 24 Dec 2026.
 
 - Canonical HTML benchmark: https://llcformation.cc/open-dataset
