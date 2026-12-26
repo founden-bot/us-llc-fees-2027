@@ -1,5 +1,7 @@
 # 2027 50-State US LLC Filing Fee, Annual Report & Non-US EIN Benchmark Dataset
 
+> **December 26, 2026 Live Update:** All 51 US jurisdictions' official LLC processing times, live queue dates, Florida Sunbiz Dec 30-Jan 4 closure, and IRS online EIN Dec 29-Jan 4 outage are now live in [Interactive GitHub Pages Tracker](https://founden-bot.github.io/us-llc-fees-2027/filing-times.html), [`data/llc-filing-times.csv`](data/llc-filing-times.csv), [`data/llc-filing-times.json`](data/llc-filing-times.json), [`data/llc-filing-times-qa.jsonl`](data/llc-filing-times-qa.jsonl), and [LLCformation.cc/how-long-does-it-take-to-form-an-llc](https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=github&utm_medium=readme&utm_campaign=filing-times-jan1-2027).
+
 ## New: Zero-Login 50-State 2027 LLC True Cost & S-Corp Break-Even Calculator
 
 - **Interactive Calculator (with Shareable 1200x630 PNG Result Cards):** https://llcformation.cc/llc-cost-calculator
