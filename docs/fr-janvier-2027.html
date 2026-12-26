@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculateur LLC USA 1er Janvier 2027 (Francophones) | LLCformation.cc</title>
+<meta name="description" content="Calculez le coût réel année 1 et sur 5 ans d'une LLC aux États-Unis au 1er janvier 2027 (Wyoming, Delaware, Floride, Nouveau-Mexique, Texas, Californie).">
+<style>
+  :root { --bg:#ffffff; --card:#f8fafc; --ink:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#0f766e; --accent-hover:#115e59; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  main { max-width:860px; margin:0 auto; padding:28px 18px 48px; }
+  h1 { font-size:1.75rem; line-height:1.2; margin:0 0 10px; }
+  p.lead { color:var(--muted); margin:0 0 22px; }
+  .panel { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px; margin-bottom:20px; }
+  label { display:block; font-size:.82rem; font-weight:600; margin-bottom:6px; color:var(--muted); text-transform:uppercase; }
+  select, input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:8px; font-size:1rem; background:#fff; color:var(--ink); }
+  .row { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); margin-bottom:16px; }
+  .kpis { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); margin:16px 0; }
+  .kpi { background:#fff; border:1px solid var(--border); border-radius:8px; padding:12px; }
+  .kpi small { display:block; color:var(--muted); font-size:.78rem; }
+  .kpi strong { font-size:1.35rem; font-variant-numeric:tabular-nums; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:8px; margin:6px 8px 6px 0; }
+  .cta:hover { background:var(--accent-hover); }
+  .cta-sec { display:inline-block; background:#fff; color:var(--ink); border:1px solid var(--border); text-decoration:none; font-weight:600; padding:10px 16px; border-radius:8px; margin:6px 8px 6px 0; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; background:#fff; border:1px solid var(--border); border-radius:8px; overflow:hidden; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); }
+  th { background:var(--card); font-size:.78rem; text-transform:uppercase; color:var(--muted); }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  footer { margin-top:28px; font-size:.82rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p style="font-size:.82rem;font-weight:600;color:var(--accent);text-transform:uppercase;margin:0 0 6px;">Barèmes officiels vérifiés 2027 · LLCformation.cc</p>
+  <h1>Calculateur LLC États-Unis pour le 1er janvier 2027 (hors USA)</h1>
+  <p class="lead">Comparez le coût réel de la 1re année et sur 5 ans, vérifiez la date d'effet différée au 1er janvier 2027 et évitez le Formulaire 5472 pour 2026 (pénalité IRS de 25 000 $).</p>
+  <div class="panel">
+    <div class="row">
+      <div><label for="st">État américain</label><select id="st"></select></div>
+      <div><label for="ra">Agent enregistré annuel (USD)</label><input id="ra" type="number" min="0" value="89"></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><small>Dépôt en ligne</small><strong id="k-filing">$100</strong></div>
+      <div class="kpi"><small>Année 1 (État + agent)</small><strong id="k-y1">$249</strong></div>
+      <div class="kpi"><small>Total réel sur 5 ans</small><strong id="k-y5">$845</strong></div>
+    </div>
+    <p id="rule-box" style="margin:8px 0 14px;font-size:.94rem;"></p>
+    <a id="cta-main" class="cta" href="https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr#janvier-2027">Comparer les services 2027 en français</a>
+    <a class="cta-sec" href="https://llcformation.cc/fr/meilleur-service-llc-usa?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr">Meilleur service LLC sans SSN</a>
+    <a class="cta-sec" href="https://llcformation.cc/fr/ein-sans-ssn?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr">EIN gratuit (0 $)</a>
+    <a class="cta-sec" href="https://llcformation.cc/fr/formulaire-5472?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr">Formulaire 5472</a>
+  </div>
+  <div style="overflow-x:auto;"><table><thead><tr><th>État</th><th class="num">Dépôt</th><th class="num">Annuel</th><th>Date différée</th><th>Économie</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <footer>Source : <a href="https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr">LLCformation.cc/fr</a> · <a href="./guide-llc-usa-1-janvier-2027-francophone.pdf">Guide PDF 2 pages</a> · <a href="https://llcformation.cc/non-us-founders/business-bank-account?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr">Comptes professionnels par pays</a>.</footer>
+</main>
+<script>
+const STATES = [{"code": "WY", "fr": "Wyoming", "de": "Wyoming", "filing": 100, "yearly": 60, "delayed_fr": "Jusqu'à 90 jours avant (déposez aujourd'hui pour le 1er janv. 2027)", "delayed_de": "Bis 90 Tage vorher (heute für den 1. Jan. 2027 einreichen)", "save_fr": "Évite l'exercice 2026 court et le Form 5472 de 2026.", "save_de": "Vermeidet Rumpfjahr 2026 und Formular 5472 für 2026.", "slug": "wyoming"}, {"code": "DE", "fr": "Delaware", "de": "Delaware", "filing": 110, "yearly": 400, "delayed_fr": "Jusqu'à 180 jours avant (déposez aujourd'hui pour le 1er janv. 2027)", "delayed_de": "Bis 180 Tage vorher (heute für den 1. Jan. 2027 einreichen)", "save_fr": "Évite 400 $ de taxe annuelle Delaware pour quelques jours de décembre.", "save_de": "Spart 400 USD Delaware-Steuer für wenige Dezembertage.", "slug": "delaware"}, {"code": "FL", "fr": "Floride", "de": "Florida", "filing": 125, "yearly": 138.75, "delayed_fr": "Jusqu'à 90 jours avant (déposez aujourd'hui pour le 1er janv. 2027)", "delayed_de": "Bis 90 Tage vorher (heute für den 1. Jan. 2027 einreichen)", "save_fr": "Reporte le 1er rapport annuel (138,75 $) à 2028 au lieu de 2027.", "save_de": "Verschiebt den 1. Jahresbericht (138,75 USD) auf 2028 statt 2027.", "slug": "florida"}, {"code": "NM", "fr": "Nouveau-Mexique", "de": "New Mexico", "filing": 50, "yearly": 0, "delayed_fr": "Aucune limite légale (déposez aujourd'hui pour le 1er janv. 2027)", "delayed_de": "Kein gesetzliches Limit (heute für den 1. Jan. 2027 einreichen)", "save_fr": "Aucun rapport annuel ; évite le Form 5472 de 2026.", "save_de": "Kein Jahresbericht; vermeidet Formular 5472 für 2026.", "slug": "new-mexico"}, {"code": "TX", "fr": "Texas", "de": "Texas", "filing": 300, "yearly": 0, "delayed_fr": "Jusqu'à 90 jours avant (déposez aujourd'hui pour le 1er janv. 2027)", "delayed_de": "Bis 90 Tage vorher (heute für den 1. Jan. 2027 einreichen)", "save_fr": "Reporte le 1er rapport de franchise à 2028 (0 $ sous le seuil).", "save_de": "Verschiebt den 1. Franchise-Bericht auf 2028 (0 USD unter Freibetrag).", "slug": "texas"}, {"code": "CA", "fr": "Californie", "de": "Kalifornien", "filing": 70, "yearly": 800, "firstYearly": 400, "delayed_fr": "Interdite sur nouvelle LLC (attendez le 1er janv. 2027)", "delayed_de": "Bei Neugründung unzulässig (ab dem 1. Jan. 2027 einreichen)", "save_fr": "Aucune taxe 2026 et 400 $ la 1re année en 2027 (puis 800 $/an).", "save_de": "Keine Steuer 2026 und 400 USD Jahr 1 in 2027 (danach 800 USD/Jahr).", "slug": "california"}];
+const sel = document.getElementById("st"), raEl = document.getElementById("ra"), tb = document.getElementById("tb");
+const fmt = n => "$" + Number(n).toLocaleString("en-US", {maximumFractionDigits:2});
+STATES.forEach((s, i) => {
+  const o = document.createElement("option"); o.value = i; o.textContent = s.fr + " (" + s.code + ")"; sel.appendChild(o);
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td><a href="https://llcformation.cc/fr/etats/${s.slug}?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr">${s.fr}</a></td><td class="num">${fmt(s.filing)}</td><td class="num">${fmt(s.yearly)}</td><td>${s.delayed_fr}</td><td>${s.save_fr}</td>`;
+  tb.appendChild(tr);
+});
+function render() {
+  const s = STATES[Number(sel.value) || 0], ra = Math.max(0, Number(raEl.value) || 0);
+  const y1Annual = s.firstYearly != null ? s.firstYearly : s.yearly;
+  const y1 = s.filing + y1Annual + ra, y5 = y1 + 4 * (s.yearly + ra);
+  document.getElementById("k-filing").textContent = fmt(s.filing);
+  document.getElementById("k-y1").textContent = fmt(y1);
+  document.getElementById("k-y5").textContent = fmt(y5);
+  document.getElementById("rule-box").innerHTML = `<strong>${s.fr} :</strong> ${s.delayed_fr}. ${s.save_fr}`;
+  document.getElementById("cta-main").href = `https://llcformation.cc/fr/etats/${s.slug}?utm_source=ghpages&utm_medium=calculator&utm_campaign=jan1-2027-fr`;
+}
+sel.addEventListener("change", render); raEl.addEventListener("input", render); render();
+</script>
+</body>
+</html>
