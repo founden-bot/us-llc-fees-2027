@@ -99,6 +99,9 @@
 
 ### Standalone Form 5472 Filing Prices (Verified 2027)
 
+- [Who files Form 5472 for a foreign-owned US LLC: 23 services, their prices and who pays for a mistake](https://github.com/founden-bot/form-5472-filing-services-2027)
+- [What it costs to file late Form 5472 for past years: one missed year and three](https://github.com/founden-bot/form-5472-filing-services-2027/releases/tag/late-form-5472-2027)
+
 | Specialist Filer | Starting Price | Covers | Verified |
 |---|---:|---|---|
 | 5472Direct | $149 (code LLCFORMATION10: 10% off first filing) | Single-Member LLC (Form 5472 + pro forma Form 1120, reviewed and signed by a US tax professional, you send it) | 2026-12-20 |
