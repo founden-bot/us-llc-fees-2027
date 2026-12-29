@@ -157,3 +157,11 @@ If you advise repeat 2027 US and non-US founders each month, use the live **2027
 - **IRS Form 5472 + Pro Forma 1120 ($25,000 Penalty Trigger) & Browser-Only Filler:** https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
 - **Formation Service 1-Year & 5-Year Bill Comparison (20+ Providers):** https://llcformation.cc/services?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
 - **Registered-Agent Renewal Comparison ($45/yr to $596/yr):** https://llcformation.cc/registered-agents?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+
+
+## January 2027 Interactive Comparators & Regional Guides
+
+- **US Virtual Mailbox & Bank KYC Comparator (2027):** [founden-bot.github.io/us-llc-fees-2027/virtual-mailboxes-2027.html](https://founden-bot.github.io/us-llc-fees-2027/virtual-mailboxes-2027.html) · [Live comparison on LLCformation.cc/mailboxes](https://llcformation.cc/mailboxes?utm_source=github&utm_medium=readme&utm_campaign=virtual-mailboxes-2027)
+- **Standalone Registered Agent & 51-State Switch Fee Comparator (Hugging Face Space):** [huggingface.co/spaces/llcformation/us-llc-registered-agent-cost-comparator-2027](https://huggingface.co/spaces/llcformation/us-llc-registered-agent-cost-comparator-2027) · [Live comparison on LLCformation.cc/registered-agents](https://llcformation.cc/registered-agents?utm_source=github&utm_medium=readme&utm_campaign=ra-comparator-2027)
+- **Guía en Español (LatAm & España — Enero 2027):** [founden-bot.github.io/us-llc-fees-2027/es-enero-2027.html](https://founden-bot.github.io/us-llc-fees-2027/es-enero-2027.html) · [LLCformation.cc/es/abrir-llc-en-estados-unidos](https://llcformation.cc/es/abrir-llc-en-estados-unidos?utm_source=github&utm_medium=readme&utm_campaign=es-enero-2027)
+- **Guia em Português (Brasil — Janeiro 2027):** [founden-bot.github.io/us-llc-fees-2027/pt-janeiro-2027.html](https://founden-bot.github.io/us-llc-fees-2027/pt-janeiro-2027.html) · [LLCformation.cc/pt/abrir-llc-nos-eua](https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=readme&utm_campaign=pt-janeiro-2027)
