@@ -25,9 +25,9 @@ Many older articles and AI summaries still cite Delaware's former $300 annual LL
 | doola | Starter | $457 | $357 | $1,885 | Yes | https://llcformation.cc/services/doola |
 | Tailor Brands | Basic (Lite) | $359 | $259 | $1,395 | Yes | https://llcformation.cc/services/tailor-brands |
 | Nonresident Tax | Formation Essentials | $369 | $259 | $1,405 | Yes | https://llcformation.cc/services/nonresident-tax |
-| MyCompanyWorks | Form an LLC | $360 | $179 | $1,076 | Yes | https://llcformation.cc/services/mycompanyworks |
+| MyCompanyWorks | Form an LLC | $479 | $179 | $1,195 | Yes | https://llcformation.cc/services/mycompanyworks |
 | IncParadise | LLC formation | $338 | $149 | $934 | Unstated | https://llcformation.cc/services/incparadise |
-| CorpNet | Deluxe | $379 | $209 | $1,215 | Unstated | https://llcformation.cc/services/corpnet |
+| CorpNet | Deluxe | $422.56 | $209 | $1,258.56 | Unstated | https://llcformation.cc/services/corpnet |
 | Rocket Lawyer | Plus membership | $534 | $434 | $2,270 | Unstated | https://llcformation.cc/services/rocket-lawyer |
 | LegalZoom | Basic | $409 | $309 | $1,645 | Yes | https://llcformation.cc/services/legalzoom |
 | Firstbase | Firstbase Start | $558 | $359 | $1,994 | Yes | https://llcformation.cc/services/firstbase |
