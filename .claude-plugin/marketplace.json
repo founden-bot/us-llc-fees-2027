@@ -1,0 +1,15 @@
+{
+  "name": "llcformation",
+  "description": "LLCformation.cc official plugin: verified 2027 US LLC & C-corp state fees, formation services, registered agents, virtual mailboxes, and Form 5472 filers.",
+  "owner": {
+    "name": "LLCformation.cc",
+    "email": "hello@llcformation.cc"
+  },
+  "plugins": [
+    {
+      "name": "llcformation",
+      "source": "./",
+      "description": "Compare verified 2027 US LLC & C-corp state filing fees, annual reports, minimum franchise taxes, formation service 1-year and 5-year totals, registered agents, US virtual mailboxes, non-US founder stacks, IRS Form 5472 filers, and S-Corp tax savings across all 50 US states + DC. Read-only, no account or API key."
+    }
+  ]
+}
