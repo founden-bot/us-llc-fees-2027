@@ -1,0 +1,31 @@
+{
+  "name": "llcformation",
+  "version": "1.0.0",
+  "description": "Compare verified 2027 US LLC & C-corp state filing fees, annual reports, minimum franchise taxes, formation service 1-year and 5-year totals, registered agents, US virtual mailboxes, non-US founder stacks, IRS Form 5472 filers, and S-Corp tax savings across all 50 US states + DC. Read-only, no account or API key.",
+  "author": {
+    "name": "LLCformation.cc",
+    "email": "hello@llcformation.cc"
+  },
+  "homepage": "https://llcformation.cc",
+  "repository": "https://github.com/founden-bot/us-llc-fees-2027",
+  "license": "MIT",
+  "keywords": [
+    "llc",
+    "us-llc",
+    "llc-cost",
+    "wyoming-llc",
+    "delaware-llc",
+    "registered-agent",
+    "formation-service",
+    "virtual-mailbox",
+    "non-us-founder",
+    "form-5472",
+    "s-corp",
+    "business-formation",
+    "mcp",
+    "grok",
+    "cursor"
+  ],
+  "privacyPolicyUrl": "https://llcformation.cc/legal/privacy",
+  "termsOfServiceUrl": "https://llcformation.cc/legal/terms"
+}
