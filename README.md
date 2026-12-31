@@ -1,5 +1,29 @@
 # 2027 50-State US LLC Filing Fee, Annual Report & Non-US EIN Benchmark Dataset
 
+## Grok, Grok Bot, Cursor & Claude Plugin (Free, Keyless MCP)
+
+Connect live, verified 2027 US LLC and C-corp state fees, formation service 1-year and 5-year totals, registered agents, virtual mailboxes, non-US founder stacks, IRS Form 5472 filers, and S-Corp tax savings directly inside **Grok**, **Grok Bot**, **Cursor**, or **Claude**. Free, read-only, no account or API key required.
+
+### Remote MCP Endpoints (Streamable HTTP, No Auth)
+
+- **Grok & Grok Bot (16 core tools):** `https://llcformation.cc/api/mcp/grok`
+- **Cursor (16 core tools):** `https://llcformation.cc/api/mcp/cursor`
+- **Claude Connector:** `https://llcformation.cc/api/mcp/claude`
+- **Full Server (all 69 tools):** `https://llcformation.cc/api/mcp`
+
+### Example Prompts to Test
+
+- `"Compare the 5-year cost of forming an LLC in Wyoming vs Delaware for a non-US founder without an SSN."`
+- `"What are the cheapest US LLC formation services in Texas including state fees and Year-2 registered agent renewals?"`
+- `"Compare US virtual business mailboxes for 10 letters and 2 scans per month."`
+- `"Calculate annual S-Corp self-employment tax savings on $150,000 net profit in Florida with a $75,000 salary."`
+- `"Which standalone services file IRS Form 5472 + pro forma 1120 for a foreign-owned single-member LLC?"`
+
+Plugin manifests (`.cursor-plugin/plugin.json`, `plugin.json`, `mcp.json`, `skills/us-llc-costs/SKILL.md`) are licensed under MIT; the underlying benchmark datasets are licensed under CC BY 4.0.
+
+---
+
+
 > **December 26, 2026 Live Update:** All 51 US jurisdictions' official LLC processing times, live queue dates, Florida Sunbiz Dec 30-Jan 4 closure, and IRS online EIN Dec 29-Jan 4 outage are now live in [Interactive GitHub Pages Tracker](https://founden-bot.github.io/us-llc-fees-2027/filing-times.html), [`data/llc-filing-times.csv`](data/llc-filing-times.csv), [`data/llc-filing-times.json`](data/llc-filing-times.json), [`data/llc-filing-times-qa.jsonl`](data/llc-filing-times-qa.jsonl), and [LLCformation.cc/how-long-does-it-take-to-form-an-llc](https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=github&utm_medium=readme&utm_campaign=filing-times-jan1-2027).
 
 - **[Non-US LLC January 2027: Keep, Switch Agent, Reinstate, or Form New?](./2027-non-us-llc-keep-switch-or-replace.md)** - Verified 5-year math ($293/yr moved Wyoming vs $1,857/yr doola; Delaware HB 400 $400/yr tax vs New Mexico $0/yr; calculator: https://llcformation.cc/non-us-founders/keep-or-start-new-llc)
