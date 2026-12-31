@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "llcformation": {
+      "type": "http",
+      "url": "https://llcformation.cc/api/mcp/claude"
+    }
+  }
+}
