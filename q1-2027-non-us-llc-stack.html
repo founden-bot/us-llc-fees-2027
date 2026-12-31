@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Q1 2027 Non-US Founder US LLC Launch Stack Matcher | LLCformation.cc</title>
+  <meta name="description" content="Interactive January 2027 US LLC cost, registered agent, virtual mailbox, EIN outage, and business bank eligibility matcher for US and non-US founders, backed by verified primary-source fees from LLCformation.cc." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --warn-bg: #fffbeb;
+      --warn-border: #fcd34d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: clamp(22px, 4vw, 30px);
+      line-height: 1.2;
+      margin: 0 0 8px;
+    }
+    .lead {
+      color: var(--muted);
+      margin: 0;
+      max-width: 72ch;
+      font-size: 15px;
+    }
+    .alert {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 16px 0 20px;
+      font-size: 14px;
+    }
+    .alert strong { color: var(--ink); }
+    .alert a { color: var(--accent-dark); font-weight: 600; }
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 18px;
+      margin: 0 0 8px;
+    }
+    .sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin: 12px 0;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kpi .label { font-size: 12px; color: var(--muted); }
+    .kpi .val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; font-weight: 700; margin-top: 2px; }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      background: var(--surface);
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .pill-yes { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+    .pill-no { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
+    .pill-ask { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      white-space: nowrap;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .btn-ghost {
+      background: #fff;
+      color: var(--ink);
+      border-color: #cbd5e1;
+    }
+    .btn-ghost:hover { background: var(--surface); }
+    .code-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">LLCformation.cc · Verified Primary-Source 2027 Data (Updated Dec 31, 2026)</p>
+      <h1>Q1 2027 Non-US Founder US LLC Launch Stack Matcher</h1>
+      <p class="lead">Pick your country of residence and target US state to see exact 2027 state fees, formation services with EIN without SSN, standalone registered agents, US virtual mailboxes (Form 1583 + debit card forwarding), and published US business bank eligibility.</p>
+    </header>
+
+    <div class="alert">
+      <strong>Live Jan 1 to Jan 4, 2027 filing alerts:</strong>
+      (1) The <strong>IRS online EIN Assistant is offline Dec 29, 2026 through Jan 4, 2027</strong>. Founders without an SSN apply free by faxing Form SS-4 (<a href="https://llcformation.cc/irs-ein-website-down?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">live IRS EIN outage workaround</a> and <a href="https://llcformation.cc/form-ss-4-generator?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">free Form SS-4 generator</a>).
+      (2) <strong>Wyoming WyoBiz is currently offline</strong> during its system migration (<a href="https://llcformation.cc/wyoming-secretary-of-state-down?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">live Wyoming filing status &amp; alternatives</a>).
+    </div>
+
+    <div class="controls">
+      <div>
+        <label for="countrySel">Founder Country of Residence</label>
+        <select id="countrySel"></select>
+      </div>
+      <div>
+        <label for="stateSel">Target US LLC State (2027 Fees)</label>
+        <select id="stateSel"></select>
+      </div>
+    </div>
+
+    <section class="card" id="stateCard"></section>
+    <section class="card" id="bankCard"></section>
+    <section class="card" id="formationCard"></section>
+    <section class="card" id="mailboxCard"></section>
+    <section class="card" id="agentCard"></section>
+
+    <section class="card">
+      <h2>2027 Non-US Compliance &amp; Free Fillable IRS Forms</h2>
+      <p class="sub">A foreign-owned single-member US LLC generally owes Form 5472 (with pro forma Form 1120) in any tax year with reportable related-party transactions, including owner contributions or formation payments. Fill forms locally in your browser (nothing is uploaded or stored) or compare fixed-fee preparers.</p>
+      <div class="actions">
+        <a class="btn" href="https://llcformation.cc/form-5472-filing-service?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">Compare Form 5472 Filers (Codes up to $25 Off)</a>
+        <a class="btn btn-ghost" href="https://llcformation.cc/form-5472-generator?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">Free Form 5472 Generator</a>
+        <a class="btn btn-ghost" href="https://llcformation.cc/form-ss-4-generator?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">Free Form SS-4 (EIN) Generator</a>
+        <a class="btn btn-ghost" href="https://llcformation.cc/llc-bank-verification-fix?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">Fix Stalled Bank Verification</a>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Data source &amp; disclosure:</strong> Published by LLCformation.cc (GitHub Pages live mirror). Every state fee and provider price is quoted from official state pages and provider pricing pages as of December 31, 2026. LLCformation.cc is not a law firm, CPA firm, or registered agent. Some links on LLCformation.cc are partner links and the site may earn a commission when you choose a provider. <a href="https://llcformation.cc/methodology?utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull" target="_blank" rel="noopener">Read methodology</a>.</p>
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {"states": [{"code": "WY", "name": "Wyoming", "form": 100, "annual": 60, "y1": 160, "y2": 60, "y5": 400, "note": "WyoBiz online portal offline during Dec 2026 to Jan 2027 migration; check live outage status or file by paper/alternative state.", "slug": "wyoming"}, {"code": "NM", "name": "New Mexico", "form": 50, "annual": 0, "y1": 50, "y2": 0, "y5": 50, "note": "Lowest 5-year state fee ($50 total, $0 annual report) and public filing omits member names.", "slug": "new-mexico"}, {"code": "DE", "name": "Delaware", "form": 110, "annual": 400, "y1": 510, "y2": 400, "y5": 2110, "note": "Annual LLC tax rose to $400/year. Best mainly when investors require Delaware law.", "slug": "delaware"}, {"code": "FL", "name": "Florida", "form": 125, "annual": 138.75, "y1": 263.75, "y2": 138.75, "y5": 818.75, "note": "Annual report due May 1 ($138.75; $400 late fee after May 1).", "slug": "florida"}, {"code": "CO", "name": "Colorado", "form": 50, "annual": 25, "y1": 75, "y2": 25, "y5": 175, "note": "$50 online formation and $25 annual periodic report; fast online processing.", "slug": "colorado"}, {"code": "SC", "name": "South Carolina", "form": 125, "annual": 0, "y1": 125, "y2": 0, "y5": 125, "note": "$110 filing + $15 online electronic records access fee ($125 total), $0 annual report.", "slug": "south-carolina"}, {"code": "TX", "name": "Texas", "form": 300, "annual": 0, "y1": 300, "y2": 0, "y5": 300, "note": "$300 online formation, $0 franchise tax below the no-tax-due revenue threshold.", "slug": "texas"}, {"code": "AL", "name": "Alabama", "form": 236, "annual": 0, "y1": 236, "y2": 0, "y5": 236, "note": "Includes required $25+$3 name reservation plus $200+$8 online formation ($236 total).", "slug": "alabama"}, {"code": "CA", "name": "California", "form": 70, "annual": 810, "y1": 490, "y2": 810, "y5": 3730, "note": "First-year LLC tax is $400 for LLCs whose first tax year starts in 2027 to 2029 ($800/yr after + $20 biennial statement).", "slug": "california"}], "formation": [{"slug": "form5472-online", "name": "Form5472.online", "wyY1": 259, "wyY2": 159, "wy5": 895, "ein": "Add-on ($70; $65 with code LLCFORMATION5)", "code": "LLCFORMATION5 ($5 off WY LLC+EIN or EIN; LLCFORMATION takes $25 off Form 5472)", "bestFor": "Lowest 5-year total with non-US Form 5472 support"}, {"slug": "incparadise", "name": "IncParadise", "wyY1": 338, "wyY2": 149, "wy5": 934, "ein": "Separate / free IRS fax", "code": "", "bestFor": "Low Year 2+ renewal ($89/yr standalone agent)"}, {"slug": "zenind", "name": "Zenind", "wyY1": 417.2, "wyY2": 159, "wy5": 1053.2, "ein": "Included without SSN (Standard)", "code": "", "bestFor": "EIN without SSN included + $99/yr agent renewal"}, {"slug": "nonresident-tax", "name": "Nonresident Tax", "wyY1": 369, "wyY2": 259, "wy5": 1405, "ein": "Included without SSN", "code": "", "bestFor": "Non-US bundle with EIN and compliance options"}, {"slug": "tailor-brands", "name": "Tailor Brands", "wyY1": 359, "wyY2": 259, "wy5": 1395, "ein": "Add-on or free IRS fax", "code": "", "bestFor": "All-in-one brand and LLC launch"}, {"slug": "doola", "name": "doola", "wyY1": 399.4, "wyY2": 297, "wy5": 1587.4, "ein": "Included without SSN", "code": "LLCFORMATION10 (10% off Year 1 Starter fee in 'Add promotion code': $369.70 in WY)", "bestFor": "Managed non-US LLC + optional Total Compliance"}, {"slug": "clemta", "name": "Clemta", "wyY1": 451, "wyY2": 349, "wy5": 1847, "ein": "Included without SSN", "code": "LLCFORMATION (10% off whole Year 1 order in 'Add promotion code': $405.90 in WY)", "bestFor": "Non-US founders wanting formation, EIN, and tax filings in one dashboard"}, {"slug": "inc-authority", "name": "Inc Authority", "wyY1": 160, "wyY2": 309, "wy5": 1396, "ein": "Separate / free IRS fax", "code": "", "bestFor": "Lowest Year 1 cash outlay ($0 base service + state fee)"}], "mailboxes": [{"slug": "anytime-mailbox", "name": "Anytime Mailbox", "mo": 7.99, "y1Abroad": 114.99, "note": "Lowest Year 1 total abroad ($114.99 incl. plan, Form 1583 online witness, and 1 scan)."}, {"slug": "postscan-mail", "name": "PostScan Mail", "mo": 10.0, "y1Abroad": 122.0, "note": "Flat $10/mo starter tier, strong international mail and document forwarding."}, {"slug": "traveling-mailbox", "name": "Traveling Mailbox", "mo": 15.0, "y1Abroad": 150.0, "note": "$15/mo ($150/yr abroad), unlimited cloud storage, checks deposited, fast scans."}, {"slug": "ipostal1", "name": "iPostal1", "mo": 14.99, "y1Abroad": 176.25, "note": "3,000+ US street addresses across all 50 states, optional phone/fax add-on."}, {"slug": "us-global-mail", "name": "US Global Mail", "mo": 25.0, "y1Abroad": 269.0, "note": "Long-established commercial facility, transparent DHL/FedEx card & original-doc forwarding."}, {"slug": "virtualpostmail", "name": "VirtualPostMail", "mo": 30.0, "y1Abroad": 363.0, "note": "Includes free Registered Agent in select states (DE, NV, CA, FL, TX, WY)."}], "agents": [{"slug": "prime-registered-agent", "name": "Prime Registered Agent", "usd": 45, "note": "Code LLCFORMATION takes 15% off first year ($38.25, then $45/yr)."}, {"slug": "incparadise", "name": "IncParadise", "usd": 89, "note": "$89/yr standalone agent in all 50 states."}, {"slug": "zenind", "name": "Zenind", "usd": 99, "note": "$99/yr standalone registered agent with online compliance portal."}, {"slug": "delaware-business-incorporators", "name": "Delaware Business Incorporators", "usd": 100, "note": "$100/yr Delaware & multi-state specialist."}, {"slug": "mycompanyworks", "name": "MyCompanyWorks", "usd": 119, "note": "$119/yr standalone agent."}, {"slug": "venture-vault", "name": "Venture Vault", "usd": 150, "note": "$150/yr attorney-backed registered agent service."}], "banks": {"GB": {"name": "United Kingdom", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "yes"}}, "DE": {"name": "Germany", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "no"}}, "FR": {"name": "France", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "no", "lili": "no"}}, "ES": {"name": "Spain", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "no"}}, "NL": {"name": "Netherlands", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "no"}}, "CA": {"name": "Canada", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "yes"}}, "AU": {"name": "Australia", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "yes"}}, "JP": {"name": "Japan", "accounts": {"mercury": "yes", "meow": "ask", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "no", "lili": "no"}}, "KR": {"name": "South Korea", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "SG": {"name": "Singapore", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "no", "lili": "no"}}, "BR": {"name": "Brazil", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "no", "lili": "yes"}}, "MX": {"name": "Mexico", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "no", "lili": "yes"}}, "CO": {"name": "Colombia", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "yes"}}, "AR": {"name": "Argentina", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "yes"}}, "CL": {"name": "Chile", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "yes"}}, "IN": {"name": "India", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "yes"}}, "PK": {"name": "Pakistan", "accounts": {"mercury": "no", "meow": "ask", "aspire": "yes", "relay": "no", "wise-business": "no-usd", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "NG": {"name": "Nigeria", "accounts": {"mercury": "no", "meow": "yes", "aspire": "yes", "relay": "no", "wise-business": "no-usd", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "BD": {"name": "Bangladesh", "accounts": {"mercury": "no", "meow": "ask", "aspire": "yes", "relay": "yes", "wise-business": "no-usd", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "VN": {"name": "Vietnam", "accounts": {"mercury": "no", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "yes"}}, "PH": {"name": "Philippines", "accounts": {"mercury": "no", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "ID": {"name": "Indonesia", "accounts": {"mercury": "no", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "AE": {"name": "United Arab Emirates", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "ask", "revolut-business": "yes", "bluevine": "no", "lili": "yes"}}, "SA": {"name": "Saudi Arabia", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "TR": {"name": "Turkey", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "ask", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "PL": {"name": "Poland", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "no"}}, "UA": {"name": "Ukraine", "accounts": {"mercury": "no", "meow": "yes", "aspire": "no", "relay": "no", "wise-business": "no-usd", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "IL": {"name": "Israel", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "yes", "bluevine": "yes", "lili": "yes"}}, "ZA": {"name": "South Africa", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "no"}}, "EG": {"name": "Egypt", "accounts": {"mercury": "yes", "meow": "yes", "aspire": "yes", "relay": "yes", "wise-business": "yes", "revolut-business": "no", "bluevine": "no", "lili": "no"}}}, "q": "utm_source=github-pages&utm_medium=referral&utm_campaign=q1-2027-infra-pull"};
+    const countrySel = document.getElementById("countrySel");
+    const stateSel = document.getElementById("stateSel");
+
+    Object.entries(DATA.banks)
+      .sort((a, b) => a[1].name.localeCompare(b[1].name))
+      .forEach(([iso, obj]) => {
+        const opt = document.createElement("option");
+        opt.value = iso;
+        opt.textContent = obj.name + " (" + iso + ")";
+        if (iso === "GB") opt.selected = true;
+        countrySel.appendChild(opt);
+      });
+
+    DATA.states.forEach(s => {
+      const opt = document.createElement("option");
+      opt.value = s.code;
+      opt.textContent = s.name + " (" + s.code + ") - $" + s.form + " online";
+      if (s.code === "WY") opt.selected = true;
+      stateSel.appendChild(opt);
+    });
+
+    function fmt(n) {
+      return "$" + Number(n).toLocaleString("en-US", { maximumFractionDigits: 2 });
+    }
+
+    function badge(val) {
+      if (val === "yes") return '<span class="pill pill-yes">Eligible</span>';
+      if (val === "no") return '<span class="pill pill-no">Not supported</span>';
+      if (val === "no-usd") return '<span class="pill pill-ask">No USD details</span>';
+      return '<span class="pill pill-ask">Ask provider</span>';
+    }
+
+    function render() {
+      const iso = countrySel.value;
+      const stCode = stateSel.value;
+      const st = DATA.states.find(x => x.code === stCode);
+      const bk = DATA.banks[iso];
+      const q = DATA.q;
+
+      document.getElementById("stateCard").innerHTML = `
+        <h2>1. ${st.name} (${st.code}) Official 2027 State Fees</h2>
+        <p class="sub">${st.note}</p>
+        <div class="kpi-row">
+          <div class="kpi"><div class="label">Online Formation</div><div class="val">${fmt(st.form)}</div></div>
+          <div class="kpi"><div class="label">Year 1 State Total</div><div class="val">${fmt(st.y1)}</div></div>
+          <div class="kpi"><div class="label">Year 2+ Annual</div><div class="val">${fmt(st.y2)}</div></div>
+          <div class="kpi"><div class="label">5-Year State Total</div><div class="val">${fmt(st.y5)}</div></div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://llcformation.cc/best-llc-service/${st.slug}?${q}" target="_blank" rel="noopener">Compare Services for ${st.name}</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/jan-1-2027-llc-stack?${q}" target="_blank" rel="noopener">Full Jan 1, 2027 Launch Stacks</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/states/${st.slug}?${q}" target="_blank" rel="noopener">${st.name} Official Fee Sources</a>
+        </div>
+      `;
+
+      const acc = bk.accounts;
+      const bankRows = [
+        ["Mercury", acc["mercury"], "Home address abroad accepted as operating address. Virtual mailbox not accepted as physical operating address."],
+        ["Meow", acc["meow"], "Publishes supported and restricted country lists; takes non-US owners from supported countries without SSN."],
+        ["Relay", acc["relay"], "Checks both residence and citizenship. Home address abroad accepted; note Nov 2026 sign-up guide mentions SSN while docs list accepts passport."],
+        ["Wise Business", acc["wise-business"], "Requires a US business workplace for US entities; virtual mailbox not accepted as operating address."],
+        ["Aspire", acc["aspire"], "Accepts several countries restricted elsewhere, but requires one US business connection within 150 days (listed in words only)."],
+        ["Revolut Business", acc["revolut-business"], "Limited to published supported residence countries."],
+      ];
+      document.getElementById("bankCard").innerHTML = `
+        <h2>2. US Business Bank Eligibility for Founders in ${bk.name}</h2>
+        <p class="sub">Based on each bank's own published country list (verified Dec 2026). Important KYC rule: a virtual mailbox does not pass physical operating address verification at Mercury, Relay, Wise, or Aspire. Use your actual home or office address abroad for KYC, and a US virtual mailbox for US mail and card forwarding.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Account</th><th>${bk.name}</th><th>Published Address &amp; Eligibility Rule</th></tr></thead>
+            <tbody>
+              ${bankRows.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${badge(r[1])}</td><td>${r[2]}</td></tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://llcformation.cc/non-us-founders/business-bank-account?${q}" target="_blank" rel="noopener">Open Live US Bank Matcher (Mercury Live)</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/mailboxes/best-street-address-us-bank-kyc?${q}" target="_blank" rel="noopener">Bank KYC Address Rules</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/llc-bank-verification-fix?${q}" target="_blank" rel="noopener">Stalled Bank Verification Fix</a>
+        </div>
+      `;
+
+      document.getElementById("formationCard").innerHTML = `
+        <h2>3. Formation Services for Non-US Founders (Wyoming Benchmark + Verified Codes)</h2>
+        <p class="sub">Verified published prices including Wyoming state fees and registered agent renewal. Reader codes apply directly at each provider's own checkout.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Service</th><th>WY Year 1</th><th>Year 2+</th><th>5-Year</th><th>EIN Without SSN</th><th>Notes / Checkout Code</th></tr></thead>
+            <tbody>
+              ${DATA.formation.map(f => `
+                <tr>
+                  <td><strong>${f.name}</strong></td>
+                  <td class="mono">${fmt(f.wyY1)}</td>
+                  <td class="mono">${fmt(f.wyY2)}</td>
+                  <td class="mono">${fmt(f.wy5)}</td>
+                  <td>${f.ein}</td>
+                  <td>${f.bestFor}${f.code ? '<br><span class="code-box">' + f.code + '</span>' : ''}</td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://llcformation.cc/non-us-founders/best-llc-service?${q}" target="_blank" rel="noopener">Compare All Non-US Formation Services</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/promo-codes?${q}" target="_blank" rel="noopener">All Cart-Verified 2027 Codes</a>
+        </div>
+      `;
+
+      document.getElementById("mailboxCard").innerHTML = `
+        <h2>4. US Virtual Mailboxes (First-Year Cost Abroad, Form 1583 &amp; Card Forwarding)</h2>
+        <p class="sub">First-year abroad total includes cheapest annual plan + online Form 1583 notary witness + 1 scanned letter. Use for IRS CP 575/147C letters, state mail, and forwarding US-posted debit cards abroad.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Mailbox Provider</th><th>From / Month</th><th>Year 1 Abroad</th><th>Key Fit</th></tr></thead>
+            <tbody>
+              ${DATA.mailboxes.map(m => `
+                <tr>
+                  <td><strong>${m.name}</strong></td>
+                  <td class="mono">${fmt(m.mo)}/mo</td>
+                  <td class="mono">${fmt(m.y1Abroad)}</td>
+                  <td>${m.note}</td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://llcformation.cc/non-us-founders/us-business-address?${q}" target="_blank" rel="noopener">Compare US Virtual Mailboxes</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/shared-business-mailbox?${q}" target="_blank" rel="noopener">Multi-Member Shared Mailbox Planner</a>
+          <a class="btn btn-ghost" href="https://llcformation.cc/us-mailbox-delivery-time?${q}" target="_blank" rel="noopener">Original Document Delivery Time</a>
+        </div>
+      `;
+
+      document.getElementById("agentCard").innerHTML = `
+        <h2>5. Standalone Registered Agents (Switch Before Year 2 Renewal)</h2>
+        <p class="sub">Many formation bundles renew registered agent service at $199 to $309/year. Switching to a standalone agent cuts Year 2+ fixed costs.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Registered Agent</th><th>Annual Price</th><th>Notes</th></tr></thead>
+            <tbody>
+              ${DATA.agents.map(a => `
+                <tr>
+                  <td><strong>${a.name}</strong></td>
+                  <td class="mono">${fmt(a.usd)}/yr</td>
+                  <td>${a.note}</td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://llcformation.cc/registered-agents?${q}" target="_blank" rel="noopener">Compare All Standalone Registered Agents</a>
+        </div>
+      `;
+    }
+
+    countrySel.addEventListener("change", render);
+    stateSel.addEventListener("change", render);
+    render();
+  </script>
+</body>
+</html>
