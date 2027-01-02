@@ -1,0 +1,20 @@
+slug,provider_name,nationwide,states_limited_to,first_year_usd,yearly_renewal_usd,from_price,three_year_best_usd,five_year_usd,prepaid_option,reader_code,reader_code_first_payment_usd,terms_summary,compare_url
+prime-registered-agent,Prime Registered Agent,False,CA,45,45,False,135,225,,LLCFORMATION,38.25,"With code LLCFORMATION, the first payment is $38.25. Renewal is $45 a year.",https://llcformation.cc/services/prime-registered-agent
+incparadise,IncParadise,True,ALL_50_AND_DC,89,89,False,169,445,$169 for 3 years paid up front,,,,https://llcformation.cc/services/incparadise
+zenind,Zenind,True,ALL_50_AND_DC,99,99,False,297,495,,,,,https://llcformation.cc/services/zenind
+delaware-business-incorporators,Delaware Business Incorporators,False,DE,100,100,False,300,500,,,,"The table uses a US billing address. With a billing address abroad, the fee is $120 a year ($600 over 5 years).",https://llcformation.cc/services/delaware-business-incorporators
+mycompanyworks,MyCompanyWorks,True,ALL_50_AND_DC,119,119,True,357,595,,,,,https://llcformation.cc/services/mycompanyworks
+betterlegal,BetterLegal,True,ALL_50_AND_DC,120,120,False,360,600,,,,,https://llcformation.cc/services/betterlegal
+northwest,Northwest Registered Agent,True,ALL_50_AND_DC,125,125,False,375,625,,,,,https://llcformation.cc/services/northwest
+incorp,InCorp Services,True,ALL_50_AND_DC,129,129,False,315,645,$435 for 5 years paid up front,,,,https://llcformation.cc/services/incorp
+myllc,MyLLC.com,True,ALL_50_AND_DC,129,129,False,315,645,$435 for 5 years paid up front,,,,https://llcformation.cc/services/myllc
+businessanywhere,BusinessAnywhere,True,ALL_50_AND_DC,147,147,False,441,735,,,,,https://llcformation.cc/services/businessanywhere
+bizee,Bizee (formerly Incfile),True,ALL_50_AND_DC,149,149,False,447,745,,,,,https://llcformation.cc/services/bizee
+clear-formation,ClearFormation,True,ALL_50_AND_DC,149,149,False,447,745,,,,,https://llcformation.cc/services/clear-formation
+corpnet,CorpNet,True,ALL_50_AND_DC,149,149,False,447,745,,,,,https://llcformation.cc/services/corpnet
+venture-vault,Venture Vault,True,ALL_50_AND_DC,150,150,False,450,750,,,,,https://llcformation.cc/services/venture-vault
+zenbusiness,ZenBusiness,True,ALL_50_AND_DC,99,199,False,497,895,,,,The first-year rate applies when you switch agents.,https://llcformation.cc/services/zenbusiness
+registered-agents-inc,Registered Agents Inc,True,ALL_50_AND_DC,200,200,False,600,1000,,,,,https://llcformation.cc/services/registered-agents-inc
+bizfilings,BizFilings,True,ALL_50_AND_DC,230,230,False,690,1150,,,,,https://llcformation.cc/services/bizfilings
+legalzoom,LegalZoom,True,ALL_50_AND_DC,249,249,False,747,1245,,,,It files the change and covers the state fee when you switch.,https://llcformation.cc/services/legalzoom
+swyft-filings,Swyft Filings,True,ALL_50_AND_DC,596,596,True,1788,2980,,,,Billed quarterly from $149.,https://llcformation.cc/services/swyft-filings
